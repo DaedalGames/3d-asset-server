@@ -982,6 +982,18 @@
       "checkedAt": "2026-11-26",
       "reason": "Domain does not resolve (DNS failure) so the site is down or gone; licence and catalogue unverifiable",
       "recheckAfter": "2027-02-24"
+    },
+    {
+      "name": "AI Texture",
+      "homepage": "https://aitexture.ai/textures",
+      "reason": "AI-generated textures catalogue with no public search API",
+      "checkedAt": "2026-11-29"
+    },
+    {
+      "name": "Texturize",
+      "homepage": "https://texturize.app",
+      "reason": "Mostly procedural generators; library size unstated, no API and robots.txt disallows /search",
+      "checkedAt": "2026-11-29"
     }
   ]
 }
