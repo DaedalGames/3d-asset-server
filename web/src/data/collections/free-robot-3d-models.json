@@ -1,0 +1,661 @@
+{
+  "slug": "free-robot-3d-models",
+  "search": {
+    "q": "robot",
+    "types": [
+      "model"
+    ],
+    "free": true,
+    "exclude": [
+      "Zetabots chess",
+      "Robot Vacuum"
+    ]
+  },
+  "updatedAt": "2026-11-30T19:34:26.767Z",
+  "assets": [
+    {
+      "id": "blenderkit:45eeaaf4-55ae-4a19-973f-3eb45fde20aa",
+      "provider": "blenderkit",
+      "title": "Robot KUKA AGILUS with Rig animate",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/45eeaaf4-55ae-4a19-973f-3eb45fde20aa/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/67814167f6494f3ea01ee948d72ff914/files/thumbnail_09f904d5-11b2-46f1-9542-e23b8fa7e2d9.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Joachim Bornemann",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 572852,
+      "rigged": true
+    },
+    {
+      "id": "threedassets:car-factory-production-line-paint-robot-with-bell-atom-aa171e75",
+      "provider": "threedassets",
+      "title": "Paint Robot With Bell Atomiser (Car Factory Production Line)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/car-factory-production-line-paint-robot-with-bell-atom-aa171e75",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27813/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1284,
+      "animated": true
+    },
+    {
+      "id": "polyfork:combat-robot-17a943",
+      "provider": "polyfork",
+      "title": "Combat Robot",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/combat-robot-17a943",
+      "thumbnailUrl": "https://polyfork.dev/files/combat-robot-17a943/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1872,
+      "rigged": true
+    },
+    {
+      "id": "wikimediacommons:ViBot_il_robot_di_maggior_successo_01.stl",
+      "provider": "wikimediacommons",
+      "title": "ViBot il robot di maggior successo 01",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:ViBot_il_robot_di_maggior_successo_01.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/ViBot_il_robot_di_maggior_successo_01.stl/960px-ViBot_il_robot_di_maggior_successo_01.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Giacomo Alessandroni",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "opengameart:robot-5",
+      "provider": "opengameart",
+      "title": "Robot",
+      "type": "model",
+      "url": "https://opengameart.org/content/robot-5",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Capture2_0.PNG",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "grab3d:robot-arm",
+      "provider": "grab3d",
+      "title": "Industrial Robot Arm",
+      "type": "model",
+      "url": "https://grab3d.com/models/electronics/robot-arm/",
+      "thumbnailUrl": "https://grab3d.com/m/robot-arm/robot-arm-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "sketchfab:bc7c80d7e744439bba24bb739f4554ed",
+      "provider": "sketchfab",
+      "title": "Stylized Futuristic Robot",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-bc7c80d7e744439bba24bb739f4554ed",
+      "thumbnailUrl": "https://media.sketchfab.com/models/bc7c80d7e744439bba24bb739f4554ed/thumbnails/e9d8d04f79e34db7b2b70cb5f5b5f6a6/3c8e5921a868472292cb2d2728fb0bc7.jpeg",
+      "downloadable": false,
+      "author": "Noobozkurt",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29296
+    },
+    {
+      "id": "gazebofuel:OpenRobotics:Warehouse Robot",
+      "provider": "gazebofuel",
+      "title": "Warehouse Robot",
+      "type": "model",
+      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Warehouse%20Robot",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Warehouse%20Robot/tip/files/thumbnails/1.png",
+      "downloadable": true,
+      "author": "OpenRobotics",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "quaternius:animatedrobot",
+      "provider": "quaternius",
+      "title": "Animated Robot Pack",
+      "type": "model",
+      "url": "https://quaternius.com/packs/animatedrobot.html",
+      "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/animatedrobot.jpg",
+      "downloadable": false,
+      "author": "Quaternius",
+      "free": true,
+      "animated": true,
+      "rigged": true
+    },
+    {
+      "id": "itchio:pensamientoazul/robot-3d-model",
+      "provider": "itchio",
+      "title": "Robot_3D_Model",
+      "type": "model",
+      "url": "https://pensamientoazul.itch.io/robot-3d-model",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzIxMDkwNTU5LmdpZg==/315x250%23c/L4Sj%2Fa.gif",
+      "downloadable": false,
+      "author": "PensamientoAzul",
+      "free": true
+    },
+    {
+      "id": "blenderkit:dcbcc3e5-b8c3-4d02-aa0b-bce9334b116d",
+      "provider": "blenderkit",
+      "title": "Articulated Robot",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/dcbcc3e5-b8c3-4d02-aa0b-bce9334b116d/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/08e1ffe33e634c078b8d4a8f4fed687f/files/thumbnail_b6e81bcf-0b2c-4e60-9f6f-94d9346bc5a7.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "abd3d",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 22867,
+      "rigged": true
+    },
+    {
+      "id": "threedassets:car-factory-production-line-glass-fitting-robot-fb847e05",
+      "provider": "threedassets",
+      "title": "Glass Fitting Robot (Car Factory Production Line)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/car-factory-production-line-glass-fitting-robot-fb847e05",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27827/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1564,
+      "animated": true
+    },
+    {
+      "id": "polyfork:liquid-handling-robot-c42a98",
+      "provider": "polyfork",
+      "title": "Liquid Handling Robot",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/liquid-handling-robot-c42a98",
+      "thumbnailUrl": "https://polyfork.dev/files/liquid-handling-robot-c42a98/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 584,
+      "rigged": true
+    },
+    {
+      "id": "opengameart:giant-robot",
+      "provider": "opengameart",
+      "title": "Giant Robot",
+      "type": "model",
+      "url": "https://opengameart.org/content/giant-robot",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/roboGiganteFrente.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "grab3d:robot",
+      "provider": "grab3d",
+      "title": "Robot",
+      "type": "model",
+      "url": "https://grab3d.com/models/sci-fi/robot/",
+      "thumbnailUrl": "https://grab3d.com/m/robot/robot-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "cgtrader:urban-android-cyberpunk-robot",
+      "provider": "cgtrader",
+      "title": "Urban Android - Cyberpunk Robot",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/character/sci-fi-character/urban-android-cyberpunk-robot",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/Yd1ogCed1jJ4cmiHhVNdeR6x/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/7.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "max",
+        "fbx",
+        "obj",
+        "stl"
+      ]
+    },
+    {
+      "id": "itchio:flockygame/robot-3d-asset",
+      "provider": "itchio",
+      "title": "Robot 3D asset",
+      "type": "model",
+      "url": "https://flockygame.itch.io/robot-3d-asset",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzQwNzkwMTgucG5n/315x250%23c/9fOpY5.png",
+      "downloadable": false,
+      "author": "FlockyGame",
+      "free": true
+    },
+    {
+      "id": "threedassets:christmas-storybook-wind-up-robot-2621439d",
+      "provider": "threedassets",
+      "title": "Wind-up toy robot (Christmas Storybook)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/christmas-storybook-wind-up-robot-2621439d",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/18759/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1856
+    },
+    {
+      "id": "polyfork:service-robot-93f82e",
+      "provider": "polyfork",
+      "title": "Service Robot",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/service-robot-93f82e",
+      "thumbnailUrl": "https://polyfork.dev/files/service-robot-93f82e/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 2706,
+      "rigged": true
+    },
+    {
+      "id": "opengameart:misc-robot",
+      "provider": "opengameart",
+      "title": "Misc Robot",
+      "type": "model",
+      "url": "https://opengameart.org/content/misc-robot",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/render_17.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "gazebofuel:ranat11:simple_robot",
+      "provider": "gazebofuel",
+      "title": "simple robot",
+      "type": "model",
+      "url": "https://app.gazebosim.org/ranat11/fuel/models/simple_robot",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/ranat11/models/simple_robot/tip/files/thumbnails/Picture1.png",
+      "downloadable": true,
+      "author": "ranat11",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
+    },
+    {
+      "id": "cgtrader:robot-droid-d3a7b1d1-bc48-4bff-bbc8-636bdb3d4292",
+      "provider": "cgtrader",
+      "title": "Robot",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/character/sci-fi-character/robot-droid-d3a7b1d1-bc48-4bff-bbc8-636bdb3d4292",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/DWADqB2kkc2MkUkBBNNtXn5p/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/1_Viewport_019.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "c4d",
+        "obj",
+        "fbx",
+        "dxf",
+        "blend",
+        "3ds"
+      ],
+      "animated": true,
+      "rigged": true
+    },
+    {
+      "id": "itchio:domokos/humanoid-robot-3d-model",
+      "provider": "itchio",
+      "title": "Humanoid Robot - 3d model asset",
+      "type": "model",
+      "url": "https://domokos.itch.io/humanoid-robot-3d-model",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE0MjA2NTYzLnBuZw==/315x250%23c/yHhYZD.png",
+      "downloadable": false,
+      "author": "Domokos Balázs",
+      "free": true
+    },
+    {
+      "id": "threedassets:vertical-farm-and-hydroponics-tower-vertical-farm-and--fbf0240c",
+      "provider": "threedassets",
+      "title": "Rack shuttle robot on rail (Vertical Farm and Hydroponics Tower)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/vertical-farm-and-hydroponics-tower-vertical-farm-and--fbf0240c",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/38380/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 764,
+      "animated": true
+    },
+    {
+      "id": "opengameart:robot-character",
+      "provider": "opengameart",
+      "title": "Robot Character",
+      "type": "model",
+      "url": "https://opengameart.org/content/robot-character",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/robot_prev_1.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "grab3d:toy-robot",
+      "provider": "grab3d",
+      "title": "Toy Robot",
+      "type": "model",
+      "url": "https://grab3d.com/models/toys/toy-robot/",
+      "thumbnailUrl": "https://grab3d.com/m/toy-robot/toy-robot-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "cgtrader:sci-fi-robot-e0a6a8e4-f40f-483a-835c-18f968cc97ca",
+      "provider": "cgtrader",
+      "title": "Sci-fi robot",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/character/sci-fi-character/sci-fi-robot-e0a6a8e4-f40f-483a-835c-18f968cc97ca",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/wKKXwG9z3UEYP1wVHfudEry7/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/CGTrader_preview.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "obj",
+        "stl",
+        "fbx",
+        "png"
+      ],
+      "animated": true,
+      "rigged": true
+    },
+    {
+      "id": "itchio:brickle-pickle/giant-robot",
+      "provider": "itchio",
+      "title": "Giant robot (3D character)",
+      "type": "model",
+      "url": "https://brickle-pickle.itch.io/giant-robot",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzEzODQ2OTE5LnBuZw==/315x250%23c/yGIwI8.png",
+      "downloadable": false,
+      "author": "Brickle Pickle",
+      "free": true
+    },
+    {
+      "id": "blenderkit:97ee47f5-2fb0-4a6c-82f5-554a94117c64",
+      "provider": "blenderkit",
+      "title": "Robot KUKA KR210 rigged  amature",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/97ee47f5-2fb0-4a6c-82f5-554a94117c64/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/93eeb7891154428abfff7735d4a2ef07/files/thumbnail_eab7d4a8-bc41-4792-a565-3b89bf9c600c.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Joachim Bornemann",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 1082116,
+      "rigged": true
+    },
+    {
+      "id": "threedassets:car-factory-production-line-six-axis-welding-robot-2e651b95",
+      "provider": "threedassets",
+      "title": "Six Axis Welding Robot (Car Factory Production Line)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/car-factory-production-line-six-axis-welding-robot-2e651b95",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27803/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1512,
+      "animated": true
+    },
+    {
+      "id": "opengameart:robot-pack-3d",
+      "provider": "opengameart",
+      "title": "Robot pack 3D",
+      "type": "model",
+      "url": "https://opengameart.org/content/robot-pack-3d",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Preview_76.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "itchio:factexlab/white-armor-robot-3d",
+      "provider": "itchio",
+      "title": "White Armor Robot 3D Model & Cinematic Video Concept",
+      "type": "model",
+      "url": "https://factexlab.itch.io/white-armor-robot-3d",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI5NzEzMzI3LnBuZw==/315x250%23c/X%2BI3Jz.png",
+      "downloadable": false,
+      "author": "Factex@Lab",
+      "free": true
+    },
+    {
+      "id": "cgtrader:robot-unreal-unity-low-poly-3d-model",
+      "provider": "cgtrader",
+      "title": "Robot Unreal Unity",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/science/other/robot-unreal-unity-low-poly-3d-model",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/T7MZxo9GJfVm6x72vMZt2VWJ/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Preview.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "fbx",
+        "obj",
+        "spp",
+        "png"
+      ],
+      "rigged": true
+    },
+    {
+      "id": "blenderkit:3deb77da-7f44-4ced-b49f-4c6416e95682",
+      "provider": "blenderkit",
+      "title": "Cute Robot",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/3deb77da-7f44-4ced-b49f-4c6416e95682/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/b62050e5e78f47a2b8021cfc76ff168b/files/thumbnail_b1801fd2-d93a-4eb2-a032-9992da3b1ca0.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "3dquads blender",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 2218
+    },
+    {
+      "id": "threedassets:robots-and-drones-kit-robot-workshop-han-9d19fd05-starter-scene",
+      "provider": "threedassets",
+      "title": "Robot Workshop Hangar (Robots and Drones Kit)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/robots-and-drones-kit-robot-workshop-han-9d19fd05-starter-scene",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/39030/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 20544
+    },
+    {
+      "id": "opengameart:animated-lowpoly-robot",
+      "provider": "opengameart",
+      "title": "Animated LowPoly Robot",
+      "type": "model",
+      "url": "https://opengameart.org/content/animated-lowpoly-robot",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/RobotWalkingAnimaed.gif",
+      "downloadable": true,
+      "free": true
+    }
+  ]
+}

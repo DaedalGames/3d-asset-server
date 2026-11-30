@@ -1,0 +1,677 @@
+{
+  "slug": "free-weapon-3d-models",
+  "search": {
+    "q": "weapon",
+    "types": [
+      "model"
+    ],
+    "free": true,
+    "exclude": [
+      "Weapon Rack",
+      "Weapon Box",
+      "Weapon Chest"
+    ]
+  },
+  "updatedAt": "2026-11-30T19:34:34.964Z",
+  "assets": [
+    {
+      "id": "threedassets:arctic-station-fps-kit-personal-defence-weapon-bf534b99",
+      "provider": "threedassets",
+      "title": "Personal Defence Weapon (Arctic Station FPS Kit)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/arctic-station-fps-kit-personal-defence-weapon-bf534b99",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/28500/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 42040,
+      "animated": true
+    },
+    {
+      "id": "blenderkit:e9982d49-ea63-4ec3-b4e7-476e56a78ba0",
+      "provider": "blenderkit",
+      "title": "M4a1 Weapon",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/e9982d49-ea63-4ec3-b4e7-476e56a78ba0/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/0aaa26cf4e50486397f37fe30e13a149/files/thumbnail_1159d7f7-74c7-42d0-bbaf-1a2e91d14fcc.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "John Carlo",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 4893
+    },
+    {
+      "id": "polyfork:fist-weapon-5d3146",
+      "provider": "polyfork",
+      "title": "Fist Weapon",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/fist-weapon-5d3146",
+      "thumbnailUrl": "https://polyfork.dev/files/fist-weapon-5d3146/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 856
+    },
+    {
+      "id": "opengameart:elven-weapon-set",
+      "provider": "opengameart",
+      "title": "Elven Weapon Set",
+      "type": "model",
+      "url": "https://opengameart.org/content/elven-weapon-set",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/elven_weapon_set_by_pfunked.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "quaternius:medievalweapons",
+      "provider": "quaternius",
+      "title": "Modular Weapons Pack",
+      "type": "model",
+      "url": "https://quaternius.com/packs/medievalweapons.html",
+      "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/medievalweapons.jpg",
+      "downloadable": false,
+      "author": "Quaternius",
+      "free": true
+    },
+    {
+      "id": "itchio:kedco-assets/3d-warrior-weapon",
+      "provider": "itchio",
+      "title": "3D Warrior Weapon",
+      "type": "model",
+      "url": "https://kedco-assets.itch.io/3d-warrior-weapon",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzcxMDI1NjMucG5n/315x250%23c/WVhtX%2F.png",
+      "downloadable": false,
+      "author": "Kedco Assets",
+      "free": true
+    },
+    {
+      "id": "sketchfab:727cd01b79914ed9b4704098e103081f",
+      "provider": "sketchfab",
+      "title": "Iron head of pole weapon – javelin",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-727cd01b79914ed9b4704098e103081f",
+      "thumbnailUrl": "https://media.sketchfab.com/models/727cd01b79914ed9b4704098e103081f/thumbnails/381ed267bd9e4fc981b85e8e7d3621f9/1dc12accaf7a45c59447e2c12d6a4e17.jpeg",
+      "downloadable": false,
+      "author": "Virtual Museums of Małopolska",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 265694
+    },
+    {
+      "id": "threedassets:fps-weapon-set-and-firing-range-pdw-554b106e",
+      "provider": "threedassets",
+      "title": "Bullpup personal defence weapon (FPS Guns and Shooting Range)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/fps-weapon-set-and-firing-range-pdw-554b106e",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/19431/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 11324,
+      "animated": true
+    },
+    {
+      "id": "blenderkit:76ff1294-efc7-40bd-8b6e-1c3e6f9142c3",
+      "provider": "blenderkit",
+      "title": "Sword Weapon - Low Poly",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/76ff1294-efc7-40bd-8b6e-1c3e6f9142c3/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/2c41ee5b78a841eba41402b5cb4a0a6b/files/thumbnail_94a3e318-3d4f-4778-b438-12575b1dc0d7.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Garshasp khedri",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 436
+    },
+    {
+      "id": "cgtrader:low-poly-weapon-pack-88cf7ded-0c53-4f91-bf06-62c7ea06e79b",
+      "provider": "cgtrader",
+      "title": "Low Poly Weapon Asset Pack",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/military/gun/low-poly-weapon-pack-88cf7ded-0c53-4f91-bf06-62c7ea06e79b",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/zpVe9XRtk7N67s3TmtQeoL1f/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Preview1.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "c4d",
+        "fbx",
+        "obj"
+      ]
+    },
+    {
+      "id": "itchio:mrleap/low-poly-weapon-pack",
+      "provider": "itchio",
+      "title": "Low Poly Weapon Pack",
+      "type": "model",
+      "url": "https://mrleap.itch.io/low-poly-weapon-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1hZ2UvMTA2NjgxLzQ5ODk2MS5wbmc=/315x250%23c/hC0j%2B%2F.png",
+      "downloadable": false,
+      "author": "mrleap",
+      "free": true
+    },
+    {
+      "id": "threedassets:mega-weapon-pack-weapon-light-fe11d414",
+      "provider": "threedassets",
+      "title": "Weapon Light (Mega Weapon Pack)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/mega-weapon-pack-weapon-light-fe11d414",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/33381/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 6032
+    },
+    {
+      "id": "blenderkit:6985a5c2-0c91-4f24-9ca8-b43b24593395",
+      "provider": "blenderkit",
+      "title": "Hammer Weapon",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/6985a5c2-0c91-4f24-9ca8-b43b24593395/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/ee0952afa6f54903882467bde56f32f9/files/thumbnail_31a5d90d-49bf-471e-904c-7742d73be496.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Klo Works",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 1142
+    },
+    {
+      "id": "polyhaven:cannon_01",
+      "provider": "polyhaven",
+      "title": "Cannon 01",
+      "type": "model",
+      "url": "https://polyhaven.com/a/cannon_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/cannon_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Yann Kervran, James Ray Cock",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 41444
+    },
+    {
+      "id": "opengameart:kingdom-weapon-set",
+      "provider": "opengameart",
+      "title": "Kingdom Weapon Set",
+      "type": "model",
+      "url": "https://opengameart.org/content/kingdom-weapon-set",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/kingdom_weapon_set_by_pfunked.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "sharetextures:knife_2",
+      "provider": "sharetextures",
+      "title": "Knife 2",
+      "type": "model",
+      "url": "https://www.sharetextures.com/models/weapons/knife_2",
+      "thumbnailUrl": "https://images.sharetextures.com/u/ffd99cb7-65b0-4dd0-8572-af9a204cefe8.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:333e8831-84b0-4974-86f8-d6a5c1c88693",
+      "provider": "blenderkit",
+      "title": "Morgenstern Bludgeoning Weapon II",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/333e8831-84b0-4974-86f8-d6a5c1c88693/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/4d52f60073a84dee9f24030b05e08b34/files/thumbnail_3db328e4-08be-4bb8-9037-99196e50c1cc.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Joachim Bornemann",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 17078
+    },
+    {
+      "id": "itchio:liki-studios/3d-weapon-assets-pack",
+      "provider": "itchio",
+      "title": "3D weapon assets pack",
+      "type": "model",
+      "url": "https://liki-studios.itch.io/3d-weapon-assets-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE1MjYxMDE4LnBuZw==/315x250%23c/T1ciyd.png",
+      "downloadable": false,
+      "author": "Liki Studios",
+      "free": true
+    },
+    {
+      "id": "cgtrader:100-fantasy-weapons-basemesh-pack-v1",
+      "provider": "cgtrader",
+      "title": "100 Fantasy Weapons Basemesh Pack V1",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/military/melee/100-fantasy-weapons-basemesh-pack-v1",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/u7LALZrPkMNhLVKxhk3n6ZGT/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Cap0.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "png",
+        "fbx",
+        "gltf",
+        "obj"
+      ]
+    },
+    {
+      "id": "polyhaven:antique_katana_01",
+      "provider": "polyhaven",
+      "title": "Antique Katana 01",
+      "type": "model",
+      "url": "https://polyhaven.com/a/antique_katana_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/antique_katana_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Tal Swicegood",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 6670
+    },
+    {
+      "id": "grab3d:cutlass",
+      "provider": "grab3d",
+      "title": "Cutlass",
+      "type": "model",
+      "url": "https://grab3d.com/models/weapons/cutlass/",
+      "thumbnailUrl": "https://grab3d.com/m/cutlass/cutlass-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "blenderkit:aae06454-41db-43bb-912c-4db0a86382bf",
+      "provider": "blenderkit",
+      "title": "Kunai- Basic Ninja Weapon",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/aae06454-41db-43bb-912c-4db0a86382bf/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/49a4e0e3b2cb40249a5e8c7b198b5af8/files/thumbnail_287cfe5f-fe6f-4407-85ec-b4e36abbe4bc.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "🦋Purishira Chairoi🦋",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 1850
+    },
+    {
+      "id": "sharetextures:knife_1",
+      "provider": "sharetextures",
+      "title": "Knife 1",
+      "type": "model",
+      "url": "https://www.sharetextures.com/models/weapons/knife_1",
+      "thumbnailUrl": "https://images.sharetextures.com/u/389cff47-d4c1-4dae-9614-794d0e2d2d8a.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "cgtrader:scann-weapon-concept",
+      "provider": "cgtrader",
+      "title": "SCANN Weapon Concept",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/military/gun/scann-weapon-concept",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/esbjknjwFn2BQUVXM1QNuKjr/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/SCANN_Weapon_Concept_Preview_01.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "fbx",
+        "obj",
+        "ma"
+      ]
+    },
+    {
+      "id": "itchio:god-knows-1573/3d-weapon-asset-pack",
+      "provider": "itchio",
+      "title": "3D weapon asset pack",
+      "type": "model",
+      "url": "https://god-knows-1573.itch.io/3d-weapon-asset-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE1MjI0ODg4LnBuZw==/315x250%23c/92kJ%2Bg.png",
+      "downloadable": false,
+      "author": "god_knows_1573",
+      "free": true
+    },
+    {
+      "id": "quaternius:fantasypropsmegakit",
+      "provider": "quaternius",
+      "title": "Fantasy Props MegaKit",
+      "type": "model",
+      "url": "https://quaternius.com/packs/fantasypropsmegakit.html",
+      "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/fantasypropsmegakit.jpg",
+      "downloadable": false,
+      "author": "Quaternius",
+      "free": true
+    },
+    {
+      "id": "polyhaven:service_pistol",
+      "provider": "polyhaven",
+      "title": "Service Pistol",
+      "type": "model",
+      "url": "https://polyhaven.com/a/service_pistol",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/service_pistol.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Mateusz Sadek",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 27548
+    },
+    {
+      "id": "polyfork:weapon-scope-6b43b2",
+      "provider": "polyfork",
+      "title": "Weapon Scope",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/weapon-scope-6b43b2",
+      "thumbnailUrl": "https://polyfork.dev/files/weapon-scope-6b43b2/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 906
+    },
+    {
+      "id": "grab3d:enchanted-sword",
+      "provider": "grab3d",
+      "title": "Enchanted Sword",
+      "type": "model",
+      "url": "https://grab3d.com/models/weapons/enchanted-sword/",
+      "thumbnailUrl": "https://grab3d.com/m/enchanted-sword/enchanted-sword-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "blenderkit:f504e793-c9a3-4b26-98a9-2908b36afa3a",
+      "provider": "blenderkit",
+      "title": "Spear Weapon - LowPoly",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/f504e793-c9a3-4b26-98a9-2908b36afa3a/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/464e0f189f264169a2c40982fbd3c1e6/files/thumbnail_120d55a8-2cd1-4732-818a-43f59e6c1c35.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Garshasp khedri",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 784
+    },
+    {
+      "id": "itchio:ng1994/cyberpunk-gun-model-futuristic-weapon-for-3d-projects",
+      "provider": "itchio",
+      "title": "Cyberpunk Gun Model – Futuristic Weapon for 3D Projects",
+      "type": "model",
+      "url": "https://ng1994.itch.io/cyberpunk-gun-model-futuristic-weapon-for-3d-projects",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzIwNTkxMTkxLnBuZw==/315x250%23c/rwaa2N.png",
+      "downloadable": false,
+      "author": "Ng1994",
+      "free": true
+    },
+    {
+      "id": "sharetextures:knife_3",
+      "provider": "sharetextures",
+      "title": "Knife 3",
+      "type": "model",
+      "url": "https://www.sharetextures.com/models/weapons/knife_3",
+      "thumbnailUrl": "https://images.sharetextures.com/u/6f0c3400-edc4-4600-b30c-bf4c8017f084.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "opengameart:weapon-set",
+      "provider": "opengameart",
+      "title": "Weapon Set",
+      "type": "model",
+      "url": "https://opengameart.org/content/weapon-set",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/sample_5.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgtrader:medieval-weapons-collection-0f80b7af-d37c-4d21-bfa0-7acd420fbfc6",
+      "provider": "cgtrader",
+      "title": "Stylized Medieval Weapons Collection",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/military/melee/medieval-weapons-collection-0f80b7af-d37c-4d21-bfa0-7acd420fbfc6",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/Nbvhp8Z989oPf2fQYAgkLK7q/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/pic_front.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "fbx",
+        "obj",
+        "png"
+      ]
+    },
+    {
+      "id": "polyhaven:wooden_axe_02",
+      "provider": "polyhaven",
+      "title": "Wooden Axe 02",
+      "type": "model",
+      "url": "https://polyhaven.com/a/wooden_axe_02",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/wooden_axe_02.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Ulan Cabanilla",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 2218
+    },
+    {
+      "id": "grab3d:machete",
+      "provider": "grab3d",
+      "title": "Machete",
+      "type": "model",
+      "url": "https://grab3d.com/models/weapons/machete/",
+      "thumbnailUrl": "https://grab3d.com/m/machete/machete-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    }
+  ]
+}
