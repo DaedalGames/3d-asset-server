@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-03T12:19:53.277Z",
+  "updatedAt": "2026-11-30T16:09:14.602Z",
   "assets": [
     {
       "id": "kenney:animated-characters-protagonists",
@@ -15,7 +15,7 @@
       "title": "Animated Characters Protagonists",
       "type": "model",
       "url": "https://kenney.nl/assets/animated-characters-protagonists",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/animated-characters-protagonists/98921ae406-1674931821/preview-400x.png",
+      "thumbnailUrl": "https://kenney.nl/media/pages/assets/animated-characters-protagonists/98921ae406-1796037479/preview-400x.png",
       "downloadable": true,
       "author": "Kenney",
       "license": {
@@ -588,16 +588,6 @@
       "free": true
     },
     {
-      "id": "opengameart:animated-characters-2",
-      "provider": "opengameart",
-      "title": "Animated Characters 2",
-      "type": "model",
-      "url": "https://opengameart.org/content/animated-characters-2",
-      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Preview_306.png",
-      "downloadable": true,
-      "free": true
-    },
-    {
       "id": "opengameart:low-poly-animated-character",
       "provider": "opengameart",
       "title": "Low Poly Animated Character",
@@ -614,6 +604,16 @@
       "type": "model",
       "url": "https://opengameart.org/content/animated-character-0",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/rotation_360_lowres.gif",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "opengameart:animated-characters-protagonists",
+      "provider": "opengameart",
+      "title": "Animated Characters Protagonists",
+      "type": "model",
+      "url": "https://opengameart.org/content/animated-characters-protagonists",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_1414.png",
       "downloadable": true,
       "free": true
     }

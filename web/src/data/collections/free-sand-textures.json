@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-10-19T13:43:50.672Z",
+  "updatedAt": "2026-11-30T16:11:52.738Z",
   "assets": [
     {
       "id": "polyhaven:coast_sand_rocks_02",
@@ -140,27 +140,6 @@
         "gltf"
       ],
       "maxResolution": "8k"
-    },
-    {
-      "id": "blenderkit:00b8befd-c3db-438c-abff-16928cbb30c6",
-      "provider": "blenderkit",
-      "title": "Stylized Sand",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/00b8befd-c3db-438c-abff-16928cbb30c6/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/89c6ab04f6c24a6287051dd46dc202e4/files/thumbnail_39bd6d0f-4f01-473e-a94c-a26b06fe365c.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Julio Sillet",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "4k"
     },
     {
       "id": "freestylized:material:ground_tiles_with_sand_01",
@@ -649,6 +628,17 @@
       },
       "free": true,
       "maxResolution": "1k"
+    },
+    {
+      "id": "itchio:simplisticassets/sand-texture-pack-10-textures-for-unity-unreal-and-godot",
+      "provider": "itchio",
+      "title": "Free Sand Texture Pack | 10 Textures for Unity, Unreal, and Godot",
+      "type": "texture",
+      "url": "https://simplisticassets.itch.io/sand-texture-pack-10-textures-for-unity-unreal-and-godot",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI5OTMwOTAzLnBuZw==/315x250%23c/O2VErL.png",
+      "downloadable": false,
+      "author": "Simplistic Assets",
+      "free": true
     }
   ]
 }
