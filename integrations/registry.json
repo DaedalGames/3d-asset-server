@@ -994,6 +994,13 @@
       "homepage": "https://texturize.app",
       "reason": "Mostly procedural generators; library size unstated, no API and robots.txt disallows /search",
       "checkedAt": "2026-11-29"
+    },
+    {
+      "name": "Smithsonian Open Access API",
+      "homepage": "https://www.si.edu/openaccess",
+      "checkedAt": "2026-11-30",
+      "reason": "api.si.edu answers API_KEY_MISSING (a key is required, so no keyless search) and 3d.si.edu still shows a temporarily unavailable page",
+      "recheckAfter": "2027-02-28"
     }
   ]
 }
