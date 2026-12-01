@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-11-26T14:24:59.412Z",
+  "updatedAt": "2026-12-01T23:07:25.792Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -620,12 +620,12 @@
       "free": true
     },
     {
-      "id": "polyfork:older-woman-with-a-basket-base",
+      "id": "polyfork:chestnut-cavalry-horse-d12395",
       "provider": "polyfork",
-      "title": "Older woman with a basket",
+      "title": "Chestnut Cavalry Horse",
       "type": "model",
-      "url": "https://polyfork.dev/asset/older-woman-with-a-basket-base",
-      "thumbnailUrl": "https://polyfork.dev/files/older-woman-with-a-basket-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/chestnut-cavalry-horse-d12395",
+      "thumbnailUrl": "https://polyfork.dev/files/chestnut-cavalry-horse-d12395/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -640,7 +640,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4975,
+      "polyCount": 3106,
       "rigged": true
     }
   ]
