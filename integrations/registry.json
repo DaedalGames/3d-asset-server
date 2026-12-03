@@ -1008,6 +1008,12 @@
       "checkedAt": "2026-12-01",
       "reason": "About 500 CC0 models but no API or structured data, and file downloads sit behind a donation prompt with no plain-GET URLs found; scraping a Next.js site for link-only results is not worth it yet",
       "recheckAfter": "2027-03-01"
+    },
+    {
+      "name": "Vinish.Dev free 3D models",
+      "homepage": "https://vinish.dev/free-3d-models",
+      "checkedAt": "2026-12-03",
+      "reason": "single blog article page (created Nov 2026) listing models, not a searchable catalogue; CC BY 4.0"
     }
   ]
 }
