@@ -14,7 +14,7 @@
       "Gravel Paths Vol.1"
     ]
   },
-  "updatedAt": "2026-11-23T15:21:21.609Z",
+  "updatedAt": "2026-12-03T04:17:38.155Z",
   "assets": [
     {
       "id": "polyhaven:gravel_embedded_concrete",
@@ -388,27 +388,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "blenderkit:04823d74-9ec9-4e8c-986c-d3e60fb070d7",
-      "provider": "blenderkit",
-      "title": "Gravel Ground",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/04823d74-9ec9-4e8c-986c-d3e60fb070d7/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/59b3febe6bc548b09fd4bbc561ae0343/files/thumbnail_494d6676-c2a3-4f26-b0ad-afb06d254715.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "PBRPX",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "8k"
-    },
-    {
       "id": "cgbookcase:white-gravel-02",
       "provider": "cgbookcase",
       "title": "White Gravel 02",
@@ -730,6 +709,27 @@
         "blend"
       ],
       "maxResolution": "2k"
+    },
+    {
+      "id": "blenderkit:db26526e-913a-4bbb-b73d-0de85deccaab",
+      "provider": "blenderkit",
+      "title": "PBR Gravel Parking Lot Photogrammetry 8k",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/db26526e-913a-4bbb-b73d-0de85deccaab/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/0ff68115c50f469cb6b4b75213026cdd/files/thumbnail_9d70d777-2309-4ee0-b276-c67c0d0569a0.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "MontagID Denhal",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "8k"
     }
   ]
 }
