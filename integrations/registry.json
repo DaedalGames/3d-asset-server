@@ -1014,6 +1014,19 @@
       "homepage": "https://vinish.dev/free-3d-models",
       "checkedAt": "2026-12-03",
       "reason": "single blog article page (created Nov 2026) listing models, not a searchable catalogue; CC BY 4.0"
+    },
+    {
+      "name": "Blender Institute HDRI archive",
+      "homepage": "https://download.blender.org/archive/hdri/",
+      "reason": "static file archive of a few legacy HDRIs, no searchable catalogue or metadata",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "name": "Scan the World",
+      "homepage": "https://www.scantheworld.org",
+      "reason": "domain did not resolve; models are 3D-print oriented and hosted on MyMiniFactory, already rejected",
+      "checkedAt": "2026-12-04",
+      "recheckAfter": "2027-03-04"
     }
   ]
 }
