@@ -1027,6 +1027,31 @@
       "reason": "domain did not resolve; models are 3D-print oriented and hosted on MyMiniFactory, already rejected",
       "checkedAt": "2026-12-04",
       "recheckAfter": "2027-03-04"
+    },
+    {
+      "name": "Game Assets Garden",
+      "homepage": "https://www.gameassetsgarden.com",
+      "reason": "robots.txt disallows all paths (Disallow: /) and the TLS certificate fails verification",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "name": "EvonX free game assets",
+      "homepage": "https://evonx.ai/free-game-assets",
+      "reason": "AI game maker whose free assets are generated in-browser by tools, no searchable catalogue or API",
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "name": "rawvn",
+      "homepage": "https://rawvn.com",
+      "reason": "WordPress REST API exposes only a single HDRI post, and downloads are gated to patrons",
+      "checkedAt": "2026-12-05",
+      "recheckAfter": "2027-03-05"
+    },
+    {
+      "name": "Rijksmuseum 3D",
+      "homepage": "https://www.rijksmuseum.nl/en/data/overview",
+      "reason": "collection API needs an API key and only a few 3D models were released, via Adobe Stock rather than the API",
+      "checkedAt": "2026-12-05"
     }
   ]
 }
