@@ -1121,6 +1121,25 @@
       "checkedAt": "2026-12-11",
       "reason": "licence unclear and no public search API found; source page returned 403",
       "recheckAfter": "2027-03-11"
+    },
+    {
+      "name": "Opeture",
+      "homepage": "https://www.opeture.com",
+      "checkedAt": "2026-12-12",
+      "reason": "robots.txt (SmugMug platform) disallows /search and /downloads for crawlers"
+    },
+    {
+      "name": "Lowpoly3D",
+      "homepage": "https://lowpoly3d.com",
+      "checkedAt": "2026-12-12",
+      "reason": "AI text/image-to-3D generator, not a catalogue of hosted assets"
+    },
+    {
+      "name": "360into",
+      "homepage": "https://360into.com",
+      "checkedAt": "2026-12-12",
+      "reason": "JSON API exists but site is weeks old, ~1.5k photo swatches with manufacturer decor names (likely re-hosted product textures), unclear provenance and no PBR maps",
+      "recheckAfter": "2027-03-12"
     }
   ]
 }
