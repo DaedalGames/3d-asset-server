@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-10T20:11:41.152Z",
+  "updatedAt": "2026-12-12T20:05:28.133Z",
   "assets": [
     {
       "id": "itchio:brokenvector/low-poly-tree-pack",
@@ -566,24 +566,6 @@
       ]
     },
     {
-      "id": "cgtrader:low-poly-tree-series-12-blender-3d-model",
-      "provider": "cgtrader",
-      "title": "Low Poly Tree Series 12 Blender 3D Model",
-      "type": "model",
-      "url": "https://www.cgtrader.com/free-3d-models/plant/other/low-poly-tree-series-12-blender-3d-model",
-      "thumbnailUrl": "https://media.cgtrader.com/variants/xqpdi7mlkkvuy71we7i7hgc8zp7z/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/TL12Front0001.jpg",
-      "downloadable": false,
-      "free": true,
-      "formats": [
-        "abc",
-        "fbx",
-        "gltf",
-        "obj",
-        "usd",
-        "ply"
-      ]
-    },
-    {
       "id": "threedassets:dense-temperate-forest-flora-standing-dead-tree-0bc1e61d",
       "provider": "threedassets",
       "title": "Standing Dead Tree (Dense Temperate Forest Flora)",
@@ -626,6 +608,29 @@
         "usdz"
       ],
       "polyCount": 26189
+    },
+    {
+      "id": "sketchfab:6f1a80ce0a28415bab7a7fbeebe7ab4c",
+      "provider": "sketchfab",
+      "title": "Low-Poly Autumn Oak Tree",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-6f1a80ce0a28415bab7a7fbeebe7ab4c",
+      "thumbnailUrl": "https://media.sketchfab.com/models/6f1a80ce0a28415bab7a7fbeebe7ab4c/thumbnails/0c756b337b0c4862ab1f9bc3a1c03138/da7460cffd6248679ba0fb7efeccb31a.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 28715
     }
   ]
 }

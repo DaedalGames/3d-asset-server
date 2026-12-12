@@ -11,7 +11,7 @@
       "Robot Vacuum"
     ]
   },
-  "updatedAt": "2026-12-08T15:56:02.969Z",
+  "updatedAt": "2026-12-12T20:05:55.265Z",
   "assets": [
     {
       "id": "blenderkit:45eeaaf4-55ae-4a19-973f-3eb45fde20aa",
@@ -199,30 +199,6 @@
       "downloadable": false,
       "author": "PensamientoAzul",
       "free": true
-    },
-    {
-      "id": "blenderkit:dcbcc3e5-b8c3-4d02-aa0b-bce9334b116d",
-      "provider": "blenderkit",
-      "title": "Articulated Robot",
-      "type": "model",
-      "url": "https://www.blendkit.com/asset-gallery-detail/dcbcc3e5-b8c3-4d02-aa0b-bce9334b116d/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/08e1ffe33e634c078b8d4a8f4fed687f/files/thumbnail_b6e81bcf-0b2c-4e60-9f6f-94d9346bc5a7.png.512x512_q85_crop-%2C.jpg",
-      "downloadable": true,
-      "author": "abd3d",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend",
-        "glb"
-      ],
-      "maxResolution": "2k",
-      "polyCount": 22867,
-      "rigged": true
     },
     {
       "id": "threedassets:car-factory-production-line-glass-fitting-robot-fb847e05",
@@ -657,6 +633,26 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/RobotWalkingAnimaed.gif",
       "downloadable": true,
       "free": true
+    },
+    {
+      "id": "scenario:scenario_asset_6sr2yjXWiCByHSEG2p3ZicUK",
+      "provider": "scenario",
+      "title": "A blue robot with large eyes and a wide smile holds a slice of toast…",
+      "type": "model",
+      "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/tree/main/assets/scenario_asset_6sr2yjXWiCByHSEG2p3ZicUK",
+      "thumbnailUrl": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_6sr2yjXWiCByHSEG2p3ZicUK/preview.jpg",
+      "downloadable": true,
+      "author": "Scenario",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ]
     }
   ]
 }

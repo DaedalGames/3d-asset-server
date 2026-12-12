@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-11T21:23:58.997Z",
+  "updatedAt": "2026-12-12T20:05:19.028Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -310,17 +310,6 @@
       "url": "https://opengameart.org/content/modular-medieval-house-pack-03",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/houses00_3.png",
       "downloadable": true,
-      "free": true
-    },
-    {
-      "id": "itchio:modosa-kun/house",
-      "provider": "itchio",
-      "title": "House",
-      "type": "model",
-      "url": "https://modosa-kun.itch.io/house",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzExOTg3MjgyLnBuZw==/315x250%23c/yvBGaI.png",
-      "downloadable": false,
-      "author": "Modo",
       "free": true
     },
     {
@@ -660,6 +649,26 @@
       ],
       "polyCount": 2122,
       "rigged": true
+    },
+    {
+      "id": "wikimediacommons:Ranch_style_house_in_Georgia.stl",
+      "provider": "wikimediacommons",
+      "title": "Ranch style house in Georgia",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:Ranch_style_house_in_Georgia.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ranch_style_house_in_Georgia.stl/960px-Ranch_style_house_in_Georgia.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "GA Kevin",
+      "license": {
+        "name": "CC0",
+        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
     }
   ]
 }
