@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-11T21:24:27.919Z",
+  "updatedAt": "2026-12-13T19:31:00.392Z",
   "assets": [
     {
       "id": "polyhaven:potted_plant_02",
@@ -227,17 +227,6 @@
       ],
       "maxResolution": "2k",
       "polyCount": 259185
-    },
-    {
-      "id": "itchio:aquamea/low-poly-plantpot",
-      "provider": "itchio",
-      "title": "Low Poly Plant Pot",
-      "type": "model",
-      "url": "https://aquamea.itch.io/low-poly-plantpot",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzI2MDc1Njg1LnBuZw==/315x250%23c/SVURep.png",
-      "downloadable": false,
-      "author": "AquaMea",
-      "free": true
     },
     {
       "id": "polyhaven:nettle_plant",
@@ -744,6 +733,27 @@
         "obj"
       ],
       "polyCount": 620
+    },
+    {
+      "id": "threedassets:alien-biosphere-brush-head-fb434803",
+      "provider": "threedassets",
+      "title": "Brush head plant (Alien Planet Plants and Terrain)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/alien-biosphere-brush-head-fb434803",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/22710/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1060
     }
   ]
 }

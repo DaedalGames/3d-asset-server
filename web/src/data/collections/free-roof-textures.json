@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-23T15:22:50.937Z",
+  "updatedAt": "2026-12-13T19:31:12.313Z",
   "assets": [
     {
       "id": "polyhaven:roof_09",
@@ -631,14 +631,14 @@
       "maxResolution": "8k"
     },
     {
-      "id": "blenderkit:8731d4a4-11bb-45b2-a054-96ef06ae6e2a",
+      "id": "blenderkit:81fa561f-c401-405f-9bac-64d7da61cede",
       "provider": "blenderkit",
-      "title": "Shingle Roof Tiles Dark",
+      "title": "Metal Roof",
       "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/8731d4a4-11bb-45b2-a054-96ef06ae6e2a/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/bf861a6f6fe2437d9da3fb778c70ae82/files/thumbnail_6427eb10-333f-407a-9ddc-2d0e9ee2bf75.png.512x512_q85_crop-%2C.png",
+      "url": "https://www.blendkit.com/asset-gallery-detail/81fa561f-c401-405f-9bac-64d7da61cede/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/cea269bbe8d241e893e3cc2917cf24ab/files/thumbnail_2586b69b-0960-4723-9b13-cf1e6959b512.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
-      "author": "James Middleton",
+      "author": "SubVis Creative",
       "license": {
         "name": "Royalty Free",
         "url": "https://www.blendkit.com/docs/licenses/",

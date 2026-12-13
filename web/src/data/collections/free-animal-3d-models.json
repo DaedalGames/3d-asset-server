@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-11T21:23:10.570Z",
+  "updatedAt": "2026-12-13T19:29:26.179Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -606,12 +606,12 @@
       ]
     },
     {
-      "id": "polyfork:linen-wrapped-mummy-499cd9",
+      "id": "polyfork:field-sheep-6e8829",
       "provider": "polyfork",
-      "title": "Linen-Wrapped Mummy",
+      "title": "Field Sheep",
       "type": "model",
-      "url": "https://polyfork.dev/asset/linen-wrapped-mummy-499cd9",
-      "thumbnailUrl": "https://polyfork.dev/files/linen-wrapped-mummy-499cd9/renders/hero.png",
+      "url": "https://polyfork.dev/asset/field-sheep-6e8829",
+      "thumbnailUrl": "https://polyfork.dev/files/field-sheep-6e8829/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -626,16 +626,16 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4964,
+      "polyCount": 2492,
       "rigged": true
     },
     {
-      "id": "polyfork:linen-wrapped-mummy-base",
+      "id": "polyfork:office-worker-base",
       "provider": "polyfork",
-      "title": "Linen wrapped mummy",
+      "title": "Office worker",
       "type": "model",
-      "url": "https://polyfork.dev/asset/linen-wrapped-mummy-base",
-      "thumbnailUrl": "https://polyfork.dev/files/linen-wrapped-mummy-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/office-worker-base",
+      "thumbnailUrl": "https://polyfork.dev/files/office-worker-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -650,7 +650,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4964,
+      "polyCount": 4988,
       "rigged": true
     }
   ]
