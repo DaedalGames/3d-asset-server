@@ -11,7 +11,7 @@
       "Robot Vacuum"
     ]
   },
-  "updatedAt": "2026-12-12T20:05:55.265Z",
+  "updatedAt": "2026-12-14T21:38:16.934Z",
   "assets": [
     {
       "id": "blenderkit:45eeaaf4-55ae-4a19-973f-3eb45fde20aa",
@@ -82,26 +82,6 @@
       ],
       "polyCount": 1872,
       "rigged": true
-    },
-    {
-      "id": "wikimediacommons:ViBot_il_robot_di_maggior_successo_01.stl",
-      "provider": "wikimediacommons",
-      "title": "ViBot il robot di maggior successo 01",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:ViBot_il_robot_di_maggior_successo_01.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/ViBot_il_robot_di_maggior_successo_01.stl/960px-ViBot_il_robot_di_maggior_successo_01.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Giacomo Alessandroni",
-      "license": {
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
     },
     {
       "id": "opengameart:robot-5",
@@ -653,6 +633,30 @@
       "formats": [
         "glb"
       ]
+    },
+    {
+      "id": "polyfork:autonomous-mobile-robot-0d4a64",
+      "provider": "polyfork",
+      "title": "Autonomous Mobile Robot",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/autonomous-mobile-robot-0d4a64",
+      "thumbnailUrl": "https://polyfork.dev/files/autonomous-mobile-robot-0d4a64/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1870,
+      "rigged": true
     }
   ]
 }

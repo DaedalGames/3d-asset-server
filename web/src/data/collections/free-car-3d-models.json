@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-12-10T20:10:29.795Z",
+  "updatedAt": "2026-12-14T21:34:42.393Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -555,30 +555,6 @@
       ]
     },
     {
-      "id": "polyfork:model-of-a-gt3-32b70d",
-      "provider": "polyfork",
-      "title": "GT3 Gymkhana Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/model-of-a-gt3-32b70d",
-      "thumbnailUrl": "https://polyfork.dev/files/model-of-a-gt3-32b70d/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2802,
-      "rigged": true
-    },
-    {
       "id": "grab3d:bumper-car",
       "provider": "grab3d",
       "title": "Bumper Car",
@@ -671,6 +647,30 @@
         "obj"
       ],
       "polyCount": 4030,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:police-patrol-car-1ad7b3",
+      "provider": "polyfork",
+      "title": "Police Patrol Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/police-patrol-car-1ad7b3",
+      "thumbnailUrl": "https://polyfork.dev/files/police-patrol-car-1ad7b3/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3630,
       "rigged": true
     }
   ]

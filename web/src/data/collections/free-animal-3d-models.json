@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-13T19:29:26.179Z",
+  "updatedAt": "2026-12-14T21:34:00.294Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -606,12 +606,12 @@
       ]
     },
     {
-      "id": "polyfork:field-sheep-6e8829",
+      "id": "polyfork:police-officer-base",
       "provider": "polyfork",
-      "title": "Field Sheep",
+      "title": "Police officer",
       "type": "model",
-      "url": "https://polyfork.dev/asset/field-sheep-6e8829",
-      "thumbnailUrl": "https://polyfork.dev/files/field-sheep-6e8829/renders/hero.png",
+      "url": "https://polyfork.dev/asset/police-officer-base",
+      "thumbnailUrl": "https://polyfork.dev/files/police-officer-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -626,16 +626,16 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 2492,
+      "polyCount": 4994,
       "rigged": true
     },
     {
-      "id": "polyfork:office-worker-base",
+      "id": "polyfork:saddled-dromedary-base",
       "provider": "polyfork",
-      "title": "Office worker",
+      "title": "Saddled dromedary",
       "type": "model",
-      "url": "https://polyfork.dev/asset/office-worker-base",
-      "thumbnailUrl": "https://polyfork.dev/files/office-worker-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/saddled-dromedary-base",
+      "thumbnailUrl": "https://polyfork.dev/files/saddled-dromedary-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -650,7 +650,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4988,
+      "polyCount": 3936,
       "rigged": true
     }
   ]
