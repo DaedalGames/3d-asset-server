@@ -1,0 +1,750 @@
+{
+  "slug": "free-door-3d-models",
+  "search": {
+    "q": "door",
+    "types": [
+      "model"
+    ],
+    "free": true,
+    "exclude": [
+      "Door Handle",
+      "Door Side Bracket",
+      "Cabinet",
+      "DRC Practice",
+      "Door Panel",
+      "Door Hinge",
+      "DOOR FIXTURE",
+      "Egyptian",
+      "Door debris"
+    ]
+  },
+  "updatedAt": "2026-12-15T02:20:49.908Z",
+  "assets": [
+    {
+      "id": "polyhaven:large_castle_door",
+      "provider": "polyhaven",
+      "title": "Large Castle Door",
+      "type": "model",
+      "url": "https://polyhaven.com/a/large_castle_door",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/large_castle_door.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Tina",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 12640
+    },
+    {
+      "id": "blenderkit:5b017692-720c-4d46-942a-3e69bb30d817",
+      "provider": "blenderkit",
+      "title": "Animated Interior Door",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/5b017692-720c-4d46-942a-3e69bb30d817/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/63da78a8ea3c4eeb94e938e701fcada9/files/thumbnail_4f39c9a8-b560-4a36-80a0-d0626424d1c5.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "John Martin",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "polyCount": 5196,
+      "animated": true
+    },
+    {
+      "id": "threedassets:underground-mine-and-shaft-works-ventilation-airlock-d-00d2af85",
+      "provider": "threedassets",
+      "title": "Ventilation airlock door (Underground Mine and Shaft Works)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/underground-mine-and-shaft-works-ventilation-airlock-d-00d2af85",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/24504/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 348,
+      "animated": true
+    },
+    {
+      "id": "polyfork:platform-screen-door-run-1fd089",
+      "provider": "polyfork",
+      "title": "Platform Screen Door Run",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/platform-screen-door-run-1fd089",
+      "thumbnailUrl": "https://polyfork.dev/files/platform-screen-door-run-1fd089/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1194,
+      "rigged": true
+    },
+    {
+      "id": "scenario:scenario_asset_CDLaBHovDdLeKXQf7P1GawGV",
+      "provider": "scenario",
+      "title": "Scifi metal door with details",
+      "type": "model",
+      "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/tree/main/assets/scenario_asset_CDLaBHovDdLeKXQf7P1GawGV",
+      "thumbnailUrl": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_CDLaBHovDdLeKXQf7P1GawGV/preview.jpg",
+      "downloadable": true,
+      "author": "Scenario",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "blend"
+      ]
+    },
+    {
+      "id": "opengameart:wood-door",
+      "provider": "opengameart",
+      "title": "wood door",
+      "type": "model",
+      "url": "https://opengameart.org/content/wood-door",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/door_3.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "grab3d:revolving-door",
+      "provider": "grab3d",
+      "title": "Revolving Door",
+      "type": "model",
+      "url": "https://grab3d.com/models/buildings/revolving-door/",
+      "thumbnailUrl": "https://grab3d.com/m/revolving-door/revolving-door-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "gazebofuel:OpenRobotics:Hinged door",
+      "provider": "gazebofuel",
+      "title": "Hinged door",
+      "type": "model",
+      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Hinged%20door",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Hinged%20door/tip/files/thumbnails/1.png",
+      "downloadable": true,
+      "author": "OpenRobotics",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "cgtrader:classic-door-c5469c76-2448-4b36-b927-ef514bdd81b8",
+      "provider": "cgtrader",
+      "title": "Classic Door",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/architectural/door/classic-door-c5469c76-2448-4b36-b927-ef514bdd81b8",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/6wCAfKkgeWwntJt5AJUwhUhk/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Door2%20.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "fbx",
+        "obj",
+        "jpg"
+      ]
+    },
+    {
+      "id": "polyhaven:rollershutter_door",
+      "provider": "polyhaven",
+      "title": "Rollershutter Door",
+      "type": "model",
+      "url": "https://polyhaven.com/a/rollershutter_door",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/rollershutter_door.png?width=512&height=512",
+      "downloadable": true,
+      "author": "MP",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 1104
+    },
+    {
+      "id": "blenderkit:f7627554-45b0-4d0b-bcd8-c689450cf7e3",
+      "provider": "blenderkit",
+      "title": "Door MF",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/f7627554-45b0-4d0b-bcd8-c689450cf7e3/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/cf2e7d718cc6472b906e9ae35468009f/files/thumbnail_cbac0318-c0ca-4ce3-8e1d-5e075b98c41a.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Sanjin LA",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "1k",
+      "polyCount": 7572
+    },
+    {
+      "id": "threedassets:vampire-crypt-and-gothic-cathedral-portal-door-open-dee5cf7d",
+      "provider": "threedassets",
+      "title": "Portal Door Open (Vampire Crypt and Gothic Cathedral)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/vampire-crypt-and-gothic-cathedral-portal-door-open-dee5cf7d",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/22957/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1116
+    },
+    {
+      "id": "polyfork:iron-bound-door-e0e953",
+      "provider": "polyfork",
+      "title": "Iron-Bound Door",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/iron-bound-door-e0e953",
+      "thumbnailUrl": "https://polyfork.dev/files/iron-bound-door-e0e953/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 768,
+      "rigged": true
+    },
+    {
+      "id": "scenario:scenario_asset_GN2PtfF8pL61mgLoYHPMs2Ns",
+      "provider": "scenario",
+      "title": "A wooden arched door with iron hinges and a handle is set in a stone…",
+      "type": "model",
+      "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/tree/main/assets/scenario_asset_GN2PtfF8pL61mgLoYHPMs2Ns",
+      "thumbnailUrl": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_GN2PtfF8pL61mgLoYHPMs2Ns/preview.jpg",
+      "downloadable": true,
+      "author": "Scenario",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ]
+    },
+    {
+      "id": "opengameart:wooden-door-0",
+      "provider": "opengameart",
+      "title": "Wooden Door",
+      "type": "model",
+      "url": "https://opengameart.org/content/wooden-door-0",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Wooden%20Door%20Preview.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgtrader:door-vintage",
+      "provider": "cgtrader",
+      "title": "Door-Vintage two doors with walls",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/architectural/door/door-vintage",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/87wAaAmY4jjYWgheDfUaNqzz/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Untitled1.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "max",
+        "obj"
+      ]
+    },
+    {
+      "id": "blenderkit:80f0bac0-1b13-4175-965c-ec5c97118ab1",
+      "provider": "blenderkit",
+      "title": "Window with sliding door",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/80f0bac0-1b13-4175-965c-ec5c97118ab1/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/b54701c98bdf422b91780a0dd975e2ce/files/thumbnail_c78be56d-3043-4520-b59c-9aeae2a44338.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Robert Restu Pambudi",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 546
+    },
+    {
+      "id": "threedassets:vampire-crypt-and-gothic-cathedral-portal-door-35e02a92",
+      "provider": "threedassets",
+      "title": "Portal Door (Vampire Crypt and Gothic Cathedral)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/vampire-crypt-and-gothic-cathedral-portal-door-35e02a92",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/22956/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1116,
+      "animated": true
+    },
+    {
+      "id": "polyfork:lift-landing-door-0e2c02",
+      "provider": "polyfork",
+      "title": "Lift Landing Door",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/lift-landing-door-0e2c02",
+      "thumbnailUrl": "https://polyfork.dev/files/lift-landing-door-0e2c02/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 918,
+      "rigged": true
+    },
+    {
+      "id": "lazytextures:models:Door01",
+      "provider": "lazytextures",
+      "title": "Door01",
+      "type": "model",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FModels%2Farchviz%2FDoor01&name=Door01",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Models/archviz/Door01/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "fbx",
+        "zip"
+      ]
+    },
+    {
+      "id": "cgtrader:door-collection-vol-1",
+      "provider": "cgtrader",
+      "title": "24 Doors collection - Vol 1",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/architectural/door/door-collection-vol-1",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/EB73WRrfbzDyiGFwe76stG7J/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/COVER.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "max",
+        "3ds",
+        "dae",
+        "fbx",
+        "obj"
+      ]
+    },
+    {
+      "id": "blenderkit:68fdd19e-2bc8-4a21-b169-4af2550996cd",
+      "provider": "blenderkit",
+      "title": "Wooden Door",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/68fdd19e-2bc8-4a21-b169-4af2550996cd/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/36281494584f4405b0c62a669a77f270/files/thumbnail_b18611f9-0d55-4d4a-8074-74eb2169bc7c.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nick Kotik",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 6394
+    },
+    {
+      "id": "threedassets:bedroom-and-living-room-furniture-wardrobe-2-door-de288b64",
+      "provider": "threedassets",
+      "title": "Wardrobe 2 Door (Bedroom and Living Room Furniture)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/bedroom-and-living-room-furniture-wardrobe-2-door-de288b64",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/38805/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1040,
+      "animated": true
+    },
+    {
+      "id": "polyfork:barred-cell-door-571e9c",
+      "provider": "polyfork",
+      "title": "Barred Cell Door",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/barred-cell-door-571e9c",
+      "thumbnailUrl": "https://polyfork.dev/files/barred-cell-door-571e9c/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 570,
+      "rigged": true
+    },
+    {
+      "id": "opengameart:sewer-door",
+      "provider": "opengameart",
+      "title": "Sewer Door",
+      "type": "model",
+      "url": "https://opengameart.org/content/sewer-door",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/untitled_18.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "grab3d:upright-freezer",
+      "provider": "grab3d",
+      "title": "Upright Glass Door Freezer",
+      "type": "model",
+      "url": "https://grab3d.com/models/furniture/upright-freezer/",
+      "thumbnailUrl": "https://grab3d.com/m/upright-freezer/upright-freezer-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "lazytextures:models:Door02",
+      "provider": "lazytextures",
+      "title": "Door02",
+      "type": "model",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FModels%2Farchviz%2FDoor02&name=Door02",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Models/archviz/Door02/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "fbx",
+        "zip"
+      ]
+    },
+    {
+      "id": "wikimediacommons:0_A.D._hele_gate_door.stl",
+      "provider": "wikimediacommons",
+      "title": "0 A.D. hele gate door",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._hele_gate_door.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/0_A.D._hele_gate_door.stl/960px-0_A.D._hele_gate_door.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Wildfire Games ( https://wildfiregames.com/ )",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "sketchfab:a141bf6543534b509a71b286f8bf74c8",
+      "provider": "sketchfab",
+      "title": "False door",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-a141bf6543534b509a71b286f8bf74c8",
+      "thumbnailUrl": "https://media.sketchfab.com/models/a141bf6543534b509a71b286f8bf74c8/thumbnails/8b54d0d98b43408bb51493214103e540/024073e4cdbb43e7931aadac6cdeb589.jpeg",
+      "downloadable": false,
+      "author": "danielpett",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 1399738
+    },
+    {
+      "id": "cgtrader:wooden-door-dcf7c362-03f0-4cd5-8690-88308a827ebf",
+      "provider": "cgtrader",
+      "title": "Wooden Door",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/architectural/door/wooden-door-dcf7c362-03f0-4cd5-8690-88308a827ebf",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/m5ZuxpqHvRxdcCoB6nY39x9p/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Door3.1.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "obj",
+        "fbx"
+      ]
+    },
+    {
+      "id": "blenderkit:7f09fd45-8ad1-4398-aa6b-d813fe3e5da7",
+      "provider": "blenderkit",
+      "title": "Minimalist Wooden Door with Rig",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/7f09fd45-8ad1-4398-aa6b-d813fe3e5da7/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/2781fa16cc7a4d4b9bf63c56eef2b969/files/thumbnail_eedccb89-2d2c-4327-ab6e-d15f2d219c73.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Zulian Firmansyah",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 926,
+      "rigged": true
+    },
+    {
+      "id": "threedassets:spacecraft-thermal-test-chamber-chamber-end-door-449dc4c4",
+      "provider": "threedassets",
+      "title": "Chamber End Door (Spacecraft Thermal Test Chamber)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/spacecraft-thermal-test-chamber-chamber-end-door-449dc4c4",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/32024/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 8808
+    },
+    {
+      "id": "polyfork:evergreen-door-wreath-b126aa",
+      "provider": "polyfork",
+      "title": "Evergreen Door Wreath",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/evergreen-door-wreath-b126aa",
+      "thumbnailUrl": "https://polyfork.dev/files/evergreen-door-wreath-b126aa/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 770,
+      "rigged": true
+    },
+    {
+      "id": "opengameart:simple-jail-door",
+      "provider": "opengameart",
+      "title": "Simple jail door",
+      "type": "model",
+      "url": "https://opengameart.org/content/simple-jail-door",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/jaildoor.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "grab3d:saloon-doors",
+      "provider": "grab3d",
+      "title": "Saloon Doors",
+      "type": "model",
+      "url": "https://grab3d.com/models/props/saloon-doors/",
+      "thumbnailUrl": "https://grab3d.com/m/saloon-doors/saloon-doors-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "wikimediacommons:0_A.D._rome_siege_gate_door.stl",
+      "provider": "wikimediacommons",
+      "title": "0 A.D. rome siege gate door",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._rome_siege_gate_door.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/0_A.D._rome_siege_gate_door.stl/960px-0_A.D._rome_siege_gate_door.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Wildfire Games ( https://wildfiregames.com/ )",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    }
+  ]
+}

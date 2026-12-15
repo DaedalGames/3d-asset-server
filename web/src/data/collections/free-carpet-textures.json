@@ -1,0 +1,630 @@
+{
+  "slug": "free-carpet-textures",
+  "search": {
+    "q": "carpet",
+    "types": [
+      "material",
+      "texture"
+    ],
+    "free": true,
+    "exclude": [
+      "Grassy Carpet",
+      "Moss Carpet"
+    ]
+  },
+  "updatedAt": "2026-12-15T02:20:30.717Z",
+  "assets": [
+    {
+      "id": "polyhaven:dirty_carpet",
+      "provider": "polyhaven",
+      "title": "Dirty Carpet",
+      "type": "material",
+      "url": "https://polyhaven.com/a/dirty_carpet",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/dirty_carpet.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Rohit Seervi",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:ed4605be-941b-439c-8fac-c5df7d8205bf",
+      "provider": "blenderkit",
+      "title": "Carpet fabric",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/ed4605be-941b-439c-8fac-c5df7d8205bf/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/0e3d204f234e4f4e9ff170ed337aece7/files/thumbnail_103fcc04-32c4-499a-a8f1-4a256146587e.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Mat Karmon",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "ambientcg:Carpet016",
+      "provider": "ambientcg",
+      "title": "Carpet 016",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Carpet016",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Carpet016.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "texturecan:614",
+      "provider": "texturecan",
+      "title": "Blue Pile Carpet with Thick Strands",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/614/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/fabrics_0085/fabrics_0085_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "cgbookcase:basic-carpet-01",
+      "provider": "cgbookcase",
+      "title": "Basic Carpet 01",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/basic-carpet-01",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Basic_carpet_01_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedtexel:grey-carpet-pbr-material",
+      "provider": "threedtexel",
+      "title": "Grey Carpet – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/grey-carpet-pbr-material/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/04/freepik-20250430141611uzZD-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "itchio:joshpowlison/carpet-textures",
+      "provider": "itchio",
+      "title": "Carpet Textures",
+      "type": "texture",
+      "url": "https://joshpowlison.itch.io/carpet-textures",
+      "thumbnailUrl": "https://img.itch.zone/aW1hZ2UvMjc5MzI1LzEzNTU2NTkuanBn/315x250%23c/TBox8M.jpg",
+      "downloadable": false,
+      "author": "Josh Powlison",
+      "free": true
+    },
+    {
+      "id": "threedtextures:fabric-carpet-001",
+      "provider": "threedtextures",
+      "title": "Fabric Carpet 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2021/01/21/fabric-carpet-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2021/01/Material_1740.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "blenderkit:d77c0491-2f82-4082-a534-d7db465ff633",
+      "provider": "blenderkit",
+      "title": "Old Dirty Carpet",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/d77c0491-2f82-4082-a534-d7db465ff633/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/c4766821cd434c48b4c33ad8867a1d8e/files/thumbnail_a28c0a5b-ea1a-45b2-b937-31ff9f8ad070.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Seamus Robertson",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "ambientcg:Carpet012",
+      "provider": "ambientcg",
+      "title": "Carpet 012",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Carpet012",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Carpet012.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "sharetextures:carpet-floor-5-1",
+      "provider": "sharetextures",
+      "title": "Carpet Floor 5-1",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/floor/carpet-floor-5-1",
+      "thumbnailUrl": "https://images.sharetextures.com/u/carpet_floor_5-1-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "texturecan:542",
+      "provider": "texturecan",
+      "title": "Beige Rug (Carpet) with Brown Zigzag Diamond Pattern",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/542/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/fabrics_0078/fabrics_0078_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "itchio:andy1008wwww-del/psx-cubicle-carpet-texture-sample",
+      "provider": "itchio",
+      "title": "PSX Cubicle & Carpet Texture Sample",
+      "type": "texture",
+      "url": "https://andy1008wwww-del.itch.io/psx-cubicle-carpet-texture-sample",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMxNzcyNTIzLnBuZw==/315x250%23c/rsarGv.png",
+      "downloadable": false,
+      "author": "andy1008wwww-del",
+      "free": true
+    },
+    {
+      "id": "sharetextures:carpet_8",
+      "provider": "sharetextures",
+      "title": "Carpet 8",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/fabric/carpet_8",
+      "thumbnailUrl": "https://images.sharetextures.com/u/8f9a9ef7-30d0-41b1-a865-d82f7ff64b92.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:27b46ea7-bae0-4efb-8006-0dce41b60157",
+      "provider": "blenderkit",
+      "title": "Persian Rug Carpet 2",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/27b46ea7-bae0-4efb-8006-0dce41b60157/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/1dc1c62144ee4aad9bae4bc869a69741/files/thumbnail_345bbbc1-69a9-45ce-8deb-71554d15e829.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Mohid Tahir",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "texturecan:541",
+      "provider": "texturecan",
+      "title": "Beige Rug Texture (Carpet) with Orange Diamond Pattern",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/541/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/fabrics_0077/fabrics_0077_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "opengameart:carpet-texture-red-seamless-texture-with-normalmap",
+      "provider": "opengameart",
+      "title": "Carpet Texture - Red - Seamless Texture with normalmap",
+      "type": "texture",
+      "url": "https://opengameart.org/content/carpet-texture-red-seamless-texture-with-normalmap",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/RedCarpet_T.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "ambientcg:Carpet001",
+      "provider": "ambientcg",
+      "title": "Carpet 001",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Carpet001",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Carpet001.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "itchio:vordrstudios/small-modern-carpet-pack",
+      "provider": "itchio",
+      "title": "Small Modern Carpet Pack",
+      "type": "texture",
+      "url": "https://vordrstudios.itch.io/small-modern-carpet-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI5Mjc2OTc0LnBuZw==/315x250%23c/7pM3Pz.png",
+      "downloadable": false,
+      "author": "Vordr Studios",
+      "free": true
+    },
+    {
+      "id": "blenderkit:c6272289-2534-4f1f-987f-a25b4c191c46",
+      "provider": "blenderkit",
+      "title": "Carpet Gray Smooth",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/c6272289-2534-4f1f-987f-a25b4c191c46/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/fe17ff1055b84f4cbcdbe573cf8a594d/files/thumbnail_06030b18-b798-411d-bfd4-0398d5ac2d83.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "James Middleton",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "sharetextures:carpet_floor_7",
+      "provider": "sharetextures",
+      "title": "Carpet Floor 7",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/floor/carpet_floor_7",
+      "thumbnailUrl": "https://images.sharetextures.com/u/carpet_floor_7-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "texturecan:540",
+      "provider": "texturecan",
+      "title": "Beige Rug or Carpet Texture",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/540/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/fabrics_0076/fabrics_0076_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "opengameart:fabric-green-carpet-seamless-texture-with-normalmap",
+      "provider": "opengameart",
+      "title": "Fabric - Green Carpet - Seamless Texture With Normalmap",
+      "type": "texture",
+      "url": "https://opengameart.org/content/fabric-green-carpet-seamless-texture-with-normalmap",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/GreenCarpet2_T.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "ambientcg:Carpet015",
+      "provider": "ambientcg",
+      "title": "Carpet 015",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Carpet015",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Carpet015.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "threedtextures:fabric-rug-008",
+      "provider": "threedtextures",
+      "title": "Fabric Rug 008",
+      "type": "material",
+      "url": "https://3dtextures.me/2021/04/16/fabric-rug-008/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2021/04/Material_1811.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "itchio:benxxsomething/multicolorcarpettextures",
+      "provider": "itchio",
+      "title": "Assorted Color Carpet Textures - 1024x1024",
+      "type": "texture",
+      "url": "https://benxxsomething.itch.io/multicolorcarpettextures",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzgwMzEwNTUucG5n/315x250%23c/R%2FKBG%2B.png",
+      "downloadable": false,
+      "author": "Benxxsomething",
+      "free": true
+    },
+    {
+      "id": "blenderkit:28f835f9-a566-49e8-b6ff-98e0a7355a8d",
+      "provider": "blenderkit",
+      "title": "Persian Rug Carpet 1",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/28f835f9-a566-49e8-b6ff-98e0a7355a8d/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/822114135a5049ada42faf28227b9fd1/files/thumbnail_497e47b3-d2af-40d9-9e98-88671e5aea86.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Mohid Tahir",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "ambientcg:Carpet014",
+      "provider": "ambientcg",
+      "title": "Carpet 014",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Carpet014",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Carpet014.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "sharetextures:carpet-15",
+      "provider": "sharetextures",
+      "title": "Carpet 15",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/floor/carpet-15",
+      "thumbnailUrl": "https://images.sharetextures.com/u/61c64cd8-9746-499e-9bda-462edf40e3c8-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "texturecan:166",
+      "provider": "texturecan",
+      "title": "Carpet or Rug Texture",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/166/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/fabric_0026/fabric_0026_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:0652f9a4-01cd-499a-9233-2cdb18079680",
+      "provider": "blenderkit",
+      "title": "PBR Light Carpet Photogrammetry 4K",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/0652f9a4-01cd-499a-9233-2cdb18079680/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/dcd38df7e8be4eb7abfdd0c18a50dbe4/files/thumbnail_3028b83f-9411-4a2f-8beb-d80def3b0b8e.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "MontagID Denhal",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedtextures:fabric-rug-007",
+      "provider": "threedtextures",
+      "title": "Fabric Rug 007",
+      "type": "material",
+      "url": "https://3dtextures.me/2020/10/08/fabric-rug-007/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2020/10/Material_1649.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "opengameart:carpet-texture-blue-seamless-texture-with-normalmap",
+      "provider": "opengameart",
+      "title": "Carpet Texture - Blue - Seamless Texture with normalmap",
+      "type": "texture",
+      "url": "https://opengameart.org/content/carpet-texture-blue-seamless-texture-with-normalmap",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/BlueCarpet_T.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "sharetextures:carpet_9",
+      "provider": "sharetextures",
+      "title": "Carpet 9",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/fabric/carpet_9",
+      "thumbnailUrl": "https://images.sharetextures.com/u/c409bde6-a107-420a-810b-d9fc48b66089.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "ambientcg:Carpet013",
+      "provider": "ambientcg",
+      "title": "Carpet 013",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Carpet013",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Carpet013.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "texturecan:148",
+      "provider": "texturecan",
+      "title": "Wool Carpet Texture",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/148/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/fabric_0022/fabric_0022_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    }
+  ]
+}

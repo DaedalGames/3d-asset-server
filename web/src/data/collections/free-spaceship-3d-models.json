@@ -1,0 +1,696 @@
+{
+  "slug": "free-spaceship-3d-models",
+  "search": {
+    "q": "spaceship",
+    "types": [
+      "model"
+    ],
+    "free": true,
+    "exclude": [
+      "A small, sleek",
+      "Dashboarda",
+      "Statue"
+    ]
+  },
+  "updatedAt": "2026-12-15T02:20:53.716Z",
+  "assets": [
+    {
+      "id": "threedassets:spaceship-deck-kit-spaceship-deck-kit-deck-scene-0ea59b80",
+      "provider": "threedassets",
+      "title": "Forward deck walk-through (Spaceship Interior Deck Kit)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/spaceship-deck-kit-spaceship-deck-kit-deck-scene-0ea59b80",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/12599/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 26236
+    },
+    {
+      "id": "blenderkit:74508ba5-2aeb-4bfb-a0b6-f0aff59f4534",
+      "provider": "blenderkit",
+      "title": "Munificent Class Star Frigate Spaceship",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/74508ba5-2aeb-4bfb-a0b6-f0aff59f4534/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/0141640437134f98a9021e62e68dad0d/files/thumbnail_a4d50473-3773-4487-acf1-b1b5d9b81c48.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "AnonmalyFound",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "1k",
+      "polyCount": 111518
+    },
+    {
+      "id": "grab3d:low-poly-spaceship",
+      "provider": "grab3d",
+      "title": "Low Poly Spaceship",
+      "type": "model",
+      "url": "https://grab3d.com/models/sci-fi/low-poly-spaceship/",
+      "thumbnailUrl": "https://grab3d.com/m/low-poly-spaceship/low-poly-spaceship-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "opengameart:spaceship-10",
+      "provider": "opengameart",
+      "title": "SpaceShip",
+      "type": "model",
+      "url": "https://opengameart.org/content/spaceship-10",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Ship.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "quaternius:ultimatespaceships",
+      "provider": "quaternius",
+      "title": "Ultimate Spaceships Pack",
+      "type": "model",
+      "url": "https://quaternius.com/packs/ultimatespaceships.html",
+      "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/ultimatespaceships.jpg",
+      "downloadable": false,
+      "author": "Quaternius",
+      "free": true
+    },
+    {
+      "id": "threedassets:interstellar-fleet-modular-starships-fleet-core-lineup-051c5b07",
+      "provider": "threedassets",
+      "title": "Fleet core lineup (Modular Spaceships and Space Fleet)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/interstellar-fleet-modular-starships-fleet-core-lineup-051c5b07",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/19223/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 75032
+    },
+    {
+      "id": "blenderkit:6bbcfb41-4ace-49e0-880d-d4876bbad6ce",
+      "provider": "blenderkit",
+      "title": "JRV042 Science Spaceship",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/6bbcfb41-4ace-49e0-880d-d4876bbad6ce/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/a466d20a923a493dab1d45ad3d06fdd8/files/thumbnail_fc62211c-2179-4c4a-bd01-3b580cf12e40.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "OuterSpaceSimon",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 2005811
+    },
+    {
+      "id": "cgtrader:spaceship-d6458e2b-a39f-4c02-9f97-a841eed5fd86",
+      "provider": "cgtrader",
+      "title": "SpaceShip",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/space/spaceship/spaceship-d6458e2b-a39f-4c02-9f97-a841eed5fd86",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/MdSGSSeuvUgehiSfKzVLFjaL/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Previwe6.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "fbx",
+        "blend"
+      ],
+      "rigged": true
+    },
+    {
+      "id": "grab3d:spaceship",
+      "provider": "grab3d",
+      "title": "Spaceship",
+      "type": "model",
+      "url": "https://grab3d.com/models/sci-fi/spaceship/",
+      "thumbnailUrl": "https://grab3d.com/m/spaceship/spaceship-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "quaternius:spaceships",
+      "provider": "quaternius",
+      "title": "Spaceships Pack",
+      "type": "model",
+      "url": "https://quaternius.com/packs/spaceships.html",
+      "thumbnailUrl": "https://quaternius.com/assets/images/thumbnails/spaceships.jpg",
+      "downloadable": false,
+      "author": "Quaternius",
+      "free": true
+    },
+    {
+      "id": "threedassets:spaceship-deck-kit-spaceship-deck-kit-junctions-scene-d5e7b35a",
+      "provider": "threedassets",
+      "title": "Junction and door examples (Spaceship Interior Deck Kit)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/spaceship-deck-kit-spaceship-deck-kit-junctions-scene-d5e7b35a",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/12598/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 10820
+    },
+    {
+      "id": "grab3d:cargo-spaceship",
+      "provider": "grab3d",
+      "title": "Cargo Spaceship",
+      "type": "model",
+      "url": "https://grab3d.com/models/sci-fi/cargo-spaceship/",
+      "thumbnailUrl": "https://grab3d.com/m/cargo-spaceship/cargo-spaceship-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "opengameart:civilian-spaceship",
+      "provider": "opengameart",
+      "title": "Civilian spaceship",
+      "type": "model",
+      "url": "https://opengameart.org/content/civilian-spaceship",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/render6_2.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "polyfork:interceptor-9d2289",
+      "provider": "polyfork",
+      "title": "Interceptor",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/interceptor-9d2289",
+      "thumbnailUrl": "https://polyfork.dev/files/interceptor-9d2289/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3570,
+      "rigged": true
+    },
+    {
+      "id": "threedassets:interstellar-fleet-modular-starships-orbital-logistics-4a65c9aa",
+      "provider": "threedassets",
+      "title": "Orbital logistics (Modular Spaceships and Space Fleet)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/interstellar-fleet-modular-starships-orbital-logistics-4a65c9aa",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/19224/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 14484
+    },
+    {
+      "id": "blenderkit:dfe12646-d42c-45c3-8f2d-6c3b3108816c",
+      "provider": "blenderkit",
+      "title": "Kezrek G1 Spaceship",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/dfe12646-d42c-45c3-8f2d-6c3b3108816c/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/fe145f3d1b58479cbe863ac70e5f93db/files/thumbnail_1b5c81f4-a31e-4a2b-a174-dc2aacc5cc75.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "AnonmalyFound",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "polyCount": 12024
+    },
+    {
+      "id": "grab3d:sci-fi-spaceship",
+      "provider": "grab3d",
+      "title": "Sci-Fi Spaceship",
+      "type": "model",
+      "url": "https://grab3d.com/models/sci-fi/sci-fi-spaceship/",
+      "thumbnailUrl": "https://grab3d.com/m/sci-fi-spaceship/sci-fi-spaceship-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "opengameart:spaceship-3d-model3-blend",
+      "provider": "opengameart",
+      "title": "Spaceship 3D Model#3 (.blend)",
+      "type": "model",
+      "url": "https://opengameart.org/content/spaceship-3d-model3-blend",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/ship03.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgtrader:desert-spaceship-sci-fi-vehicle",
+      "provider": "cgtrader",
+      "title": "Desert Spaceship - Sci Fi Vehicle",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/vehicle/sci-fi-vehicle/desert-spaceship-sci-fi-vehicle",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/3KSmPqojbDJtpUBGUZ2CERy4/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/untitled.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "fbx",
+        "gltf",
+        "obj"
+      ]
+    },
+    {
+      "id": "polyfork:gunship-d2c5a9",
+      "provider": "polyfork",
+      "title": "Gunship",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/gunship-d2c5a9",
+      "thumbnailUrl": "https://polyfork.dev/files/gunship-d2c5a9/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3638,
+      "rigged": true
+    },
+    {
+      "id": "threedassets:spaceship-deck-kit-spaceship-deck-kit-st-10f177e9-starter-scene",
+      "provider": "threedassets",
+      "title": "Deck showroom (Spaceship Interior Deck Kit)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/spaceship-deck-kit-spaceship-deck-kit-st-10f177e9-starter-scene",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/12597/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 21260
+    },
+    {
+      "id": "blenderkit:3428aa90-676d-4855-ac50-d82674343154",
+      "provider": "blenderkit",
+      "title": "Low-poly spaceship",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/3428aa90-676d-4855-ac50-d82674343154/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/edd08a35836d4e5d9561d371bea2f7b4/files/thumbnail_4577287c-35be-4c00-9a36-dae3b114002d.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "ikz3d a.kz",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "polyCount": 1531
+    },
+    {
+      "id": "opengameart:faction7-spaceship-att5-3d",
+      "provider": "opengameart",
+      "title": "Faction7 Spaceship ATT5 3D",
+      "type": "model",
+      "url": "https://opengameart.org/content/faction7-spaceship-att5-3d",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/att5_render.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgtrader:spaceship-tug",
+      "provider": "cgtrader",
+      "title": "SPACESHIP Tug",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/space/spaceship/spaceship-tug",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/j6MfebGJTos6dFY64N5myh8g/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Ship_Tug_Image_1b.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "fbx",
+        "gltf",
+        "obj"
+      ]
+    },
+    {
+      "id": "polyfork:cargo-freighter-d89fdc",
+      "provider": "polyfork",
+      "title": "Cargo Freighter",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/cargo-freighter-d89fdc",
+      "thumbnailUrl": "https://polyfork.dev/files/cargo-freighter-d89fdc/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4310,
+      "rigged": true
+    },
+    {
+      "id": "threedassets:interstellar-fleet-modular-starships-cru-30c6f5fe-starter-scene",
+      "provider": "threedassets",
+      "title": "Cruiser dry dock (Modular Spaceships and Space Fleet)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/interstellar-fleet-modular-starships-cru-30c6f5fe-starter-scene",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/19222/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 14964
+    },
+    {
+      "id": "blenderkit:a0177312-eb4c-4a03-b1fe-d34a98e2736b",
+      "provider": "blenderkit",
+      "title": "Spaceship",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/a0177312-eb4c-4a03-b1fe-d34a98e2736b/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/21c912a4db5d4e7b9f91e65f8db4d193/files/thumbnail_befcbb99-04f1-4e26-a017-19baa934f800.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "بطبوط كشري",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "polyCount": 3049,
+      "animated": true
+    },
+    {
+      "id": "opengameart:spaceship-3d-model1-blend",
+      "provider": "opengameart",
+      "title": "Spaceship 3D Model#1 (.blend)",
+      "type": "model",
+      "url": "https://opengameart.org/content/spaceship-3d-model1-blend",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/ship01.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgtrader:intergalactic-spaceships-version-2",
+      "provider": "cgtrader",
+      "title": "Intergalactic Spaceships Version 2",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/space/spaceship/intergalactic-spaceships-version-2",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/ocJKiHHmaVsEaZUGZqJ59Tg5/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/1.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "abc",
+        "dae",
+        "dxf",
+        "fbx",
+        "gltf"
+      ],
+      "animated": true
+    },
+    {
+      "id": "polyfork:agile-starfighter-89805f",
+      "provider": "polyfork",
+      "title": "Agile Starfighter",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/agile-starfighter-89805f",
+      "thumbnailUrl": "https://polyfork.dev/files/agile-starfighter-89805f/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3707,
+      "rigged": true
+    },
+    {
+      "id": "threedassets:spaceship-deck-kit-escape-pod-hatch-63c0e56a",
+      "provider": "threedassets",
+      "title": "Escape pod hatch wall (Spaceship Interior Deck Kit)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/spaceship-deck-kit-escape-pod-hatch-63c0e56a",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/12596/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 476,
+      "animated": true
+    },
+    {
+      "id": "opengameart:spaceship-3d-model2-blend",
+      "provider": "opengameart",
+      "title": "Spaceship 3D Model#2 (.blend)",
+      "type": "model",
+      "url": "https://opengameart.org/content/spaceship-3d-model2-blend",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/ship02.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgtrader:sci-fi-combat-spaceship-fighter-with-display-stand",
+      "provider": "cgtrader",
+      "title": "Sci-fi combat spaceship fighter with display stand",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-print-models/miniatures/vehicles/sci-fi-combat-spaceship-fighter-with-display-stand",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/hy6rf09zotogca4ruucd198d01uo/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/scifi-combat-spaceship-1.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "threedassets:interstellar-fleet-modular-starships-derelict-core-c92ab145",
+      "provider": "threedassets",
+      "title": "Derelict core (Modular Spaceships and Space Fleet)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/interstellar-fleet-modular-starships-derelict-core-c92ab145",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/19221/v1/thumb.webp",
+      "downloadable": true,
+      "author": "3D Assets",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1548
+    },
+    {
+      "id": "blenderkit:6ae41daa-3da1-4dc0-9210-18a246a65524",
+      "provider": "blenderkit",
+      "title": "\"The Nomad\" Spaceship with Interior | RIGGED",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/6ae41daa-3da1-4dc0-9210-18a246a65524/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/4417107aabaa4a46b4225172c1008b8f/files/thumbnail_f5cdda86-4e61-4222-924b-215aaadd86ca.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "OuterSpaceSimon",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 698049,
+      "animated": true,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:alien-raider-98249f",
+      "provider": "polyfork",
+      "title": "Alien Raider",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/alien-raider-98249f",
+      "thumbnailUrl": "https://polyfork.dev/files/alien-raider-98249f/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3632,
+      "rigged": true
+    }
+  ]
+}
