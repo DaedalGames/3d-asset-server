@@ -13,7 +13,7 @@
       "space black"
     ]
   },
-  "updatedAt": "2026-12-14T21:39:22.723Z",
+  "updatedAt": "2026-12-16T00:46:49.813Z",
   "assets": [
     {
       "id": "polyfork:space-mine-3a1654",
@@ -125,28 +125,6 @@
       "downloadable": false,
       "author": "Kenney (Assets)",
       "free": true
-    },
-    {
-      "id": "blenderkit:7d5d4580-7cde-4531-9b90-7bdcf9895533",
-      "provider": "blenderkit",
-      "title": "Procedural Space Junkyard",
-      "type": "model",
-      "url": "https://www.blendkit.com/asset-gallery-detail/7d5d4580-7cde-4531-9b90-7bdcf9895533/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/230dda22fa064032aa0b464930a464ea/files/thumbnail_9223c0e6-a8ca-4d88-beae-bc81947e3e74.jpg.512x512_q85_crop-%2C.jpg",
-      "downloadable": true,
-      "author": "Nicolai Prodromov",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend",
-        "glb"
-      ],
-      "polyCount": 512
     },
     {
       "id": "polyhaven:moon_rock_01",
@@ -695,6 +673,30 @@
         "usdz",
         "obj"
       ]
+    },
+    {
+      "id": "polyfork:space-age-crossed-parabolic-cad2f9",
+      "provider": "polyfork",
+      "title": "Space-Age Crossed Parabolic-Arch Airport Pavilion",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/space-age-crossed-parabolic-cad2f9",
+      "thumbnailUrl": "https://polyfork.dev/files/space-age-crossed-parabolic-cad2f9/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3078,
+      "rigged": true
     }
   ]
 }

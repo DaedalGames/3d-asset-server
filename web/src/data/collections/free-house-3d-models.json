@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-12T20:05:19.028Z",
+  "updatedAt": "2026-12-16T00:45:01.352Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -567,26 +567,6 @@
       "rigged": true
     },
     {
-      "id": "wikimediacommons:0_A.D._pers_ice_house_02.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. pers ice house 02",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_ice_house_02.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/0_A.D._pers_ice_house_02.stl/960px-0_A.D._pers_ice_house_02.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
       "id": "gazebofuel:OpenRobotics:Collapsed House",
       "provider": "gazebofuel",
       "title": "Collapsed House",
@@ -651,24 +631,38 @@
       "rigged": true
     },
     {
-      "id": "wikimediacommons:Ranch_style_house_in_Georgia.stl",
-      "provider": "wikimediacommons",
-      "title": "Ranch style house in Georgia",
+      "id": "grab3d:realistic-gingerbread-house",
+      "provider": "grab3d",
+      "title": "Realistic Gingerbread House",
       "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Ranch_style_house_in_Georgia.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ranch_style_house_in_Georgia.stl/960px-Ranch_style_house_in_Georgia.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://grab3d.com/models/food/realistic-gingerbread-house/",
+      "thumbnailUrl": "https://grab3d.com/m/realistic-gingerbread-house/realistic-gingerbread-house-3d-model.webp",
       "downloadable": true,
-      "author": "GA Kevin",
       "license": {
         "name": "CC0",
-        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "commercialUse": true,
         "attributionRequired": false
       },
       "free": true,
       "formats": [
-        "stl"
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
       ]
+    },
+    {
+      "id": "itchio:evarrrt/house-3d-assets",
+      "provider": "itchio",
+      "title": "House 3D Assets",
+      "type": "model",
+      "url": "https://evarrrt.itch.io/house-3d-assets",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzNzUyODUxLnBuZw==/315x250%23c/ZVESr7.png",
+      "downloadable": false,
+      "author": "Evarrrt",
+      "free": true
     }
   ]
 }

@@ -18,7 +18,7 @@
       "Door debris"
     ]
   },
-  "updatedAt": "2026-12-15T02:20:49.908Z",
+  "updatedAt": "2026-12-16T00:44:20.670Z",
   "assets": [
     {
       "id": "polyhaven:large_castle_door",
@@ -567,26 +567,6 @@
       ]
     },
     {
-      "id": "wikimediacommons:0_A.D._hele_gate_door.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. hele gate door",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._hele_gate_door.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/0_A.D._hele_gate_door.stl/960px-0_A.D._hele_gate_door.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
       "id": "sketchfab:a141bf6543534b509a71b286f8bf74c8",
       "provider": "sketchfab",
       "title": "False door",
@@ -727,24 +707,26 @@
       ]
     },
     {
-      "id": "wikimediacommons:0_A.D._rome_siege_gate_door.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. rome siege gate door",
+      "id": "itchio:aesterialarts/prototype-jail-bar-door",
+      "provider": "itchio",
+      "title": "Prototype Jail Bar Door - 3d Prop",
       "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._rome_siege_gate_door.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/0_A.D._rome_siege_gate_door.stl/960px-0_A.D._rome_siege_gate_door.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
+      "url": "https://aesterialarts.itch.io/prototype-jail-bar-door",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzNDAxMDc5LmpwZw==/315x250%23c/988sps.jpg",
+      "downloadable": false,
+      "author": "Aesterial Arts",
+      "free": true
+    },
+    {
+      "id": "itchio:nsw18/interactive-modular-door-set-3d",
+      "provider": "itchio",
+      "title": "Interactive Modular Door Set",
+      "type": "model",
+      "url": "https://nsw18.itch.io/interactive-modular-door-set-3d",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMwNjQ3MzQ5LmdpZg==/315x250%23c/PqE2Dv.gif",
+      "downloadable": false,
+      "author": "ns.w18",
+      "free": true
     }
   ]
 }

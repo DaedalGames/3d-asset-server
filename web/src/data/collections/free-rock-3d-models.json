@@ -15,7 +15,7 @@
       "preview for"
     ]
   },
-  "updatedAt": "2026-12-10T20:12:15.054Z",
+  "updatedAt": "2026-12-16T00:45:53.246Z",
   "assets": [
     {
       "id": "polyhaven:rock_moss_set_02",
@@ -385,29 +385,6 @@
       "polyCount": 1446981
     },
     {
-      "id": "polyfork:small-reef-rock-99062d",
-      "provider": "polyfork",
-      "title": "Small Reef Rock",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/small-reef-rock-99062d",
-      "thumbnailUrl": "https://polyfork.dev/files/small-reef-rock-99062d/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 430
-    },
-    {
       "id": "blenderkit:4391bbfc-5ecf-4cbc-91f4-ba7caa2b7d05",
       "provider": "blenderkit",
       "title": "Big Flat Rock",
@@ -730,6 +707,23 @@
         "glb",
         "blend"
       ]
+    },
+    {
+      "id": "gazebofuel:OpenRobotics:Falling Rock 1",
+      "provider": "gazebofuel",
+      "title": "Falling Rock 1",
+      "type": "model",
+      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Falling%20Rock%201",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Falling%20Rock%201/tip/files/thumbnails/1.jpg",
+      "downloadable": true,
+      "author": "OpenRobotics",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
     }
   ]
 }
