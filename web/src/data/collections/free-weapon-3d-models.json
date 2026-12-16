@@ -12,7 +12,7 @@
       "Weapon Chest"
     ]
   },
-  "updatedAt": "2026-12-09T18:26:42.479Z",
+  "updatedAt": "2026-12-16T15:40:17.233Z",
   "assets": [
     {
       "id": "threedassets:arctic-station-fps-kit-personal-defence-weapon-bf534b99",
@@ -22,7 +22,6 @@
       "url": "https://3dassets.dev/assets/arctic-station-fps-kit-personal-defence-weapon-bf534b99",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/28500/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -145,7 +144,6 @@
       "url": "https://3dassets.dev/assets/fps-weapon-set-and-firing-range-pdw-554b106e",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/19431/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -216,7 +214,6 @@
       "url": "https://3dassets.dev/assets/mega-weapon-pack-weapon-light-fe11d414",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/33381/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -658,7 +655,6 @@
       "url": "https://3dassets.dev/assets/trading-post-and-barter-market-weapon-free-check-rack-bdf27672",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/20825/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",

@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-24T15:15:41.350Z",
+  "updatedAt": "2026-12-16T15:38:35.921Z",
   "assets": [
     {
       "id": "blenderkit:0f1918d7-7350-43a8-a012-469ddc446b35",
@@ -508,7 +508,6 @@
       "url": "https://3dassets.dev/assets/printing-press-and-newspaper-office-furniture-rack-d252c708",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/37739/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -585,7 +584,6 @@
       "url": "https://3dassets.dev/assets/garden-centre-and-florist-garden-furniture-display-dec-9e5b08fa",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/17780/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",

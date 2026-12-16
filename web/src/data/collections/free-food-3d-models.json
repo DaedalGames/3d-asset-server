@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-16T00:44:43.233Z",
+  "updatedAt": "2026-12-16T15:38:31.686Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -529,7 +529,6 @@
       "url": "https://3dassets.dev/assets/pets-and-companions-hd-feeding-bowls-f3651043",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/28175/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -561,46 +560,6 @@
       "formats": [
         "glb",
         "blend"
-      ]
-    },
-    {
-      "id": "wikimediacommons:Long_life_food_tomatoes_(Mia_Pecina_Zorko_via_Poly_Haven).stl",
-      "provider": "wikimediacommons",
-      "title": "Long life food tomatoes (Mia Pecina Zorko via Poly Haven)",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Long_life_food_tomatoes_(Mia_Pecina_Zorko_via_Poly_Haven).stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Long_life_food_tomatoes_%28Mia_Pecina_Zorko_via_Poly_Haven%29.stl/960px-Long_life_food_tomatoes_%28Mia_Pecina_Zorko_via_Poly_Haven%29.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Mia Pecina Zorko",
-      "license": {
-        "name": "CC0",
-        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
-      "id": "wikimediacommons:Long_life_food_sardines_(Mia_Pecina_Zorko_via_Poly_Haven).stl",
-      "provider": "wikimediacommons",
-      "title": "Long life food sardines (Mia Pecina Zorko via Poly Haven)",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Long_life_food_sardines_(Mia_Pecina_Zorko_via_Poly_Haven).stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Long_life_food_sardines_%28Mia_Pecina_Zorko_via_Poly_Haven%29.stl/960px-Long_life_food_sardines_%28Mia_Pecina_Zorko_via_Poly_Haven%29.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Mia Pecina Zorko",
-      "license": {
-        "name": "CC0",
-        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "stl"
       ]
     },
     {
@@ -654,26 +613,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Long_life_food_beans_(Mia_Pecina_Zorko_via_Poly_Haven).stl",
-      "provider": "wikimediacommons",
-      "title": "Long life food beans (Mia Pecina Zorko via Poly Haven)",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Long_life_food_beans_(Mia_Pecina_Zorko_via_Poly_Haven).stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Long_life_food_beans_%28Mia_Pecina_Zorko_via_Poly_Haven%29.stl/960px-Long_life_food_beans_%28Mia_Pecina_Zorko_via_Poly_Haven%29.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Mia Pecina Zorko",
-      "license": {
-        "name": "CC0",
-        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
       "id": "sketchfab:81983aad41fe4981b06dd2f26d98213c",
       "provider": "sketchfab",
       "title": "Gui (Chinese food vessel)",
@@ -706,6 +645,67 @@
       "downloadable": false,
       "author": "VaelNTN",
       "free": true
+    },
+    {
+      "id": "threedassets:pixel-modern-supermarket-gondola-run-pet-food-a00cc294",
+      "provider": "threedassets",
+      "title": "Gondola Run Pet Food (Pixel Modern Supermarket)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/pixel-modern-supermarket-gondola-run-pet-food-a00cc294",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27981/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1056
+    },
+    {
+      "id": "blenderkit:7a8afe17-21bf-4fe1-8148-0e5633ef87df",
+      "provider": "blenderkit",
+      "title": "Food Mixer",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/7a8afe17-21bf-4fe1-8148-0e5633ef87df/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/ad7c728359d14c83989804cdb775a01c/files/thumbnail_cfcd4569-3bfd-4f73-9fb2-3fa0dd40d8d9.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Lucas Paludo",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "1k",
+      "polyCount": 65153
+    },
+    {
+      "id": "cgtrader:free-stylized-food-pack-20-low-poly-foods",
+      "provider": "cgtrader",
+      "title": "Free Stylized Food Pack - 20 Low Poly Foods",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/food/miscellaneous/free-stylized-food-pack-20-low-poly-foods",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/3h5u2w1j3hx4ldcp1t7myh31y2d9/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/BuildByBit.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "png",
+        "fbx",
+        "obj",
+        "unitypackage",
+        "uasset"
+      ]
     }
   ]
 }

@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-23T18:34:11.706Z",
+  "updatedAt": "2026-12-16T15:38:07.691Z",
   "assets": [
     {
       "id": "polyhaven:cobblestone_floor_04",
@@ -438,27 +438,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "blenderkit:c5cf28f4-aacf-4aa2-9f21-56ccc727c3b7",
-      "provider": "blenderkit",
-      "title": "Greece Cobblestone Pavement",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/c5cf28f4-aacf-4aa2-9f21-56ccc727c3b7/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/31b6c6a1cd2f42a7afb02ae5a3394322/files/thumbnail_8a12a10c-baea-41d5-85eb-58978be37a0f.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Jetxon H",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "2k"
-    },
-    {
       "id": "texturecan:273",
       "provider": "texturecan",
       "title": "Cobblestone Texture with Fallen Leaves",
@@ -673,6 +652,17 @@
         "blend"
       ],
       "maxResolution": "1k"
+    },
+    {
+      "id": "itchio:anlabs/an-pbr-textures-free-sample",
+      "provider": "itchio",
+      "title": "Seamless PBR Textures — FREE SAMPLE (Cobblestone + Brick Wall)",
+      "type": "material",
+      "url": "https://anlabs.itch.io/an-pbr-textures-free-sample",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzMjMwMzQ0LnBuZw==/315x250%23c/XvNxB5.png",
+      "downloadable": false,
+      "author": "An Labs",
+      "free": true
     }
   ]
 }

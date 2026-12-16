@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-16T00:43:36.435Z",
+  "updatedAt": "2026-12-16T15:37:43.603Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -40,26 +40,6 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Farmpack.gif",
       "downloadable": true,
       "free": true
-    },
-    {
-      "id": "wikimediacommons:0_A.D._animal_lion.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. animal lion",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._animal_lion.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/0_A.D._animal_lion.stl/960px-0_A.D._animal_lion.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
     },
     {
       "id": "quaternius:ultimateanimatedanimals",
@@ -96,26 +76,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:0_A.D._animal_boar.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. animal boar",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._animal_boar.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/0_A.D._animal_boar.stl/960px-0_A.D._animal_boar.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
       "id": "quaternius:farmanimal",
       "provider": "quaternius",
       "title": "Farm Animal Pack",
@@ -138,26 +98,6 @@
       "downloadable": false,
       "author": "Free Game Assets (GUI, Sprite, Tilesets)",
       "free": true
-    },
-    {
-      "id": "wikimediacommons:0_A.D._animal_piglet.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. animal piglet",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._animal_piglet.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/0_A.D._animal_piglet.stl/960px-0_A.D._animal_piglet.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
     },
     {
       "id": "blenderkit:40846456-03dc-4b00-8306-edd747d03b12",
@@ -224,26 +164,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:0_A.D._animal_lioness.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. animal lioness",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._animal_lioness.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/0_A.D._animal_lioness.stl/960px-0_A.D._animal_lioness.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
       "id": "polyhaven:rubber_duck_toy",
       "provider": "polyhaven",
       "title": "Rubber Duck Toy",
@@ -302,26 +222,6 @@
         "attributionRequired": false
       },
       "free": true
-    },
-    {
-      "id": "wikimediacommons:0_A.D._animal_tuna.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. animal tuna",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._animal_tuna.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/0_A.D._animal_tuna.stl/960px-0_A.D._animal_tuna.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
     },
     {
       "id": "opengameart:animal-pack-0",
@@ -386,26 +286,6 @@
       "downloadable": false,
       "author": "RetroVandal - formerly Psionic Games",
       "free": true
-    },
-    {
-      "id": "wikimediacommons:0_A.D._animal_lioness_smooth.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. animal lioness smooth",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._animal_lioness_smooth.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/0_A.D._animal_lioness_smooth.stl/960px-0_A.D._animal_lioness_smooth.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
     },
     {
       "id": "opengameart:low-poly-animal-pack-wip",
@@ -490,26 +370,6 @@
       "downloadable": false,
       "author": "MEIN7_dev",
       "free": true
-    },
-    {
-      "id": "wikimediacommons:0_A.D._animal_boar_smooth.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. animal boar smooth",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._animal_boar_smooth.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/0_A.D._animal_boar_smooth.stl/960px-0_A.D._animal_boar_smooth.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
     },
     {
       "id": "gazebofuel:GoogleResearch:Animal_Crossing_New_Leaf_Nintendo_3DS_Game",
@@ -651,6 +511,138 @@
         "blend",
         "usdz",
         "obj"
+      ]
+    },
+    {
+      "id": "gazebofuel:GoogleResearch:FARM_ANIMAL",
+      "provider": "gazebofuel",
+      "title": "FARM ANIMAL",
+      "type": "model",
+      "url": "https://app.gazebosim.org/GoogleResearch/fuel/models/FARM_ANIMAL",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/FARM_ANIMAL/tip/files/thumbnails/0.jpg",
+      "downloadable": true,
+      "author": "GoogleResearch",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
+    },
+    {
+      "id": "grab3d:alpaca",
+      "provider": "grab3d",
+      "title": "Alpaca",
+      "type": "model",
+      "url": "https://grab3d.com/models/animals/alpaca/",
+      "thumbnailUrl": "https://grab3d.com/m/alpaca/alpaca-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "itchio:king-ak7/voxel-animal-art-bundle-glb-fbx",
+      "provider": "itchio",
+      "title": "Voxel Animal Art Bundle (GLB + FBX)",
+      "type": "model",
+      "url": "https://king-ak7.itch.io/voxel-animal-art-bundle-glb-fbx",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI1MTA3OTE3LnBuZw==/315x250%23c/oQ3LcS.png",
+      "downloadable": false,
+      "author": "King-_-AK7",
+      "free": true
+    },
+    {
+      "id": "gazebofuel:GoogleResearch:FARM_ANIMAL_9GyfdcPyESK",
+      "provider": "gazebofuel",
+      "title": "FARM ANIMAL 9GyfdcPyESK",
+      "type": "model",
+      "url": "https://app.gazebosim.org/GoogleResearch/fuel/models/FARM_ANIMAL_9GyfdcPyESK",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/FARM_ANIMAL_9GyfdcPyESK/tip/files/thumbnails/0.jpg",
+      "downloadable": true,
+      "author": "GoogleResearch",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
+    },
+    {
+      "id": "polyfork:leading-lady-196f04",
+      "provider": "polyfork",
+      "title": "Leading Lady, 1930s Costume",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/leading-lady-196f04",
+      "thumbnailUrl": "https://polyfork.dev/files/leading-lady-196f04/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4908,
+      "rigged": true
+    },
+    {
+      "id": "grab3d:arabian-horse",
+      "provider": "grab3d",
+      "title": "Arabian Horse",
+      "type": "model",
+      "url": "https://grab3d.com/models/animals/arabian-horse/",
+      "thumbnailUrl": "https://grab3d.com/m/arabian-horse/arabian-horse-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "cgtrader:retriever-dog-low-poly-3d-model-wildlife-game-asset",
+      "provider": "cgtrader",
+      "title": "Retriever Dog Low Poly 3D Model Wildlife Game Asset",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/animal/mammal/retriever-dog-low-poly-3d-model-wildlife-game-asset",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/1tujop7mh7wfsfp0hp9nnhlx0xqx/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/125_retriver-dog-low-poly-3d-model-387363c43c.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "png",
+        "fbx",
+        "obj",
+        "gltf",
+        "blend"
       ]
     }
   ]

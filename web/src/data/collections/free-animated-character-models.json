@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-30T16:09:14.602Z",
+  "updatedAt": "2026-12-16T15:37:46.104Z",
   "assets": [
     {
       "id": "kenney:animated-characters-protagonists",
@@ -57,7 +57,7 @@
       "title": "Animated Characters Retro",
       "type": "model",
       "url": "https://kenney.nl/assets/animated-characters-retro",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/animated-characters-retro/a25bc0a3d2-1670690130/preview-400x.png",
+      "thumbnailUrl": "https://kenney.nl/media/pages/assets/animated-characters-retro/a25bc0a3d2-1797425568/preview-400x.png",
       "downloadable": true,
       "author": "Kenney",
       "license": {
@@ -436,50 +436,6 @@
       "rigged": true
     },
     {
-      "id": "threedassets:hero-shooter-harbour-payload-hero-lumen-idle-46c78b9d",
-      "provider": "threedassets",
-      "title": "Lumen Floating Support Hero Figure (Hero Shooter Harbour Payload)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/hero-shooter-harbour-payload-hero-lumen-idle-46c78b9d",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27658/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 6682,
-      "animated": true
-    },
-    {
-      "id": "threedassets:hero-shooter-harbour-payload-hero-lumen-arms-spread-01a292c8",
-      "provider": "threedassets",
-      "title": "Lumen Hero Figure Arms Spread (Hero Shooter Harbour Payload)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/hero-shooter-harbour-payload-hero-lumen-arms-spread-01a292c8",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27657/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 6682,
-      "animated": true
-    },
-    {
       "id": "threedassets:hero-shooter-harbour-payload-hero-kestrel-full-draw-dc36564f",
       "provider": "threedassets",
       "title": "Kestrel Hero Figure Full Draw (Hero Shooter Harbour Payload)",
@@ -487,7 +443,6 @@
       "url": "https://3dassets.dev/assets/hero-shooter-harbour-payload-hero-kestrel-full-draw-dc36564f",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27656/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -509,7 +464,6 @@
       "url": "https://3dassets.dev/assets/hero-shooter-harbour-payload-hero-kestrel-idle-f578ca47",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27655/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -531,29 +485,6 @@
       "url": "https://3dassets.dev/assets/hero-shooter-harbour-payload-hero-sable-dash-lunge-67f1f7d9",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27652/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 7840,
-      "animated": true
-    },
-    {
-      "id": "threedassets:hero-shooter-harbour-payload-hero-sable-idle-7ba4d063",
-      "provider": "threedassets",
-      "title": "Sable Scout Damage Hero Figure (Hero Shooter Harbour Payload)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/hero-shooter-harbour-payload-hero-sable-idle-7ba4d063",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27651/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -616,6 +547,62 @@
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_1414.png",
       "downloadable": true,
       "free": true
+    },
+    {
+      "id": "cgtrader:stylized-cartoon-boy-character-rigged-animated-cute-kid-e2c14263-76ee-40e4-81f7-51076cf2611a",
+      "provider": "cgtrader",
+      "title": "Stylized Cartoon Boy Character Rigged Animated Cute Kid",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/character/child/stylized-cartoon-boy-character-rigged-animated-cute-kid-e2c14263-76ee-40e4-81f7-51076cf2611a",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/qp9zz9zjort07e6yvq9hw67tskmy/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/2.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "png",
+        "fbx",
+        "stl",
+        "dae",
+        "obj",
+        "blend"
+      ],
+      "animated": true,
+      "rigged": true
+    },
+    {
+      "id": "sketchfab:1e0173c67d48476e9c4081ff78bd0c55",
+      "provider": "sketchfab",
+      "title": "Dragon Warrior - Rigged, Breathing Animation",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-1e0173c67d48476e9c4081ff78bd0c55",
+      "thumbnailUrl": "https://media.sketchfab.com/models/1e0173c67d48476e9c4081ff78bd0c55/thumbnails/acaa527f1d9348ff8942e9dd99322b9e/9bc7e72dfbc5435183587a3f70774926.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 193883,
+      "animated": true
+    },
+    {
+      "id": "itchio:ritzman99/free-gravekeeper-zombie",
+      "provider": "itchio",
+      "title": "FREE Gravekeeper Zombie - Animated 3D Character",
+      "type": "model",
+      "url": "https://ritzman99.itch.io/free-gravekeeper-zombie",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzNDExNTkyLmpwZw==/315x250%23c/Rm99BG.jpg",
+      "downloadable": false,
+      "author": "Winged Relay Asset Studio",
+      "free": true,
+      "animated": true
     }
   ]
 }

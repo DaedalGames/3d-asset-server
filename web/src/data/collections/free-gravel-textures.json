@@ -14,7 +14,7 @@
       "Gravel Paths Vol.1"
     ]
   },
-  "updatedAt": "2026-12-03T04:17:38.155Z",
+  "updatedAt": "2026-12-16T15:38:44.244Z",
   "assets": [
     {
       "id": "polyhaven:gravel_embedded_concrete",
@@ -285,27 +285,6 @@
         "gltf"
       ],
       "maxResolution": "8k"
-    },
-    {
-      "id": "blenderkit:9b7f0eb5-8768-47ab-bb08-1f6666c9d778",
-      "provider": "blenderkit",
-      "title": "Wet gravel",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/9b7f0eb5-8768-47ab-bb08-1f6666c9d778/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/77ed631465594859a51d5386da1fd1aa/files/thumbnail_7cfef763-30f8-4b24-a025-67b0ad83958d.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Mat Karmon",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "4k"
     },
     {
       "id": "ambientcg:Gravel041",
@@ -730,6 +709,27 @@
         "blend"
       ],
       "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:2ef96fcb-627f-45ee-a73d-68cd556e7a54",
+      "provider": "blenderkit",
+      "title": "Mossy Gravel",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/2ef96fcb-627f-45ee-a73d-68cd556e7a54/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/a06d98fa789d449393364b9c4fea62ba/files/thumbnail_ce6c6b6c-1a31-4533-9d49-fdd31b8f1bb7.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "scott clayton",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
     }
   ]
 }

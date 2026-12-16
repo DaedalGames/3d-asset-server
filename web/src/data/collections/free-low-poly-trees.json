@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-12T20:05:28.133Z",
+  "updatedAt": "2026-12-16T15:38:55.958Z",
   "assets": [
     {
       "id": "itchio:brokenvector/low-poly-tree-pack",
@@ -182,7 +182,6 @@
       "url": "https://3dassets.dev/assets/wipe-day-survival-island-pine-tree-dfc88d2b",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27427/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -311,7 +310,6 @@
       "url": "https://3dassets.dev/assets/wipe-day-survival-island-dead-tree-c66812b4",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/27431/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -355,7 +353,6 @@
       "url": "https://3dassets.dev/assets/medieval-mmo-starter-realm-dead-tree-e07b06a3",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/28783/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -399,7 +396,6 @@
       "url": "https://3dassets.dev/assets/medieval-mmo-starter-realm-willow-tree-e1efef2c",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/28780/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -573,7 +569,6 @@
       "url": "https://3dassets.dev/assets/dense-temperate-forest-flora-standing-dead-tree-0bc1e61d",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/28424/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",

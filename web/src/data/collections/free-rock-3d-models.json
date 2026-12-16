@@ -15,7 +15,7 @@
       "preview for"
     ]
   },
-  "updatedAt": "2026-12-16T00:45:53.246Z",
+  "updatedAt": "2026-12-16T15:39:26.482Z",
   "assets": [
     {
       "id": "polyhaven:rock_moss_set_02",
@@ -570,27 +570,6 @@
       "polyCount": 374
     },
     {
-      "id": "threedassets:wipe-day-survival-island-shoreline-rock-15780204",
-      "provider": "threedassets",
-      "title": "Shoreline Rock (Wipe Day Survival Island)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/wipe-day-survival-island-shoreline-rock-15780204",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27438/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 258
-    },
-    {
       "id": "opengameart:rock",
       "provider": "opengameart",
       "title": "Rock",
@@ -622,47 +601,6 @@
         "usdz"
       ],
       "polyCount": 37992
-    },
-    {
-      "id": "threedassets:wipe-day-survival-island-rock-8ac00412",
-      "provider": "threedassets",
-      "title": "Rock (Wipe Day Survival Island)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/wipe-day-survival-island-rock-8ac00412",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/27479/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 66
-    },
-    {
-      "id": "wikimediacommons:Tripod_Rock_3D_Model.stl",
-      "provider": "wikimediacommons",
-      "title": "Tripod Rock 3D Model",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Tripod_Rock_3D_Model.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Tripod_Rock_3D_Model.stl/960px-Tripod_Rock_3D_Model.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Zofrea1",
-      "license": {
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
     },
     {
       "id": "grab3d:lava-rock",
@@ -724,6 +662,72 @@
         "attributionRequired": true
       },
       "free": true
+    },
+    {
+      "id": "threedassets:desert-canyons-and-oases-window-rock-0b2abe1d",
+      "provider": "threedassets",
+      "title": "Window rock (Desert Canyons and Oases)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/desert-canyons-and-oases-window-rock-0b2abe1d",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/20922/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 500
+    },
+    {
+      "id": "polyfork:flat-basking-rock-fc313d",
+      "provider": "polyfork",
+      "title": "Flat Basking Rock",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/flat-basking-rock-fc313d",
+      "thumbnailUrl": "https://polyfork.dev/files/flat-basking-rock-fc313d/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 703
+    },
+    {
+      "id": "grab3d:crab",
+      "provider": "grab3d",
+      "title": "Red Rock Crab",
+      "type": "model",
+      "url": "https://grab3d.com/models/animals/crab/",
+      "thumbnailUrl": "https://grab3d.com/m/crab/crab-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
     }
   ]
 }

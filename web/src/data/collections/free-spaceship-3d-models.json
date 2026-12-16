@@ -12,29 +12,8 @@
       "Statue"
     ]
   },
-  "updatedAt": "2026-12-15T02:20:53.716Z",
+  "updatedAt": "2026-12-16T15:39:58.236Z",
   "assets": [
-    {
-      "id": "threedassets:spaceship-deck-kit-spaceship-deck-kit-deck-scene-0ea59b80",
-      "provider": "threedassets",
-      "title": "Forward deck walk-through (Spaceship Interior Deck Kit)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/spaceship-deck-kit-spaceship-deck-kit-deck-scene-0ea59b80",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/12599/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 26236
-    },
     {
       "id": "blenderkit:74508ba5-2aeb-4bfb-a0b6-f0aff59f4534",
       "provider": "blenderkit",
@@ -110,7 +89,6 @@
       "url": "https://3dassets.dev/assets/interstellar-fleet-modular-starships-fleet-core-lineup-051c5b07",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/19223/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -195,27 +173,6 @@
       "free": true
     },
     {
-      "id": "threedassets:spaceship-deck-kit-spaceship-deck-kit-junctions-scene-d5e7b35a",
-      "provider": "threedassets",
-      "title": "Junction and door examples (Spaceship Interior Deck Kit)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/spaceship-deck-kit-spaceship-deck-kit-junctions-scene-d5e7b35a",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/12598/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 10820
-    },
-    {
       "id": "grab3d:cargo-spaceship",
       "provider": "grab3d",
       "title": "Cargo Spaceship",
@@ -280,7 +237,6 @@
       "url": "https://3dassets.dev/assets/interstellar-fleet-modular-starships-orbital-logistics-4a65c9aa",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/19224/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -389,27 +345,6 @@
       "rigged": true
     },
     {
-      "id": "threedassets:spaceship-deck-kit-spaceship-deck-kit-st-10f177e9-starter-scene",
-      "provider": "threedassets",
-      "title": "Deck showroom (Spaceship Interior Deck Kit)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/spaceship-deck-kit-spaceship-deck-kit-st-10f177e9-starter-scene",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/12597/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 21260
-    },
-    {
       "id": "blenderkit:3428aa90-676d-4855-ac50-d82674343154",
       "provider": "blenderkit",
       "title": "Low-poly spaceship",
@@ -489,7 +424,6 @@
       "url": "https://3dassets.dev/assets/interstellar-fleet-modular-starships-cru-30c6f5fe-starter-scene",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/19222/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -579,28 +513,6 @@
       "rigged": true
     },
     {
-      "id": "threedassets:spaceship-deck-kit-escape-pod-hatch-63c0e56a",
-      "provider": "threedassets",
-      "title": "Escape pod hatch wall (Spaceship Interior Deck Kit)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/spaceship-deck-kit-escape-pod-hatch-63c0e56a",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/12596/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 476,
-      "animated": true
-    },
-    {
       "id": "opengameart:spaceship-3d-model2-blend",
       "provider": "opengameart",
       "title": "Spaceship 3D Model#2 (.blend)",
@@ -622,27 +534,6 @@
       "formats": [
         "stl"
       ]
-    },
-    {
-      "id": "threedassets:interstellar-fleet-modular-starships-derelict-core-c92ab145",
-      "provider": "threedassets",
-      "title": "Derelict core (Modular Spaceships and Space Fleet)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/interstellar-fleet-modular-starships-derelict-core-c92ab145",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/19221/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 1548
     },
     {
       "id": "blenderkit:6ae41daa-3da1-4dc0-9210-18a246a65524",
@@ -691,6 +582,79 @@
       ],
       "polyCount": 3632,
       "rigged": true
+    },
+    {
+      "id": "itchio:warriorism-games/spaceship-3d-model",
+      "provider": "itchio",
+      "title": "Spaceship 3d model",
+      "type": "model",
+      "url": "https://warriorism-games.itch.io/spaceship-3d-model",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE2NjU1NzAxLnBuZw==/315x250%23c/khr3jH.png",
+      "downloadable": false,
+      "author": "Warriorism Games",
+      "free": true
+    },
+    {
+      "id": "itchio:rehandev/spaceship-design",
+      "provider": "itchio",
+      "title": "Free Low-Poly Spaceship 3D Model",
+      "type": "model",
+      "url": "https://rehandev.itch.io/spaceship-design",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE3NjkzNzc3LmpwZw==/315x250%23c/lyF3sF.jpg",
+      "downloadable": false,
+      "author": "RehanDev",
+      "free": true
+    },
+    {
+      "id": "threedassets:spaceship-deck-kit-crew-seat-7dcdcc58",
+      "provider": "threedassets",
+      "title": "Crew seat (Spaceship Interior Deck Kit)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/spaceship-deck-kit-crew-seat-7dcdcc58",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/12571/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 268
+    },
+    {
+      "id": "itchio:flexunit/cartoon-spaceship-model",
+      "provider": "itchio",
+      "title": "Cartoon Spaceship 3D model",
+      "type": "model",
+      "url": "https://flexunit.itch.io/cartoon-spaceship-model",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE3MTkzOTkzLnBuZw==/315x250%23c/Zr5FBp.png",
+      "downloadable": false,
+      "author": "FlexUnit",
+      "free": true
+    },
+    {
+      "id": "threedassets:spaceship-deck-kit-ladder-well-d28f5e38",
+      "provider": "threedassets",
+      "title": "Ladder well (Spaceship Interior Deck Kit)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/spaceship-deck-kit-ladder-well-d28f5e38",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/12594/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1100
     }
   ]
 }

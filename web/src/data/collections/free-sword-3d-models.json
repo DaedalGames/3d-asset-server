@@ -11,7 +11,7 @@
       "scabbard"
     ]
   },
-  "updatedAt": "2026-12-09T18:26:35.730Z",
+  "updatedAt": "2026-12-16T15:40:08.806Z",
   "assets": [
     {
       "id": "blenderkit:0560133f-1e76-49d9-be20-1f98016baed4",
@@ -505,7 +505,6 @@
       "url": "https://3dassets.dev/assets/swords-shields-and-melee-arms-ring-pommel-sword-7ea4fa7d",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/38883/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -569,7 +568,6 @@
       "url": "https://3dassets.dev/assets/swords-shields-and-melee-arms-bastard-sword-10675c11",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/38884/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",

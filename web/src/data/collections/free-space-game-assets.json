@@ -13,7 +13,7 @@
       "space black"
     ]
   },
-  "updatedAt": "2026-12-16T00:46:49.813Z",
+  "updatedAt": "2026-12-16T15:39:55.140Z",
   "assets": [
     {
       "id": "polyfork:space-mine-3a1654",
@@ -478,7 +478,6 @@
       "url": "https://3dassets.dev/assets/interstellar-fleet-modular-starships-space-mine-4cafd369",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/19217/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -555,7 +554,6 @@
       "url": "https://3dassets.dev/assets/tabletop-game-components-score-track-2cba7038",
       "thumbnailUrl": "https://cdn.3dassets.dev/assets/20890/v1/thumb.webp",
       "downloadable": true,
-      "author": "3D Assets",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",

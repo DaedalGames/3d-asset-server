@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-27T14:19:43.720Z",
+  "updatedAt": "2026-12-16T15:39:02.132Z",
   "assets": [
     {
       "id": "polyhaven:ornate_medieval_dagger",
@@ -473,27 +473,6 @@
       "free": true
     },
     {
-      "id": "threedassets:medieval-monastery-and-scriptorium-compost-bay-c2835e90",
-      "provider": "threedassets",
-      "title": "Compost Bay (Medieval Monastery and Scriptorium)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/medieval-monastery-and-scriptorium-compost-bay-c2835e90",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/37429/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 2348
-    },
-    {
       "id": "polyfork:medieval-japan-terrain-1e0bee",
       "provider": "polyfork",
       "title": "Medieval Japan Terrain",
@@ -619,6 +598,26 @@
         "blend",
         "usdz",
         "obj"
+      ]
+    },
+    {
+      "id": "scenario:scenario_asset_EtekrcQJXrxjr8VYfi7By5ra",
+      "provider": "scenario",
+      "title": "A medieval knight in polished silver armor stands upright with a blue…",
+      "type": "model",
+      "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/tree/main/assets/scenario_asset_EtekrcQJXrxjr8VYfi7By5ra",
+      "thumbnailUrl": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_EtekrcQJXrxjr8VYfi7By5ra/preview.jpg",
+      "downloadable": true,
+      "author": "Scenario",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "vox"
       ]
     }
   ]

@@ -17,7 +17,7 @@
       "Goblet"
     ]
   },
-  "updatedAt": "2026-12-07T20:02:09.935Z",
+  "updatedAt": "2026-12-16T15:38:29.050Z",
   "assets": [
     {
       "id": "blenderkit:a240882c-82a1-4466-a1e2-d108244a6cfe",
@@ -350,27 +350,6 @@
       "free": true
     },
     {
-      "id": "threedassets:fantasy-mmo-city-and-townsfolk-walled-ma-f4ebc913-starter-scene",
-      "provider": "threedassets",
-      "title": "Walled Market Quarter (Fantasy MMO City And Townsfolk)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/fantasy-mmo-city-and-townsfolk-walled-ma-f4ebc913-starter-scene",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/32797/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 303094
-    },
-    {
       "id": "blenderkit:225acf82-09fe-4c8d-a160-9512f1ca2b7a",
       "provider": "blenderkit",
       "title": "Fantasy fireplace",
@@ -481,28 +460,6 @@
       "free": true
     },
     {
-      "id": "threedassets:fantasy-mmo-city-and-townsfolk-city-wolf-571ed42b",
-      "provider": "threedassets",
-      "title": "City Wolf (Fantasy MMO City And Townsfolk)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/fantasy-mmo-city-and-townsfolk-city-wolf-571ed42b",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/32796/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 2884,
-      "animated": true
-    },
-    {
       "id": "blenderkit:f6405903-30c0-409a-af25-0bc999ccde6a",
       "provider": "blenderkit",
       "title": "Fantasy Mushroom",
@@ -597,27 +554,6 @@
       "free": true
     },
     {
-      "id": "threedassets:fantasy-bathhouse-and-thermal-sanctuary-fantasy-bathho-d52bf16e",
-      "provider": "threedassets",
-      "title": "Sanctuary Gate (Fantasy Bathhouse and Thermal Sanctuary)",
-      "type": "model",
-      "url": "https://3dassets.dev/assets/fantasy-bathhouse-and-thermal-sanctuary-fantasy-bathho-d52bf16e",
-      "thumbnailUrl": "https://cdn.3dassets.dev/assets/29478/v1/thumb.webp",
-      "downloadable": true,
-      "author": "3D Assets",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb"
-      ],
-      "polyCount": 7740
-    },
-    {
       "id": "blenderkit:939684a9-4a4e-4c82-859b-ec9d7c8de6db",
       "provider": "blenderkit",
       "title": "Fantasy frog Rigged",
@@ -640,6 +576,71 @@
       "maxResolution": "4k",
       "polyCount": 13899,
       "rigged": true
+    },
+    {
+      "id": "scenario:scenario_asset_Bts9Nomc1tHbyh2ZyNuZKnet",
+      "provider": "scenario",
+      "title": "A modular fantasy village made with minimum 3d objects",
+      "type": "model",
+      "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/tree/main/assets/scenario_asset_Bts9Nomc1tHbyh2ZyNuZKnet",
+      "thumbnailUrl": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_Bts9Nomc1tHbyh2ZyNuZKnet/preview.jpg",
+      "downloadable": true,
+      "author": "Scenario",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "blend"
+      ]
+    },
+    {
+      "id": "scenario:scenario_asset_CGQpPovP5dBLW4FwNE6haGQe",
+      "provider": "scenario",
+      "title": "A modular fantasy village terrain kit tile",
+      "type": "model",
+      "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/tree/main/assets/scenario_asset_CGQpPovP5dBLW4FwNE6haGQe",
+      "thumbnailUrl": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_CGQpPovP5dBLW4FwNE6haGQe/preview.jpg",
+      "downloadable": true,
+      "author": "Scenario",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "blend"
+      ]
+    },
+    {
+      "id": "sketchfab:a9195ff0dd1b4f3d9e9ccf16b09fd8e7",
+      "provider": "sketchfab",
+      "title": "Ancient Fantasy Staff",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-a9195ff0dd1b4f3d9e9ccf16b09fd8e7",
+      "thumbnailUrl": "https://media.sketchfab.com/models/a9195ff0dd1b4f3d9e9ccf16b09fd8e7/thumbnails/3b12cf45653f4b3484350cb430e1ea3a/5cc705affb2b4ca5a2387d4fae6f0d4d.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 29820
     }
   ]
 }
