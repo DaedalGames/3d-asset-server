@@ -15,4 +15,4 @@ resources:
   - servicemonitor.yaml
 images:
   - name: ghcr.io/arielshad/3d-asset-server
-    newTag: sha-682a323a72b57802b3db417f9a736baf603b49ff
+    newTag: sha-55c1cf68fd87e1fd52df30f09739c3db822a2d46
