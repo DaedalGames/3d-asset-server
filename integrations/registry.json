@@ -1140,6 +1140,12 @@
       "checkedAt": "2026-12-12",
       "reason": "JSON API exists but site is weeks old, ~1.5k photo swatches with manufacturer decor names (likely re-hosted product textures), unclear provenance and no PBR maps",
       "recheckAfter": "2027-03-12"
+    },
+    {
+      "name": "Low Poly 3D (lowpoly3d.org)",
+      "homepage": "https://lowpoly3d.org",
+      "reason": "only a few dozen GLB models in themed packs, no search or API found, operator unclear",
+      "checkedAt": "2026-12-16"
     }
   ]
 }
