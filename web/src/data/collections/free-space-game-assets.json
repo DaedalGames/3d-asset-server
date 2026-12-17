@@ -13,7 +13,7 @@
       "space black"
     ]
   },
-  "updatedAt": "2026-12-16T15:39:55.140Z",
+  "updatedAt": "2026-12-17T11:16:34.639Z",
   "assets": [
     {
       "id": "polyfork:space-mine-3a1654",
@@ -673,28 +673,14 @@
       ]
     },
     {
-      "id": "polyfork:space-age-crossed-parabolic-cad2f9",
-      "provider": "polyfork",
-      "title": "Space-Age Crossed Parabolic-Arch Airport Pavilion",
+      "id": "opengameart:5-space-ships",
+      "provider": "opengameart",
+      "title": "5 space ships",
       "type": "model",
-      "url": "https://polyfork.dev/asset/space-age-crossed-parabolic-cad2f9",
-      "thumbnailUrl": "https://polyfork.dev/files/space-age-crossed-parabolic-cad2f9/renders/hero.png",
+      "url": "https://opengameart.org/content/5-space-ships",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/f01_0.png",
       "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3078,
-      "rigged": true
+      "free": true
     }
   ]
 }
