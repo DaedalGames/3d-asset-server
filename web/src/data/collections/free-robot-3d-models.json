@@ -11,7 +11,7 @@
       "Robot Vacuum"
     ]
   },
-  "updatedAt": "2026-12-16T15:39:23.790Z",
+  "updatedAt": "2026-12-18T10:49:04.230Z",
   "assets": [
     {
       "id": "blenderkit:45eeaaf4-55ae-4a19-973f-3eb45fde20aa",
@@ -137,23 +137,6 @@
         "usdz"
       ],
       "polyCount": 29296
-    },
-    {
-      "id": "gazebofuel:OpenRobotics:Warehouse Robot",
-      "provider": "gazebofuel",
-      "title": "Warehouse Robot",
-      "type": "model",
-      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Warehouse%20Robot",
-      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Warehouse%20Robot/tip/files/thumbnails/1.png",
-      "downloadable": true,
-      "author": "OpenRobotics",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
     },
     {
       "id": "quaternius:animatedrobot",
@@ -337,23 +320,6 @@
       "url": "https://opengameart.org/content/misc-robot",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/render_17.png",
       "downloadable": true,
-      "free": true
-    },
-    {
-      "id": "gazebofuel:ranat11:simple_robot",
-      "provider": "gazebofuel",
-      "title": "simple robot",
-      "type": "model",
-      "url": "https://app.gazebosim.org/ranat11/fuel/models/simple_robot",
-      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/ranat11/models/simple_robot/tip/files/thumbnails/Picture1.png",
-      "downloadable": true,
-      "author": "ranat11",
-      "license": {
-        "name": "CC-BY-4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
       "free": true
     },
     {
@@ -650,6 +616,50 @@
         "obj"
       ],
       "polyCount": 1870,
+      "rigged": true
+    },
+    {
+      "id": "wikimediacommons:ViBot_il_robot_di_maggior_successo_01.stl",
+      "provider": "wikimediacommons",
+      "title": "ViBot il robot di maggior successo 01",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:ViBot_il_robot_di_maggior_successo_01.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/ViBot_il_robot_di_maggior_successo_01.stl/960px-ViBot_il_robot_di_maggior_successo_01.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Giacomo Alessandroni",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "blenderkit:45ce3576-13e3-433d-94e3-2089d34526b3",
+      "provider": "blenderkit",
+      "title": "Articulated Robot",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/45ce3576-13e3-433d-94e3-2089d34526b3/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/c4cd5ca201cf4e5b833073f089af961a/files/thumbnail_7b6d8ce8-eed5-4fb3-a44f-542d4fa54da9.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "abd3d",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 29913,
       "rigged": true
     }
   ]

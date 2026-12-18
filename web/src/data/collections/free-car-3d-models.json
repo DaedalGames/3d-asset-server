@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-12-16T15:38:01.525Z",
+  "updatedAt": "2026-12-18T10:47:50.719Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -606,23 +606,6 @@
       "polyCount": 99611
     },
     {
-      "id": "gazebofuel:OpenRobotics:Car Wheel",
-      "provider": "gazebofuel",
-      "title": "Car Wheel",
-      "type": "model",
-      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Car%20Wheel",
-      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Car%20Wheel/tip/files/thumbnails/1.png",
-      "downloadable": true,
-      "author": "OpenRobotics",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
       "id": "scenario:scenario_asset_Wz66BGh4rbJ5jvSqoBsXkvsX",
       "provider": "scenario",
       "title": "Car",
@@ -662,6 +645,23 @@
       ],
       "polyCount": 6508,
       "animated": true
+    },
+    {
+      "id": "gazebofuel:antony:Static_Car",
+      "provider": "gazebofuel",
+      "title": "Static Car",
+      "type": "model",
+      "url": "https://app.gazebosim.org/antony/fuel/models/Static_Car",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/antony/models/Static_Car/tip/files/thumbnails/1.png",
+      "downloadable": true,
+      "author": "antony",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
     }
   ]
 }

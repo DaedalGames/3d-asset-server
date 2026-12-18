@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-16T15:38:46.964Z",
+  "updatedAt": "2026-12-18T10:48:30.512Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -457,23 +457,6 @@
       "rigged": true
     },
     {
-      "id": "gazebofuel:OpenRobotics:Collapsed House",
-      "provider": "gazebofuel",
-      "title": "Collapsed House",
-      "type": "model",
-      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Collapsed%20House",
-      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Collapsed%20House/tip/files/thumbnails/1.png",
-      "downloadable": true,
-      "author": "OpenRobotics",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
       "id": "polyfork:fountain-house-cbda2f",
       "provider": "polyfork",
       "title": "Fountain House",
@@ -555,23 +538,6 @@
       "free": true
     },
     {
-      "id": "gazebofuel:OpenRobotics:House 2",
-      "provider": "gazebofuel",
-      "title": "House 2",
-      "type": "model",
-      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/House%202",
-      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/House%202/tip/files/thumbnails/1.png",
-      "downloadable": true,
-      "author": "OpenRobotics",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
       "id": "threedassets:voxel-city-districts-garage-house-6fa7e8ae",
       "provider": "threedassets",
       "title": "Garage House (Voxel City Districts)",
@@ -616,23 +582,6 @@
       "rigged": true
     },
     {
-      "id": "gazebofuel:OpenRobotics:House 1",
-      "provider": "gazebofuel",
-      "title": "House 1",
-      "type": "model",
-      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/House%201",
-      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/House%201/tip/files/thumbnails/1.png",
-      "downloadable": true,
-      "author": "OpenRobotics",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
       "id": "threedassets:christmas-storybook-iced-gingerbread-house-ae97e043",
       "provider": "threedassets",
       "title": "Iced gingerbread house (Christmas Storybook)",
@@ -651,6 +600,67 @@
         "glb"
       ],
       "polyCount": 1896
+    },
+    {
+      "id": "gazebofuel:Athoms:House 2",
+      "provider": "gazebofuel",
+      "title": "House 2",
+      "type": "model",
+      "url": "https://app.gazebosim.org/Athoms/fuel/models/House%202",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/Athoms/models/House%202/tip/files/thumbnails/1.png",
+      "downloadable": true,
+      "author": "Athoms",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "polyfork:japanese-suburban-house-0d0479",
+      "provider": "polyfork",
+      "title": "Japanese Suburban House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/japanese-suburban-house-0d0479",
+      "thumbnailUrl": "https://polyfork.dev/files/japanese-suburban-house-0d0479/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 2788,
+      "rigged": true
+    },
+    {
+      "id": "wikimediacommons:Ranch_style_house_in_Georgia.stl",
+      "provider": "wikimediacommons",
+      "title": "Ranch style house in Georgia",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:Ranch_style_house_in_Georgia.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ranch_style_house_in_Georgia.stl/960px-Ranch_style_house_in_Georgia.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "GA Kevin",
+      "license": {
+        "name": "CC0",
+        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
     }
   ]
 }

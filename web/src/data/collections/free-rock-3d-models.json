@@ -15,7 +15,7 @@
       "preview for"
     ]
   },
-  "updatedAt": "2026-12-16T15:39:26.482Z",
+  "updatedAt": "2026-12-18T10:49:07.158Z",
   "assets": [
     {
       "id": "polyhaven:rock_moss_set_02",
@@ -647,23 +647,6 @@
       ]
     },
     {
-      "id": "gazebofuel:OpenRobotics:Falling Rock 1",
-      "provider": "gazebofuel",
-      "title": "Falling Rock 1",
-      "type": "model",
-      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Falling%20Rock%201",
-      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Falling%20Rock%201/tip/files/thumbnails/1.jpg",
-      "downloadable": true,
-      "author": "OpenRobotics",
-      "license": {
-        "name": "CC-BY-4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true
-    },
-    {
       "id": "threedassets:desert-canyons-and-oases-window-rock-0b2abe1d",
       "provider": "threedassets",
       "title": "Window rock (Desert Canyons and Oases)",
@@ -728,6 +711,23 @@
         "usdz",
         "obj"
       ]
+    },
+    {
+      "id": "gazebofuel:salsabil:Falling Rock 3",
+      "provider": "gazebofuel",
+      "title": "Falling Rock 3",
+      "type": "model",
+      "url": "https://app.gazebosim.org/salsabil/fuel/models/Falling%20Rock%203",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/salsabil/models/Falling%20Rock%203/tip/files/thumbnails/1.jpg",
+      "downloadable": true,
+      "author": "salsabil",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
     }
   ]
 }

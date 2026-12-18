@@ -18,7 +18,7 @@
       "Door debris"
     ]
   },
-  "updatedAt": "2026-12-16T15:38:21.128Z",
+  "updatedAt": "2026-12-18T10:48:08.683Z",
   "assets": [
     {
       "id": "polyhaven:large_castle_door",
@@ -166,23 +166,6 @@
         "usdz",
         "obj"
       ]
-    },
-    {
-      "id": "gazebofuel:OpenRobotics:Hinged door",
-      "provider": "gazebofuel",
-      "title": "Hinged door",
-      "type": "model",
-      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Hinged%20door",
-      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Hinged%20door/tip/files/thumbnails/1.png",
-      "downloadable": true,
-      "author": "OpenRobotics",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
     },
     {
       "id": "cgtrader:classic-door-c5469c76-2448-4b36-b927-ef514bdd81b8",
@@ -713,6 +696,23 @@
       "thumbnailUrl": "https://img.itch.zone/aW1nLzMzNTI1MDUucG5n/315x250%23c/WbdkpM.png",
       "downloadable": false,
       "author": "TheFamousRat",
+      "free": true
+    },
+    {
+      "id": "gazebofuel:mariaperez:Industrial Garage Sectional Door",
+      "provider": "gazebofuel",
+      "title": "Industrial Garage Sectional Door",
+      "type": "model",
+      "url": "https://app.gazebosim.org/mariaperez/fuel/models/Industrial%20Garage%20Sectional%20Door",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/mariaperez/models/Industrial%20Garage%20Sectional%20Door/tip/files/thumbnails/garage_door.png",
+      "downloadable": true,
+      "author": "mariaperez",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
       "free": true
     }
   ]

@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-16T15:39:16.124Z",
+  "updatedAt": "2026-12-18T10:48:57.136Z",
   "assets": [
     {
       "id": "polyhaven:potted_plant_02",
@@ -175,7 +175,7 @@
       "title": "Tiny Treats - House Plants set",
       "type": "model",
       "url": "https://tinytreats.itch.io/house-plants",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzMjk3MDU1LnBuZw==/315x250%23c/%2FlmGLq.png",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MTI2MDUwLnBuZw==/315x250%23c/P0fFxl.png",
       "downloadable": false,
       "author": "Tiny Treats",
       "free": true
@@ -617,40 +617,6 @@
       "free": true
     },
     {
-      "id": "gazebofuel:OpenRobotics:Power Plant",
-      "provider": "gazebofuel",
-      "title": "Power Plant",
-      "type": "model",
-      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Power%20Plant",
-      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Power%20Plant/tip/files/thumbnails/1.png",
-      "downloadable": true,
-      "author": "OpenRobotics",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
-      "id": "gazebofuel:GoogleResearch:Cole_Hardware_Plant_Saucer_Brown_125",
-      "provider": "gazebofuel",
-      "title": "Cole Hardware Plant Saucer Brown 125",
-      "type": "model",
-      "url": "https://app.gazebosim.org/GoogleResearch/fuel/models/Cole_Hardware_Plant_Saucer_Brown_125",
-      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/Cole_Hardware_Plant_Saucer_Brown_125/tip/files/thumbnails/0.jpg",
-      "downloadable": true,
-      "author": "GoogleResearch",
-      "license": {
-        "name": "CC-BY-4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0/",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true
-    },
-    {
       "id": "scenario:scenario_asset_38H2VuMiXnBwPFj7p5WbE48k",
       "provider": "scenario",
       "title": "A low-poly stylized succulent plant in a terracotta pot, faceted…",
@@ -755,6 +721,43 @@
         "glb"
       ],
       "polyCount": 1060
+    },
+    {
+      "id": "gazebofuel:whky:Ecoforms_Plant_Container_QP_Turquoise",
+      "provider": "gazebofuel",
+      "title": "Ecoforms Plant Container QP Turquoise",
+      "type": "model",
+      "url": "https://app.gazebosim.org/whky/fuel/models/Ecoforms_Plant_Container_QP_Turquoise",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/whky/models/Ecoforms_Plant_Container_QP_Turquoise/tip/files/thumbnails/0.jpg",
+      "downloadable": true,
+      "author": "whky",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
+    },
+    {
+      "id": "wikimediacommons:0_A.D._ptol_temple_helle_plants.stl",
+      "provider": "wikimediacommons",
+      "title": "0 A.D. ptol temple helle plants",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._ptol_temple_helle_plants.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/0_A.D._ptol_temple_helle_plants.stl/960px-0_A.D._ptol_temple_helle_plants.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Wildfire Games ( https://wildfiregames.com/ )",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
     }
   ]
 }

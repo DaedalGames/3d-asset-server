@@ -17,7 +17,7 @@
       "Goblet"
     ]
   },
-  "updatedAt": "2026-12-16T15:38:29.050Z",
+  "updatedAt": "2026-12-18T10:48:17.268Z",
   "assets": [
     {
       "id": "blenderkit:a240882c-82a1-4466-a1e2-d108244a6cfe",
@@ -133,7 +133,7 @@
       "title": "KayKit : Fantasy Weapons Bits",
       "type": "model",
       "url": "https://kaylousberg.itch.io/fantasy-weapons-bits",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzMzA2NzYzLnBuZw==/315x250%23c/Uf7Plv.png",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MTI2MTg0LnBuZw==/315x250%23c/UIVEpV.png",
       "downloadable": false,
       "author": "Kay Lousberg",
       "free": true
@@ -516,22 +516,6 @@
       "polyCount": 29273
     },
     {
-      "id": "cgtrader:the-wandering-merchant-free-stylized-fantasy-3d-props-pack",
-      "provider": "cgtrader",
-      "title": "The Wandering Merchant - Free Stylized Fantasy 3D Props Pack",
-      "type": "model",
-      "url": "https://www.cgtrader.com/free-3d-models/furniture/furniture-set/the-wandering-merchant-free-stylized-fantasy-3d-props-pack",
-      "thumbnailUrl": "https://media.cgtrader.com/variants/4dzv8qc7npfv5gydkhc9cauhk3zs/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Wandering_Merchant_Refined_Foliage_Grade.jpg",
-      "downloadable": false,
-      "free": true,
-      "formats": [
-        "blend",
-        "fbx",
-        "gltf",
-        "png"
-      ]
-    },
-    {
       "id": "quaternius:ultimatefantasyrts",
       "provider": "quaternius",
       "title": "Ultimate Fantasy RTS",
@@ -641,6 +625,27 @@
         "usdz"
       ],
       "polyCount": 29820
+    },
+    {
+      "id": "scenario:scenario_asset_N96j6kkqVxkLs8FKNPsMMPj5",
+      "provider": "scenario",
+      "title": "An open storybook page transforming into a low-poly 3D fantasy village",
+      "type": "model",
+      "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/tree/main/assets/scenario_asset_N96j6kkqVxkLs8FKNPsMMPj5",
+      "thumbnailUrl": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_N96j6kkqVxkLs8FKNPsMMPj5/preview.jpg",
+      "downloadable": true,
+      "author": "Scenario",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "blend"
+      ]
     }
   ]
 }
