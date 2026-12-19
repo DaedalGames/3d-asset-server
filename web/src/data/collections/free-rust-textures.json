@@ -19,7 +19,7 @@
       "Corrugated Iron"
     ]
   },
-  "updatedAt": "2026-12-07T16:16:05.717Z",
+  "updatedAt": "2026-12-19T10:25:02.739Z",
   "assets": [
     {
       "id": "polyhaven:green_metal_rust",
@@ -607,27 +607,6 @@
       "maxResolution": "4k"
     },
     {
-      "id": "blenderkit:8d9363b9-398c-4868-b297-37521f8b659f",
-      "provider": "blenderkit",
-      "title": "Metal Welded Rust",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/8d9363b9-398c-4868-b297-37521f8b659f/",
-      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/f3a0aa2996524e29835c7ab4eb4515e9/files/thumbnail_f49b0021-2d8f-4381-96e7-bda0ca364e53.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "James Middleton",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "4k"
-    },
-    {
       "id": "blenderkit:b0da3ff4-6dad-4667-b8c4-c6a6a9cfafa2",
       "provider": "blenderkit",
       "title": "Rust",
@@ -666,6 +645,26 @@
       "type": "material",
       "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FMetal%2FMetal_Rust01&name=Metal_Rust01",
       "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/Metal/Metal_Rust01/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
+    },
+    {
+      "id": "lazytextures:materials:Rust01",
+      "provider": "lazytextures",
+      "title": "Rust01",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FMetal%2FRust01&name=Rust01",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/Metal/Rust01/Preview.png",
       "downloadable": true,
       "license": {
         "name": "CC0",
