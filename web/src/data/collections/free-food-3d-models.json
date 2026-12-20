@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-16T15:38:31.686Z",
+  "updatedAt": "2026-12-20T10:25:02.755Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -636,17 +636,6 @@
       "polyCount": 63936
     },
     {
-      "id": "itchio:vaelntn/food-resources-demo-pack",
-      "provider": "itchio",
-      "title": "Food & Resources Demo Pack - 10 Free Stylized 3D Food & Resource Items",
-      "type": "model",
-      "url": "https://vaelntn.itch.io/food-resources-demo-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzMzNjMxMzUyLnBuZw==/315x250%23c/pAdyDo.png",
-      "downloadable": false,
-      "author": "VaelNTN",
-      "free": true
-    },
-    {
       "id": "threedassets:pixel-modern-supermarket-gondola-run-pet-food-a00cc294",
       "provider": "threedassets",
       "title": "Gondola Run Pet Food (Pixel Modern Supermarket)",
@@ -706,6 +695,17 @@
         "unitypackage",
         "uasset"
       ]
+    },
+    {
+      "id": "itchio:crossmcpenna/cute-food-free-starter-pack",
+      "provider": "itchio",
+      "title": "FREE 5 Cute Stylized Food Props - Low-Poly 3D Starter Pack (FBX + GLB + .blend)",
+      "type": "model",
+      "url": "https://crossmcpenna.itch.io/cute-food-free-starter-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MDEzNTYzLnBuZw==/315x250%23c/kl8v1r.png",
+      "downloadable": false,
+      "author": "McPenna Assets",
+      "free": true
     }
   ]
 }

@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-19T10:22:13.423Z",
+  "updatedAt": "2026-12-20T10:25:16.858Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -180,17 +180,6 @@
       "url": "https://opengameart.org/content/modular-house-3d-models",
       "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/house01.jpg",
       "downloadable": true,
-      "free": true
-    },
-    {
-      "id": "itchio:inferunt/the-little-things-tin-cab-house-3d-environment",
-      "provider": "itchio",
-      "title": "Scavenger Tin Can house 3D Environment",
-      "type": "model",
-      "url": "https://inferunt.itch.io/the-little-things-tin-cab-house-3d-environment",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzUwMzg0NTEucG5n/315x250%23c/YxOgp8.png",
-      "downloadable": false,
-      "author": "Inferunt",
       "free": true
     },
     {
@@ -384,30 +373,6 @@
         "fbx",
         "zip"
       ]
-    },
-    {
-      "id": "polyfork:brownstone-row-house-1b84fd",
-      "provider": "polyfork",
-      "title": "Brownstone Row House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/brownstone-row-house-1b84fd",
-      "thumbnailUrl": "https://polyfork.dev/files/brownstone-row-house-1b84fd/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3050,
-      "rigged": true
     },
     {
       "id": "grab3d:bounce-house",
@@ -664,6 +629,43 @@
         "obj"
       ],
       "polyCount": 3927
+    },
+    {
+      "id": "wikimediacommons:Ranch_style_house_in_Georgia.stl",
+      "provider": "wikimediacommons",
+      "title": "Ranch style house in Georgia",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:Ranch_style_house_in_Georgia.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ranch_style_house_in_Georgia.stl/960px-Ranch_style_house_in_Georgia.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "GA Kevin",
+      "license": {
+        "name": "CC0",
+        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "gazebofuel:hisuki:House",
+      "provider": "gazebofuel",
+      "title": "House",
+      "type": "model",
+      "url": "https://app.gazebosim.org/hisuki/fuel/models/House",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/hisuki/models/House/tip/files/thumbnails/1.png",
+      "downloadable": true,
+      "author": "hisuki",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
     }
   ]
 }
