@@ -1166,6 +1166,24 @@
       "reason": "site timed out on every request, so access could not be verified",
       "checkedAt": "2026-12-16",
       "recheckAfter": "2027-03-16"
+    },
+    {
+      "name": "Kiri Engine free models",
+      "homepage": "https://www.kiriengine.app",
+      "reason": "only 141 CC0 models and downloads go through /webapp/, which robots.txt disallows and needs an account",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "name": "Polycam Explore",
+      "homepage": "https://poly.cam",
+      "reason": "JavaScript app; downloads need a login and user captures are mixed licences, not a CC0 catalogue",
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "name": "The Spriters Resource",
+      "homepage": "https://www.spriters-resource.com",
+      "reason": "rips of commercial game assets (copyright), and robots.txt disallows /browse/ and the zip downloads",
+      "checkedAt": "2026-12-21"
     }
   ]
 }
