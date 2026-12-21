@@ -8,25 +8,8 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-11-16T16:11:31.764Z",
+  "updatedAt": "2026-12-21T12:22:53.179Z",
   "assets": [
-    {
-      "id": "kenney:platformer-art-pixel",
-      "provider": "kenney",
-      "title": "Platformer Art Pixel",
-      "type": "sprite",
-      "url": "https://kenney.nl/assets/platformer-art-pixel",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/platformer-art-pixel/e0ce345e1d-1677696731/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
     {
       "id": "opengameart:rpg-town-pixel-art-assets",
       "provider": "opengameart",

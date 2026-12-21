@@ -7,25 +7,8 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-16T15:37:46.104Z",
+  "updatedAt": "2026-12-21T12:19:22.041Z",
   "assets": [
-    {
-      "id": "kenney:animated-characters-protagonists",
-      "provider": "kenney",
-      "title": "Animated Characters Protagonists",
-      "type": "model",
-      "url": "https://kenney.nl/assets/animated-characters-protagonists",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/animated-characters-protagonists/98921ae406-1796037479/preview-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
     {
       "id": "quaternius:ultimatedanimatedcharacter",
       "provider": "quaternius",
@@ -50,23 +33,6 @@
       "author": "lisanise",
       "free": true,
       "animated": true
-    },
-    {
-      "id": "kenney:animated-characters-retro",
-      "provider": "kenney",
-      "title": "Animated Characters Retro",
-      "type": "model",
-      "url": "https://kenney.nl/assets/animated-characters-retro",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/animated-characters-retro/a25bc0a3d2-1797425568/preview-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
     },
     {
       "id": "blenderkit:31e48cdc-c6bd-4efd-ba2a-9f2bd953b60b",
@@ -104,23 +70,6 @@
       "author": "Seamless3d",
       "free": true,
       "animated": true
-    },
-    {
-      "id": "kenney:animated-characters-survivors",
-      "provider": "kenney",
-      "title": "Animated Characters Survivors",
-      "type": "model",
-      "url": "https://kenney.nl/assets/animated-characters-survivors",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/animated-characters-survivors/de34934a09-1674931680/preview-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
     },
     {
       "id": "itchio:rgsdev/animated-voxel-character-for-3d-shooter-games-by-rgsdev",
@@ -603,6 +552,44 @@
       "author": "Winged Relay Asset Studio",
       "free": true,
       "animated": true
+    },
+    {
+      "id": "itchio:astrocom/mech-deer-animated-character-pack",
+      "provider": "itchio",
+      "title": "Mech Deer — Animated 3D Character Pack",
+      "type": "model",
+      "url": "https://astrocom.itch.io/mech-deer-animated-character-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MzMyMzcxLnBuZw==/315x250%23c/wbiwel.png",
+      "downloadable": false,
+      "author": "AstroCom",
+      "free": true,
+      "animated": true
+    },
+    {
+      "id": "itchio:twopoly-studio/fantasy-warrior-free-character",
+      "provider": "itchio",
+      "title": "Fantasy Warrior — Free Rigged & Animated 3D Character",
+      "type": "model",
+      "url": "https://twopoly-studio.itch.io/fantasy-warrior-free-character",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MTUxNzM0LnBuZw==/315x250%23c/vO0M5b.png",
+      "downloadable": false,
+      "author": "twopoly-studio",
+      "free": true,
+      "animated": true,
+      "rigged": true
+    },
+    {
+      "id": "itchio:midnight-atoms/stylized-witch",
+      "provider": "itchio",
+      "title": "Stylized Witch – Rigged & Animated 3D Character",
+      "type": "model",
+      "url": "https://midnight-atoms.itch.io/stylized-witch",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMxMDg0MTcxLnBuZw==/315x250%23c/X9Udlu.png",
+      "downloadable": false,
+      "author": "Max from Midnight Atoms",
+      "free": true,
+      "animated": true,
+      "rigged": true
     }
   ]
 }

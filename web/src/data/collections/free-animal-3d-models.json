@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-16T15:37:43.603Z",
+  "updatedAt": "2026-12-21T12:19:06.170Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -467,30 +467,6 @@
       "rigged": true
     },
     {
-      "id": "polyfork:saddled-dromedary-base",
-      "provider": "polyfork",
-      "title": "Saddled dromedary",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/saddled-dromedary-base",
-      "thumbnailUrl": "https://polyfork.dev/files/saddled-dromedary-base/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3936,
-      "rigged": true
-    },
-    {
       "id": "grab3d:zoo-animal-shelter-hut",
       "provider": "grab3d",
       "title": "Zoo Animal Shelter",
@@ -582,30 +558,6 @@
       "free": true
     },
     {
-      "id": "polyfork:leading-lady-196f04",
-      "provider": "polyfork",
-      "title": "Leading Lady, 1930s Costume",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/leading-lady-196f04",
-      "thumbnailUrl": "https://polyfork.dev/files/leading-lady-196f04/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4908,
-      "rigged": true
-    },
-    {
       "id": "grab3d:arabian-horse",
       "provider": "grab3d",
       "title": "Arabian Horse",
@@ -644,6 +596,54 @@
         "gltf",
         "blend"
       ]
+    },
+    {
+      "id": "polyfork:market-shopper-base",
+      "provider": "polyfork",
+      "title": "Market shopper",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/market-shopper-base",
+      "thumbnailUrl": "https://polyfork.dev/files/market-shopper-base/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4873,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:office-worker-d59909",
+      "provider": "polyfork",
+      "title": "Office Worker",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/office-worker-d59909",
+      "thumbnailUrl": "https://polyfork.dev/files/office-worker-d59909/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4256,
+      "rigged": true
     }
   ]
 }

@@ -17,7 +17,7 @@
       "Goblet"
     ]
   },
-  "updatedAt": "2026-12-18T10:48:17.268Z",
+  "updatedAt": "2026-12-21T12:21:01.006Z",
   "assets": [
     {
       "id": "blenderkit:a240882c-82a1-4466-a1e2-d108244a6cfe",
@@ -41,23 +41,6 @@
       ],
       "maxResolution": "4k",
       "polyCount": 1397870
-    },
-    {
-      "id": "kenney:fantasy-town-kit",
-      "provider": "kenney",
-      "title": "Fantasy Town Kit",
-      "type": "model",
-      "url": "https://kenney.nl/assets/fantasy-town-kit",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/fantasy-town-kit/c13eafebab-1754222363/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
     },
     {
       "id": "grab3d:fantasy-mushroom-house",
@@ -173,23 +156,6 @@
       "formats": [
         "uasset"
       ]
-    },
-    {
-      "id": "kenney:retro-fantasy-kit",
-      "provider": "kenney",
-      "title": "Retro Fantasy Kit",
-      "type": "model",
-      "url": "https://kenney.nl/assets/retro-fantasy-kit",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/retro-fantasy-kit/624944f6df-1739977943/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
     },
     {
       "id": "grab3d:fantasy-sword",
@@ -646,6 +612,46 @@
         "glb",
         "blend"
       ]
+    },
+    {
+      "id": "cgtrader:draconic-arsenal-dark-fantasy-weapon-props",
+      "provider": "cgtrader",
+      "title": "Draconic Arsenal Dark Fantasy Weapon Props",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/military/melee/draconic-arsenal-dark-fantasy-weapon-props",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/qas1rza5whkxalx14o8rd1t74g6w/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/01%20-%20Draconic%20Arsenal.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "fbx",
+        "png",
+        "gltf",
+        "json"
+      ]
+    },
+    {
+      "id": "sketchfab:e3666d8b4c0f4bbbbf40f544d96b06fa",
+      "provider": "sketchfab",
+      "title": "Legendary Dark Fantasy Bow",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-e3666d8b4c0f4bbbbf40f544d96b06fa",
+      "thumbnailUrl": "https://media.sketchfab.com/models/e3666d8b4c0f4bbbbf40f544d96b06fa/thumbnails/d0e85419238f42a098dad9a5eb6de0d2/b921bb8ae943410089a579bf84389307.jpeg",
+      "downloadable": false,
+      "author": "Stuffin3D.com",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 30000
     }
   ]
 }

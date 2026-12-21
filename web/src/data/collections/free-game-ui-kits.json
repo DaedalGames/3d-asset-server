@@ -7,25 +7,8 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-10-16T09:16:58.642Z",
+  "updatedAt": "2026-12-21T12:21:37.868Z",
   "assets": [
-    {
-      "id": "kenney:ui-pack",
-      "provider": "kenney",
-      "title": "UI Pack",
-      "type": "ui",
-      "url": "https://kenney.nl/assets/ui-pack",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/ui-pack/249266460a-1718203984/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
     {
       "id": "itchio:toffeecraft/ui-user-interface-mega-pack",
       "provider": "itchio",
@@ -35,23 +18,6 @@
       "thumbnailUrl": "https://img.itch.zone/aW1nLzIwNDA3ODI4LnBuZw==/315x250%23c/%2F1qE%2FS.png",
       "downloadable": false,
       "author": "ToffeeCraft",
-      "free": true
-    },
-    {
-      "id": "kenney:ui-pack-adventure",
-      "provider": "kenney",
-      "title": "UI Pack - Adventure",
-      "type": "ui",
-      "url": "https://kenney.nl/assets/ui-pack-adventure",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/ui-pack-adventure/6ee19514ca-1723597272/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
       "free": true
     },
     {
@@ -66,23 +32,6 @@
       "free": true
     },
     {
-      "id": "kenney:ui-pack-pixel-adventure",
-      "provider": "kenney",
-      "title": "UI Pack - Pixel Adventure",
-      "type": "ui",
-      "url": "https://kenney.nl/assets/ui-pack-pixel-adventure",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/ui-pack-pixel-adventure/07714c9849-1725434429/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
       "id": "itchio:toffeecraft/ui-user-interface-medieval",
       "provider": "itchio",
       "title": "UI User Interface Pack - Medieval",
@@ -91,23 +40,6 @@
       "thumbnailUrl": "https://img.itch.zone/aW1nLzIwMTY3MjE0LmdpZg==/315x250%23c/%2BoQIw8.gif",
       "downloadable": false,
       "author": "ToffeeCraft",
-      "free": true
-    },
-    {
-      "id": "kenney:ui-pack-sci-fi",
-      "provider": "kenney",
-      "title": "UI Pack - Sci-Fi",
-      "type": "ui",
-      "url": "https://kenney.nl/assets/ui-pack-sci-fi",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/ui-pack-sci-fi/00227142e5-1724181103/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
       "free": true
     },
     {
@@ -122,23 +54,6 @@
       "free": true
     },
     {
-      "id": "kenney:ui-pack-rpg-expansion",
-      "provider": "kenney",
-      "title": "UI Pack (RPG Expansion)",
-      "type": "ui",
-      "url": "https://kenney.nl/assets/ui-pack-rpg-expansion",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/ui-pack-rpg-expansion/3cbd16d800-1677661820/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
       "id": "itchio:admurin/ui-iron-theme",
       "provider": "itchio",
       "title": "UI: 03 Iron Theme",
@@ -150,23 +65,6 @@
       "free": true
     },
     {
-      "id": "kenney:fantasy-ui-borders",
-      "provider": "kenney",
-      "title": "Fantasy UI Borders",
-      "type": "ui",
-      "url": "https://kenney.nl/assets/fantasy-ui-borders",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/fantasy-ui-borders/ac36214d33-1701602364/sample-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
-    },
-    {
       "id": "itchio:admurin/ui-wood-theme",
       "provider": "itchio",
       "title": "UI: 02 Wood Theme",
@@ -175,23 +73,6 @@
       "thumbnailUrl": "https://img.itch.zone/aW1nLzU3MzMzNzMucG5n/315x250%23c/KAcc6R.png",
       "downloadable": false,
       "author": "Admurin",
-      "free": true
-    },
-    {
-      "id": "kenney:pixel-ui-pack",
-      "provider": "kenney",
-      "title": "Pixel UI Pack",
-      "type": "ui",
-      "url": "https://kenney.nl/assets/pixel-ui-pack",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/pixel-ui-pack/0ac499be0d-1677661504/preview-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
       "free": true
     },
     {

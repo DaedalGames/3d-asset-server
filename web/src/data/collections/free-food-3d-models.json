@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-20T10:25:02.755Z",
+  "updatedAt": "2026-12-21T12:21:17.780Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -59,23 +59,6 @@
         "glb"
       ],
       "maxResolution": "2k"
-    },
-    {
-      "id": "kenney:food-kit",
-      "provider": "kenney",
-      "title": "Food Kit",
-      "type": "model",
-      "url": "https://kenney.nl/assets/food-kit",
-      "thumbnailUrl": "https://kenney.nl/media/pages/assets/food-kit/7a37477a9c-1719418523/preview-400x.png",
-      "downloadable": true,
-      "author": "Kenney",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true
     },
     {
       "id": "quaternius:ultimatefood",
@@ -705,6 +688,23 @@
       "thumbnailUrl": "https://img.itch.zone/aW1nLzM0MDEzNTYzLnBuZw==/315x250%23c/kl8v1r.png",
       "downloadable": false,
       "author": "McPenna Assets",
+      "free": true
+    },
+    {
+      "id": "gazebofuel:GoogleResearch:FOOD_BEVERAGE_SET",
+      "provider": "gazebofuel",
+      "title": "FOOD BEVERAGE SET",
+      "type": "model",
+      "url": "https://app.gazebosim.org/GoogleResearch/fuel/models/FOOD_BEVERAGE_SET",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/FOOD_BEVERAGE_SET/tip/files/thumbnails/0.jpg",
+      "downloadable": true,
+      "author": "GoogleResearch",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
       "free": true
     }
   ]
