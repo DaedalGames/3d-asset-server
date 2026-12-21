@@ -1,0 +1,602 @@
+{
+  "slug": "free-sci-fi-panel-textures",
+  "search": {
+    "q": "sci-fi panel",
+    "types": [
+      "material",
+      "texture"
+    ],
+    "free": true
+  },
+  "updatedAt": "2026-12-21T15:53:56.045Z",
+  "assets": [
+    {
+      "id": "blenderkit:60cd6983-b32b-4b9a-8aa4-b18f1efa8a61",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/60cd6983-b32b-4b9a-8aa4-b18f1efa8a61/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/170b5dc7df9544a680d1f5fe02e53dc3/files/thumbnail_dfc19fc1-5e3f-41bc-ac69-141fbb6b3a9e.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Moslem Alipour",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedtexel:stylized-scifi-wall-pbr-material-2",
+      "provider": "threedtexel",
+      "title": "Stylized Sci-Fi Metal Panels – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/stylized-scifi-wall-pbr-material-2/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/09/Untitled_Sphere-Camera-202-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "itchio:sebastianm40/sci-fi-floor-panel-textures-pack-02",
+      "provider": "itchio",
+      "title": "FREE Sci-Fi Floor Panel Textures Pack 02 - PBR 4K",
+      "type": "material",
+      "url": "https://sebastianm40.itch.io/sci-fi-floor-panel-textures-pack-02",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzMyMTA4OTIyLnBuZw==/315x250%23c/dbAz6B.png",
+      "downloadable": false,
+      "author": "Sebastianm40",
+      "free": true
+    },
+    {
+      "id": "blenderkit:69412c21-2013-45c2-b2ff-76e203944a8e",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 01",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/69412c21-2013-45c2-b2ff-76e203944a8e/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/73a958114cb74d50b88e4e5493a0eb7d/files/thumbnail_f65c3ba7-8405-494f-8a26-860cf623e51d.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:sci-fi-metal-panel-010",
+      "provider": "threedtextures",
+      "title": "Sci-fi Metal Panel 010",
+      "type": "material",
+      "url": "https://3dtextures.me/2025/09/18/sci-fi-metal-panel-010/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2025/09/Material_2003-1.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "itchio:sebastianm40/sci-fi-wall-panel-01",
+      "provider": "itchio",
+      "title": "Sci-Fi Wall Panel 01",
+      "type": "material",
+      "url": "https://sebastianm40.itch.io/sci-fi-wall-panel-01",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI3NTcxNDc0LmpwZw==/315x250%23c/yRhp6K.jpg",
+      "downloadable": false,
+      "author": "Sebastianm40",
+      "free": true
+    },
+    {
+      "id": "blenderkit:8b7307c2-f788-4d76-9d4e-e8521ec4cc4a",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 15",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/8b7307c2-f788-4d76-9d4e-e8521ec4cc4a/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/383a0385a2e74f23b15f96832c7f9ac1/files/thumbnail_810f93c7-c1ac-4895-aaec-5f3200d396b6.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:sci-fi-metal-panel-009",
+      "provider": "threedtextures",
+      "title": "Sci-fi Metal Panel 009",
+      "type": "material",
+      "url": "https://3dtextures.me/2025/05/27/sci-fi-metal-panel-009/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2025/05/material_1901.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:5315cf76-173f-4f30-9126-aa3bb7bc1b2b",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 11",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/5315cf76-173f-4f30-9126-aa3bb7bc1b2b/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/ddae4f6bda0d45bb88acf2efba2c112a/files/thumbnail_f9e7e3c7-ca0f-43eb-beb3-ac3d749333cc.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:sci-fi-panel-001",
+      "provider": "threedtextures",
+      "title": "Sci-fi Panel 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2025/05/13/sci-fi-panel-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2025/05/Material_1946.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:0dfed145-57d2-4abf-8ba5-fe91a4cf2fc3",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 14",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/0dfed145-57d2-4abf-8ba5-fe91a4cf2fc3/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/09dfea5647ed4dfb8ec21635cf489e82/files/thumbnail_c7034243-2e6d-4a36-b28f-74277e309083.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:sci-fi-metal-panel-008",
+      "provider": "threedtextures",
+      "title": "Sci-fi Metal Panel 008",
+      "type": "material",
+      "url": "https://3dtextures.me/2025/05/03/sci-fi-metal-panel-008/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2025/05/Material_1942.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "itchio:tempisq/scifiwall-vol1",
+      "provider": "itchio",
+      "title": "Sci-Fi Walls Vol.1",
+      "type": "texture",
+      "url": "https://tempisq.itch.io/scifiwall-vol1",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI4MzE2LnBuZw==/315x250%23c/FS%2BKaO.png",
+      "downloadable": false,
+      "author": "tempisq",
+      "free": true
+    },
+    {
+      "id": "blenderkit:c2fc9cab-4d81-4ff8-ac14-18250262cf40",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 20",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/c2fc9cab-4d81-4ff8-ac14-18250262cf40/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/8e7f84e3ad7847dbb2ab3a3702bc78e2/files/thumbnail_fdd9cbc7-c4c5-4fc3-a380-0488491a64a7.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedtextures:sci-fi-metal-panel-007",
+      "provider": "threedtextures",
+      "title": "Sci-fi Metal Panel 007",
+      "type": "material",
+      "url": "https://3dtextures.me/2024/10/28/sci-fi-metal-panel-007/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2024/10/untitled-1.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "itchio:tempisq/scififloor-vol1",
+      "provider": "itchio",
+      "title": "Sci-Fi Floors Vol.1",
+      "type": "texture",
+      "url": "https://tempisq.itch.io/scififloor-vol1",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4OTI4MzA0LnBuZw==/315x250%23c/SBKmnd.png",
+      "downloadable": false,
+      "author": "tempisq",
+      "free": true
+    },
+    {
+      "id": "blenderkit:8e665f62-bda4-4e88-bb16-0d9f7fff0bc9",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 16",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/8e665f62-bda4-4e88-bb16-0d9f7fff0bc9/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/4a5576aed79b4cfa935da99d72f3b13c/files/thumbnail_f310a42e-c92d-40f4-831d-873b17d035cb.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:sci-fi-metal-panel-006",
+      "provider": "threedtextures",
+      "title": "Sci-fi Metal Panel 006",
+      "type": "material",
+      "url": "https://3dtextures.me/2022/04/03/sci-fi-metal-panel-006/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2022/04/Material_2067.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "blenderkit:260edcab-6462-4b8a-87f6-12aa695cecd2",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 13",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/260edcab-6462-4b8a-87f6-12aa695cecd2/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/e1452357af50405d83d54961b68023fb/files/thumbnail_a9763344-151f-4de9-8e85-e8e2ca754ebf.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:sci-fi-metal-panel-005",
+      "provider": "threedtextures",
+      "title": "Sci-fi Metal Panel 005",
+      "type": "material",
+      "url": "https://3dtextures.me/2022/03/11/sci-fi-metal-panel-005/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2022/03/Material_2049.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "blenderkit:bcfa7bcd-cca6-47ac-8d3a-1eb7d4c77ad6",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 09",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/bcfa7bcd-cca6-47ac-8d3a-1eb7d4c77ad6/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/31c54753d37141caac9e644b72e4258e/files/thumbnail_cbe642dc-6bec-423e-9921-d2a5d3a1d400.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:sci-fi-metal-panel-004",
+      "provider": "threedtextures",
+      "title": "Sci-fi Metal Panel 004",
+      "type": "material",
+      "url": "https://3dtextures.me/2022/03/04/sci-fi-metal-panel-004/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2022/03/Material_2047.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "blenderkit:570131af-41c7-4593-ada3-cbbc7c80af4c",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel dark",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/570131af-41c7-4593-ada3-cbbc7c80af4c/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/1d080e9b48894c149be6efa7a879d221/files/thumbnail_55678dd5-90f3-4e2d-a736-c50127c028ed.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "AIR3D",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedtextures:sci-fi-metal-panel-003",
+      "provider": "threedtextures",
+      "title": "Sci-fi Metal Panel 003",
+      "type": "material",
+      "url": "https://3dtextures.me/2021/12/30/sci-fi-metal-panel-003/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2021/12/Material_1999.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "blenderkit:0911c2b7-d94d-41af-a0ec-0e79d7fda5b8",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 08",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/0911c2b7-d94d-41af-a0ec-0e79d7fda5b8/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/c88794dc8e5f4d5c8329d13f55968a75/files/thumbnail_f6c41b63-d2fb-4788-96ef-cc5047914a6c.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:sci-fi-metal-panel-002",
+      "provider": "threedtextures",
+      "title": "Sci-fi Metal Panel 002",
+      "type": "material",
+      "url": "https://3dtextures.me/2021/12/11/sci-fi-metal-panel-002/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2021/12/Material_1984.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "blenderkit:2d3d1f7c-5918-4138-be40-333b9eef17ff",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Metal Panels",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/2d3d1f7c-5918-4138-be40-333b9eef17ff/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/710bf4b750c1471f93f87d2a96149e5f/files/thumbnail_cf6e2505-37c2-4b4c-9372-978aeb96af77.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Vaishakh Vinod",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedtextures:sci-fi-metal-panel-001",
+      "provider": "threedtextures",
+      "title": "Sci-fi Metal Panel 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2020/07/08/sci-fi-metal-panel-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2020/07/Material_1583.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "blenderkit:c85af7ac-8de7-425a-9cc2-03f0977159e0",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 10",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/c85af7ac-8de7-425a-9cc2-03f0977159e0/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/6c7d52f07fac447898c1f23553379aa0/files/thumbnail_0326296b-e7fa-4076-840b-2c0a1369cf10.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:sci-fi-wall-014",
+      "provider": "threedtextures",
+      "title": "Sci-fi Wall 014",
+      "type": "material",
+      "url": "https://3dtextures.me/2022/02/16/sci-fi-wall-014/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2022/02/Material_2034.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "blenderkit:018daa67-877a-4b73-a823-799ca0e45d67",
+      "provider": "blenderkit",
+      "title": "Sci-Fi Panel 03",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/018daa67-877a-4b73-a823-799ca0e45d67/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/0bae3661e9834e999df3adc0c923b371/files/thumbnail_5f6cbd19-7683-4593-9b82-376fd458fcda.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Abdelrahman Mohamed",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtextures:sci-fi-wall-013",
+      "provider": "threedtextures",
+      "title": "Sci-fi Wall 013",
+      "type": "material",
+      "url": "https://3dtextures.me/2022/02/03/sci-fi-wall-013/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2022/02/Material_2024.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "threedtextures:metal-plate-sci-fi-002",
+      "provider": "threedtextures",
+      "title": "Metal Plate Sci-Fi 002",
+      "type": "material",
+      "url": "https://3dtextures.me/2020/08/21/metal-plate-sci-fi-002/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2020/08/Material_1613.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    }
+  ]
+}

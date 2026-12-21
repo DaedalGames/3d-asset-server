@@ -1,0 +1,662 @@
+{
+  "slug": "free-wood-floor-textures",
+  "search": {
+    "q": "wood floor",
+    "types": [
+      "material",
+      "texture"
+    ],
+    "free": true
+  },
+  "updatedAt": "2026-12-21T15:54:01.067Z",
+  "assets": [
+    {
+      "id": "polyhaven:wood_floor",
+      "provider": "polyhaven",
+      "title": "Wood Floor",
+      "type": "material",
+      "url": "https://polyhaven.com/a/wood_floor",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/wood_floor.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Dimitrios Savva",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:33425f3f-b275-452a-8caf-9d6248f94bb9",
+      "provider": "blenderkit",
+      "title": "Wood floor",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/33425f3f-b275-452a-8caf-9d6248f94bb9/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/a29cc61cb79a4139b814d77d1e0d62f5/files/thumbnail_d570a869-82bb-43e9-9355-1e2978e5c088.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Nikhil G krishnan",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "ambientcg:WoodFloor051",
+      "provider": "ambientcg",
+      "title": "Wood Floor 051",
+      "type": "material",
+      "url": "https://ambientcg.com/a/WoodFloor051",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodFloor051.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "texturecan:568",
+      "provider": "texturecan",
+      "title": "Parquet Chevron Brown Wood Floor Tiles",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/568/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/wood_0058/wood_0058_sphere_300.png?v=1",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtexel:vintage-wood-floor-pbr-material-6",
+      "provider": "threedtexel",
+      "title": "Vintage Wood Floor Parquet – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/vintage-wood-floor-pbr-material-6/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/07/Untitled_Sphere-Camera-19-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "itchio:the-lyndmeister/stylized-wood-floor-material",
+      "provider": "itchio",
+      "title": "Stylized Wood Floor Material",
+      "type": "material",
+      "url": "https://the-lyndmeister.itch.io/stylized-wood-floor-material",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI5NzMyNzY5LmpwZw==/315x250%23c/ZRmTSa.jpg",
+      "downloadable": false,
+      "author": "The Lyndmeister",
+      "free": true
+    },
+    {
+      "id": "threedtextures:wood-floor-parquet-walnut-016-free-seamless-pbr-texture",
+      "provider": "threedtextures",
+      "title": "Wood Floor Parquet Walnut 016",
+      "type": "material",
+      "url": "https://3dtextures.me/2026/03/23/wood-floor-parquet-walnut-016-free-seamless-pbr-texture/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2026/03/Material_2003-1.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "lazytextures:materials:Wood_Tiles01",
+      "provider": "lazytextures",
+      "title": "Wood Tiles01",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FWood%2FWood_Tiles01&name=Wood_Tiles01",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/Wood/Wood_Tiles01/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
+    },
+    {
+      "id": "polyhaven:wood_floor_deck",
+      "provider": "polyhaven",
+      "title": "Wood Floor Deck",
+      "type": "material",
+      "url": "https://polyhaven.com/a/wood_floor_deck",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/wood_floor_deck.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Dimitrios Savva",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:a739a62b-a0ed-4dc4-9c6f-c51912e9b167",
+      "provider": "blenderkit",
+      "title": "Wood Floor Walnut",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/a739a62b-a0ed-4dc4-9c6f-c51912e9b167/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/dd21e3d11f484012902036b81dc353d7/files/thumbnail_1aa5fa73-494a-46a7-8375-119a9be654fa.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "James Middleton",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "ambientcg:WoodFloor064",
+      "provider": "ambientcg",
+      "title": "Wood Floor 064",
+      "type": "material",
+      "url": "https://ambientcg.com/a/WoodFloor064",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodFloor064.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "cgbookcase:wooden-plates-floor-01",
+      "provider": "cgbookcase",
+      "title": "Wooden Plates Floor 01",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/wooden-plates-floor-01",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Wooden_plates_floor_01_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "sharetextures:wood_parquet_14",
+      "provider": "sharetextures",
+      "title": "Wood Parquet 14",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/wood/wood_parquet_14",
+      "thumbnailUrl": "https://images.sharetextures.com/u/wood_parquet_14-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "freestylized:material:wood_planks_26",
+      "provider": "freestylized",
+      "title": "Wood Planks 26",
+      "type": "material",
+      "url": "https://freestylized.com/material/wood_planks_26/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2026/10/wood_planks_26_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtexel:vintage-wood-floor-pbr-material-5",
+      "provider": "threedtexel",
+      "title": "Parquet Wood Floor – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/vintage-wood-floor-pbr-material-5/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/07/Untitled_Sphere-Camera-18-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "itchio:kaczor237/stylized-tavern-wood-floor-seamless-pbr-texture-pack",
+      "provider": "itchio",
+      "title": "Stylized Tavern Wood Floor",
+      "type": "texture",
+      "url": "https://kaczor237.itch.io/stylized-tavern-wood-floor-seamless-pbr-texture-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI2Njk4NzI3LmpwZw==/315x250%23c/ii40Vj.jpg",
+      "downloadable": false,
+      "author": "kaczor237",
+      "free": true
+    },
+    {
+      "id": "threedtextures:wood-floor-015",
+      "provider": "threedtextures",
+      "title": "Wood Floor 015",
+      "type": "material",
+      "url": "https://3dtextures.me/2025/10/03/wood-floor-015/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2025/10/Material_2009.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "polyhaven:wood_floor_worn",
+      "provider": "polyhaven",
+      "title": "Wood Floor Worn",
+      "type": "material",
+      "url": "https://polyhaven.com/a/wood_floor_worn",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/wood_floor_worn.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Dimitrios Savva",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:0374d4e6-da5f-40d5-8fba-1e0936e9a452",
+      "provider": "blenderkit",
+      "title": "Wood floor broken",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/0374d4e6-da5f-40d5-8fba-1e0936e9a452/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/def989b4d853415f97462133fbfbcc57/files/thumbnail_3e8a1d43-1c1f-4e1c-bb0a-2e20b7abceed.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Free poly",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "ambientcg:WoodFloor070",
+      "provider": "ambientcg",
+      "title": "Wood Floor 070",
+      "type": "material",
+      "url": "https://ambientcg.com/a/WoodFloor070",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodFloor070.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "16k"
+    },
+    {
+      "id": "lazytextures:materials:Wood_Tiles02",
+      "provider": "lazytextures",
+      "title": "Wood Tiles02",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FWood%2FWood_Tiles02&name=Wood_Tiles02",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/Wood/Wood_Tiles02/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
+    },
+    {
+      "id": "opengameart:tiling-hardwood-floor-texture-1024x1024",
+      "provider": "opengameart",
+      "title": "Tiling Hardwood Floor Texture (1024x1024)",
+      "type": "texture",
+      "url": "https://opengameart.org/content/tiling-hardwood-floor-texture-1024x1024",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/hardwood-test.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "threedtexel:light-wood-floor-pbr-material",
+      "provider": "threedtexel",
+      "title": "Light Wood Floor – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/light-wood-floor-pbr-material/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/07/Untitled_Sphere-Camera-11-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "cgbookcase:wooden-floor-01",
+      "provider": "cgbookcase",
+      "title": "Wooden Floor 01",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/wooden-floor-01",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Wooden_floor_01_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "2k"
+    },
+    {
+      "id": "sharetextures:wood-parquet-122",
+      "provider": "sharetextures",
+      "title": "Wood Parquet 122",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/wood/wood-parquet-122",
+      "thumbnailUrl": "https://images.sharetextures.com/u/a3620dc5-8d4b-41d2-abb0-f3d346e6ca87-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "freestylized:material:wood_planks_24",
+      "provider": "freestylized",
+      "title": "Wood Planks 24",
+      "type": "material",
+      "url": "https://freestylized.com/material/wood_planks_24/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2026/10/wood_planks_24_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "texturecan:126",
+      "provider": "texturecan",
+      "title": "Chevron Parquet Wood Floor Texture",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/126/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/wood_0014/wood_0014_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtextures:wood-floor-014",
+      "provider": "threedtextures",
+      "title": "Wood Floor 014",
+      "type": "material",
+      "url": "https://3dtextures.me/2025/09/24/wood-floor-014/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2025/09/Material_2006.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "polyhaven:old_wood_floor",
+      "provider": "polyhaven",
+      "title": "Old Wood Floor",
+      "type": "material",
+      "url": "https://polyhaven.com/a/old_wood_floor",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/old_wood_floor.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Guillaume Monsergent",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "lazytextures:materials:Wood_Tiles04",
+      "provider": "lazytextures",
+      "title": "Wood Tiles04",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FWood%2FWood_Tiles04&name=Wood_Tiles04",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/Wood/Wood_Tiles04/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
+    },
+    {
+      "id": "ambientcg:WoodFloor043",
+      "provider": "ambientcg",
+      "title": "Wood Floor 043",
+      "type": "material",
+      "url": "https://ambientcg.com/a/WoodFloor043",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodFloor043.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "16k"
+    },
+    {
+      "id": "threedtexel:stylized-wood-plank-dirt-pbr-material",
+      "provider": "threedtexel",
+      "title": "Wood Plank Floor with Dirt – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/stylized-wood-plank-dirt-pbr-material/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/09/Untitled_Sphere-Camera-218-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "opengameart:handpainted-light-wooden-floor-2k",
+      "provider": "opengameart",
+      "title": "Handpainted Light Wooden Floor (2k)",
+      "type": "texture",
+      "url": "https://opengameart.org/content/handpainted-light-wooden-floor-2k",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/lightwoodenfloor.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "sharetextures:wood-parquet-119",
+      "provider": "sharetextures",
+      "title": "Wood Parquet 119",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/floor/wood-parquet-119",
+      "thumbnailUrl": "https://images.sharetextures.com/u/09a3a8c0-3587-4c8b-8aca-a3d122773668-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtextures:wood-floor-010-2",
+      "provider": "threedtextures",
+      "title": "Wood Floor 010",
+      "type": "material",
+      "url": "https://3dtextures.me/2025/08/21/wood-floor-010-2/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2025/08/material_2004.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "ambientcg:WoodFloor062",
+      "provider": "ambientcg",
+      "title": "Wood Floor 062",
+      "type": "material",
+      "url": "https://ambientcg.com/a/WoodFloor062",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/WoodFloor062.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    }
+  ]
+}

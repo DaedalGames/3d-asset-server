@@ -1,0 +1,624 @@
+{
+  "slug": "free-water-textures",
+  "search": {
+    "q": "water",
+    "types": [
+      "material",
+      "texture"
+    ],
+    "free": true,
+    "exclude": [
+      "Stain",
+      "Weathered Pvc Tank",
+      "Water Lily",
+      "Unreal Logo",
+      "Leaking",
+      "Leaks",
+      "Rocks With Water",
+      "Seashore",
+      "29 grounds"
+    ]
+  },
+  "updatedAt": "2026-12-21T15:53:57.932Z",
+  "assets": [
+    {
+      "id": "blenderkit:6107b6bd-258c-45dc-9d68-c63b18dab73c",
+      "provider": "blenderkit",
+      "title": "Rippled Water",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/6107b6bd-258c-45dc-9d68-c63b18dab73c/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/659486b90cfa4e57a55d28a2503ed2bf/files/thumbnail_4618cd8c-13a3-43a0-8068-f457026ae31e.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Paco Salas",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "opengameart:water",
+      "provider": "opengameart",
+      "title": "Water",
+      "type": "texture",
+      "url": "https://opengameart.org/content/water",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Untitled-2_3.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgbookcase:water-droplets-03",
+      "provider": "cgbookcase",
+      "title": "Water Droplets 03",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/water-droplets-03",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Water_droplets_03_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedtextures:water-droplets-001",
+      "provider": "threedtextures",
+      "title": "Water Droplets 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2021/10/12/water-droplets-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2021/10/Material_1944.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "freestylized:material:water_02",
+      "provider": "freestylized",
+      "title": "water 02",
+      "type": "material",
+      "url": "https://freestylized.com/material/water_02/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2026/10/water_02_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:26c786fb-ebb4-49c9-957e-10dd95f5bba8",
+      "provider": "blenderkit",
+      "title": "Shimmering Pool Water",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/26c786fb-ebb4-49c9-957e-10dd95f5bba8/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/f72f4fec30cb419f803b73c564963ae5/files/thumbnail_7f7e22c9-bc89-492e-b504-16166e9c5b96_uKFkouZ.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Paco Salas",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "cgbookcase:water-droplets-02",
+      "provider": "cgbookcase",
+      "title": "Water Droplets 02",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/water-droplets-02",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Water_droplets_02_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "texturecan:282",
+      "provider": "texturecan",
+      "title": "Stylized Water Waves of Pools",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/282/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/others_0020/others_0020_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "freestylized:material:water_01",
+      "provider": "freestylized",
+      "title": "water 01",
+      "type": "material",
+      "url": "https://freestylized.com/material/water_01/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2026/10/water_01_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:4c10eac7-96a5-4e44-a10a-b4476b4a361d",
+      "provider": "blenderkit",
+      "title": "Clean Water",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/4c10eac7-96a5-4e44-a10a-b4476b4a361d/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/515659554d9e48fc96cba264888f2394/files/thumbnail_92f2f3ba-7b19-49f9-a7ed-3a1c1610f56d.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Jon 13",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "lazytextures:materials:Waterdrops08",
+      "provider": "lazytextures",
+      "title": "Waterdrops08",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FWaterDrops%2FWaterdrops08&name=Waterdrops08",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/WaterDrops/Waterdrops08/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
+    },
+    {
+      "id": "opengameart:texture-water",
+      "provider": "opengameart",
+      "title": "Texture: WATER",
+      "type": "texture",
+      "url": "https://opengameart.org/content/texture-water",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/tex_Water_thumb.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgbookcase:water-droplets-01",
+      "provider": "cgbookcase",
+      "title": "Water Droplets 01",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/water-droplets-01",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Water_droplets_01_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedtextures:water-002",
+      "provider": "threedtextures",
+      "title": "Water 002",
+      "type": "material",
+      "url": "https://3dtextures.me/2018/11/29/water-002/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2018/11/material_604.png?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "blenderkit:988376d0-b115-4634-956f-706cf4a39ba8",
+      "provider": "blenderkit",
+      "title": "Clear River Water",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/988376d0-b115-4634-956f-706cf4a39ba8/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/0a7d5507f5034e80b3e561f518cb73c6/files/thumbnail_b4851aca-9362-4567-ad24-fdd75d2b8cd5.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Paco Salas",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "lazytextures:materials:Waterdrops13",
+      "provider": "lazytextures",
+      "title": "Waterdrops13",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FWaterDrops%2FWaterdrops13&name=Waterdrops13",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/WaterDrops/Waterdrops13/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
+    },
+    {
+      "id": "opengameart:water-textures",
+      "provider": "opengameart",
+      "title": "Water Textures",
+      "type": "texture",
+      "url": "https://opengameart.org/content/water-textures",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/water%203.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "threedtextures:water-001",
+      "provider": "threedtextures",
+      "title": "Water 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2017/12/28/water-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2017/12/material_297.png?fit=800%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:d144e644-3e5d-48c0-a336-0da27d14c9df",
+      "provider": "blenderkit",
+      "title": "Ocean water with waves and foam",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/d144e644-3e5d-48c0-a336-0da27d14c9df/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/b1457d44f7e54c04a1c8edad1af9c7df/files/thumbnail_9c863743-4762-4c2d-b554-ee3931879bed.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Steffen",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "lazytextures:materials:Waterdrops02",
+      "provider": "lazytextures",
+      "title": "Waterdrops02",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FWaterDrops%2FWaterdrops02&name=Waterdrops02",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/WaterDrops/Waterdrops02/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
+    },
+    {
+      "id": "opengameart:water-caustics-effect-small",
+      "provider": "opengameart",
+      "title": "Water Caustics Effect (Small)",
+      "type": "texture",
+      "url": "https://opengameart.org/content/water-caustics-effect-small",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_1.gif",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "blenderkit:f1f8b0f4-c0ae-4a10-80e0-fef5085763f5",
+      "provider": "blenderkit",
+      "title": "Clear Dripping Clean Water",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/f1f8b0f4-c0ae-4a10-80e0-fef5085763f5/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/47c7fcf67251446482b75bd68fdd35e2/files/thumbnail_8bd7f134-be72-451b-be46-177aea69c8ad.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Paco Salas",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "opengameart:3-live-proceduraly-generated-tiling-water-textures-512px-running-brushes",
+      "provider": "opengameart",
+      "title": "3 live proceduraly generated tiling water textures (512px, running brushes)",
+      "type": "texture",
+      "url": "https://opengameart.org/content/3-live-proceduraly-generated-tiling-water-textures-512px-running-brushes",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/brushprev.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "lazytextures:materials:Waterdrops05",
+      "provider": "lazytextures",
+      "title": "Waterdrops05",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FWaterDrops%2FWaterdrops05&name=Waterdrops05",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/WaterDrops/Waterdrops05/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
+    },
+    {
+      "id": "blenderkit:3938ba34-3cb5-4df0-aec6-b42f79cfa060",
+      "provider": "blenderkit",
+      "title": "Water",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/3938ba34-3cb5-4df0-aec6-b42f79cfa060/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/53f119ca21b3425f82d118fedbe10d85/files/thumbnail_eb46f615-86c1-473b-aee2-72c9e9d53e79.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Miklós Malinovszky",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "cgbookcase:seaside-rocks-02",
+      "provider": "cgbookcase",
+      "title": "Seaside Rocks 02",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/seaside-rocks-02",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Seaside_rocks_02_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "opengameart:cool-water-texture",
+      "provider": "opengameart",
+      "title": "Cool water texture",
+      "type": "texture",
+      "url": "https://opengameart.org/content/cool-water-texture",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/cool%20water%20texture%20preview.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "lazytextures:materials:Waterdrops10",
+      "provider": "lazytextures",
+      "title": "Waterdrops10",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FWaterDrops%2FWaterdrops10&name=Waterdrops10",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/WaterDrops/Waterdrops10/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
+    },
+    {
+      "id": "threedtextures:terracotta-tiles-005",
+      "provider": "threedtextures",
+      "title": "Terracotta Tiles 005",
+      "type": "material",
+      "url": "https://3dtextures.me/2021/08/19/terracotta-tiles-005/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2021/08/Material_1904.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "blenderkit:c48ee055-3715-4cd2-8b8d-1fe3115b3889",
+      "provider": "blenderkit",
+      "title": "Clear water",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/c48ee055-3715-4cd2-8b8d-1fe3115b3889/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/e635af69d678475da0fe693ca0820f0c/files/thumbnail_60192268-d26b-4a76-9e0b-3cb68081037d.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Jon 13",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "opengameart:grass-water-and-sand-texture",
+      "provider": "opengameart",
+      "title": "Grass, water and sand texture",
+      "type": "texture",
+      "url": "https://opengameart.org/content/grass-water-and-sand-texture",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Untitled-1_2.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgbookcase:seaside-rocks-01",
+      "provider": "cgbookcase",
+      "title": "Seaside Rocks 01",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/seaside-rocks-01",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Seaside_rocks_01_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "lazytextures:materials:Waterdrops14",
+      "provider": "lazytextures",
+      "title": "Waterdrops14",
+      "type": "material",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FMaterials%2FWaterDrops%2FWaterdrops14&name=Waterdrops14",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Materials/WaterDrops/Waterdrops14/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "png",
+        "zip"
+      ]
+    },
+    {
+      "id": "blenderkit:123b1626-8139-4918-a20a-e6247d1177c9",
+      "provider": "blenderkit",
+      "title": "Water realistic",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/123b1626-8139-4918-a20a-e6247d1177c9/",
+      "thumbnailUrl": "https://public.blenderkit.com/thumbnails/assets/4ce700f94d864944b05af83b0e57088b/files/thumbnail_29cbe5b7-b7a3-4e2a-bf01-bd443012bc84.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Jeronimo Rodriguez",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "animated": true
+    },
+    {
+      "id": "threedtextures:foliage-lily-pads-001",
+      "provider": "threedtextures",
+      "title": "Foliage Lily Pads 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2021/07/24/foliage-lily-pads-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2021/07/Material_1883.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "opengameart:water-batch-of-15-seamless-textures-with-normalmaps",
+      "provider": "opengameart",
+      "title": "Water - Batch of 15 Seamless Textures with normalmaps",
+      "type": "texture",
+      "url": "https://opengameart.org/content/water-batch-of-15-seamless-textures-with-normalmaps",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/thumbnail_0.jpg",
+      "downloadable": true,
+      "free": true
+    }
+  ]
+}
