@@ -17,7 +17,7 @@
       "Water Bottle"
     ]
   },
-  "updatedAt": "2026-12-16T00:44:11.060Z",
+  "updatedAt": "2026-12-22T12:05:53.909Z",
   "assets": [
     {
       "id": "polyhaven:wooden_crate_01",
@@ -448,7 +448,7 @@
       "url": "https://polyhaven.com/a/old_military_crate",
       "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/old_military_crate.png?width=512&height=512",
       "downloadable": true,
-      "author": "Jack Mava",
+      "author": "Jack Mavar",
       "license": {
         "name": "CC0",
         "url": "https://creativecommons.org/publicdomain/zero/1.0/",

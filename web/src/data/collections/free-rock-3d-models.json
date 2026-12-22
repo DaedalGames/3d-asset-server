@@ -15,7 +15,7 @@
       "preview for"
     ]
   },
-  "updatedAt": "2026-12-18T10:49:07.158Z",
+  "updatedAt": "2026-12-22T12:10:34.846Z",
   "assets": [
     {
       "id": "polyhaven:rock_moss_set_02",
@@ -331,17 +331,6 @@
       ],
       "maxResolution": "4k",
       "polyCount": 326599
-    },
-    {
-      "id": "itchio:cosmo-art/low-poly-rocks",
-      "provider": "itchio",
-      "title": "Low Poly rocks",
-      "type": "model",
-      "url": "https://cosmo-art.itch.io/low-poly-rocks",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzEwODk4OTUxLmpwZw==/315x250%23c/ZEA%2B4n.jpg",
-      "downloadable": false,
-      "author": "Cosmo",
-      "free": true
     },
     {
       "id": "sharetextures:rock_10",
@@ -728,6 +717,26 @@
         "attributionRequired": true
       },
       "free": true
+    },
+    {
+      "id": "wikimediacommons:Tripod_Rock_3D_Model.stl",
+      "provider": "wikimediacommons",
+      "title": "Tripod Rock 3D Model",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:Tripod_Rock_3D_Model.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Tripod_Rock_3D_Model.stl/960px-Tripod_Rock_3D_Model.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Zofrea1",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
     }
   ]
 }

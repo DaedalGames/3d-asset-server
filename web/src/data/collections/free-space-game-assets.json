@@ -13,7 +13,7 @@
       "space black"
     ]
   },
-  "updatedAt": "2026-12-21T12:24:01.307Z",
+  "updatedAt": "2026-12-22T12:12:03.845Z",
   "assets": [
     {
       "id": "polyfork:space-mine-3a1654",
@@ -632,45 +632,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:3D-Modell_James_Webb_Space_Telescope.stl",
-      "provider": "wikimediacommons",
-      "title": "3D-Modell James Webb Space Telescope",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:3D-Modell_James_Webb_Space_Telescope.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/3D-Modell_James_Webb_Space_Telescope.stl/960px-3D-Modell_James_Webb_Space_Telescope.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "NASA Goddard Space Flight Center",
-      "license": {
-        "name": "Public domain",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
-      "id": "wikimediacommons:Smithsonian_3D_model_of_Space_Shuttle_Discovery.stl",
-      "provider": "wikimediacommons",
-      "title": "Smithsonian 3D model of Space Shuttle Discovery",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Smithsonian_3D_model_of_Space_Shuttle_Discovery.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Smithsonian_3D_model_of_Space_Shuttle_Discovery.stl/960px-Smithsonian_3D_model_of_Space_Shuttle_Discovery.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "The Smithsonian Institution",
-      "license": {
-        "name": "CC0",
-        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
       "id": "cgtrader:dead-space-chamber",
       "provider": "cgtrader",
       "title": "Dead Space Chamber",
@@ -684,6 +645,46 @@
         "fbx",
         "obj"
       ]
+    },
+    {
+      "id": "gazebofuel:OpenRobotics:International Space Station",
+      "provider": "gazebofuel",
+      "title": "International Space Station",
+      "type": "model",
+      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/International%20Space%20Station",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/International%20Space%20Station/tip/files/thumbnails/1.png",
+      "downloadable": true,
+      "author": "OpenRobotics",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "sketchfab:601fbbed8c844d12af0515db6e25249b",
+      "provider": "sketchfab",
+      "title": "Space Stone",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-601fbbed8c844d12af0515db6e25249b",
+      "thumbnailUrl": "https://media.sketchfab.com/models/601fbbed8c844d12af0515db6e25249b/thumbnails/9611f44955da4ca194132bbf4ec95087/d0ae0f0a708a4478b09de6b6f668e016.jpeg",
+      "downloadable": false,
+      "author": "Northern Heritage Network",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 3810977
     }
   ]
 }

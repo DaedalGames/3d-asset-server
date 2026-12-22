@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-21T12:19:06.170Z",
+  "updatedAt": "2026-12-22T12:04:03.829Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -443,30 +443,6 @@
       ]
     },
     {
-      "id": "polyfork:police-officer-base",
-      "provider": "polyfork",
-      "title": "Police officer",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/police-officer-base",
-      "thumbnailUrl": "https://polyfork.dev/files/police-officer-base/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4994,
-      "rigged": true
-    },
-    {
       "id": "grab3d:zoo-animal-shelter-hut",
       "provider": "grab3d",
       "title": "Zoo Animal Shelter",
@@ -598,12 +574,12 @@
       ]
     },
     {
-      "id": "polyfork:market-shopper-base",
+      "id": "polyfork:pomeranian-base",
       "provider": "polyfork",
-      "title": "Market shopper",
+      "title": "Pomeranian",
       "type": "model",
-      "url": "https://polyfork.dev/asset/market-shopper-base",
-      "thumbnailUrl": "https://polyfork.dev/files/market-shopper-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/pomeranian-base",
+      "thumbnailUrl": "https://polyfork.dev/files/pomeranian-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -618,16 +594,16 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4873,
+      "polyCount": 2470,
       "rigged": true
     },
     {
-      "id": "polyfork:office-worker-d59909",
+      "id": "polyfork:songbird-base",
       "provider": "polyfork",
-      "title": "Office Worker",
+      "title": "Songbird",
       "type": "model",
-      "url": "https://polyfork.dev/asset/office-worker-d59909",
-      "thumbnailUrl": "https://polyfork.dev/files/office-worker-d59909/renders/hero.png",
+      "url": "https://polyfork.dev/asset/songbird-base",
+      "thumbnailUrl": "https://polyfork.dev/files/songbird-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -642,7 +618,31 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4256,
+      "polyCount": 2993,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:terracotta-warrior-base",
+      "provider": "polyfork",
+      "title": "Terracotta warrior",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/terracotta-warrior-base",
+      "thumbnailUrl": "https://polyfork.dev/files/terracotta-warrior-base/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4994,
       "rigged": true
     }
   ]
