@@ -1184,6 +1184,25 @@
       "homepage": "https://www.spriters-resource.com",
       "reason": "rips of commercial game assets (copyright), and robots.txt disallows /browse/ and the zip downloads",
       "checkedAt": "2026-12-21"
+    },
+    {
+      "name": "Poly Molly",
+      "homepage": "https://polymolly.dev",
+      "reason": "robots.txt disallows /api/ and /mcp, and its licence and terms forbid crawling, mirroring and building competing catalogues",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "name": "VoxelSprites",
+      "homepage": "https://voxelsprites.com",
+      "reason": "no stated licence, no documented API, and gallery looks like output of its own AI voxel generator",
+      "checkedAt": "2026-12-22",
+      "recheckAfter": "2027-03-22"
+    },
+    {
+      "name": "Europeana 3D",
+      "homepage": "https://www.europeana.eu",
+      "reason": "aggregator of other collections (about 4,600 3D records), API needs a key and per-record rights vary",
+      "checkedAt": "2026-12-22"
     }
   ]
 }
