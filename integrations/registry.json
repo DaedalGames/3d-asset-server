@@ -1203,6 +1203,13 @@
       "homepage": "https://www.europeana.eu",
       "reason": "aggregator of other collections (about 4,600 3D records), API needs a key and per-record rights vary",
       "checkedAt": "2026-12-22"
+    },
+    {
+      "name": "Blender Bazaar",
+      "homepage": "https://bazaar.blendernation.com",
+      "reason": "mixed paid/free marketplace; Cloudflare bot challenge blocks wp-json API and no stable public search API",
+      "checkedAt": "2026-12-23",
+      "recheckAfter": "2027-03-23"
     }
   ]
 }
