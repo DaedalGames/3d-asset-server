@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-21T12:22:01.873Z",
+  "updatedAt": "2026-12-23T11:49:01.484Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -607,26 +607,6 @@
       "polyCount": 3927
     },
     {
-      "id": "wikimediacommons:Ranch_style_house_in_Georgia.stl",
-      "provider": "wikimediacommons",
-      "title": "Ranch style house in Georgia",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Ranch_style_house_in_Georgia.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ranch_style_house_in_Georgia.stl/960px-Ranch_style_house_in_Georgia.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "GA Kevin",
-      "license": {
-        "name": "CC0",
-        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
       "id": "gazebofuel:hisuki:House",
       "provider": "gazebofuel",
       "title": "House",
@@ -665,6 +645,30 @@
         "obj"
       ],
       "polyCount": 3630,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:bellavista-mural-house-96dbe6",
+      "provider": "polyfork",
+      "title": "Bellavista Mural House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/bellavista-mural-house-96dbe6",
+      "thumbnailUrl": "https://polyfork.dev/files/bellavista-mural-house-96dbe6/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4148,
       "rigged": true
     }
   ]

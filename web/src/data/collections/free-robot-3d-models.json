@@ -11,7 +11,7 @@
       "Robot Vacuum"
     ]
   },
-  "updatedAt": "2026-12-18T10:49:04.230Z",
+  "updatedAt": "2026-12-23T11:49:25.978Z",
   "assets": [
     {
       "id": "blenderkit:45eeaaf4-55ae-4a19-973f-3eb45fde20aa",
@@ -619,26 +619,6 @@
       "rigged": true
     },
     {
-      "id": "wikimediacommons:ViBot_il_robot_di_maggior_successo_01.stl",
-      "provider": "wikimediacommons",
-      "title": "ViBot il robot di maggior successo 01",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:ViBot_il_robot_di_maggior_successo_01.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/ViBot_il_robot_di_maggior_successo_01.stl/960px-ViBot_il_robot_di_maggior_successo_01.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Giacomo Alessandroni",
-      "license": {
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
       "id": "blenderkit:45ce3576-13e3-433d-94e3-2089d34526b3",
       "provider": "blenderkit",
       "title": "Articulated Robot",
@@ -661,6 +641,23 @@
       "maxResolution": "2k",
       "polyCount": 29913,
       "rigged": true
+    },
+    {
+      "id": "gazebofuel:monkescripts:Singapore River (Cropped out for Robot X 2026)",
+      "provider": "gazebofuel",
+      "title": "Singapore River (Cropped out for Robot X 2026)",
+      "type": "model",
+      "url": "https://app.gazebosim.org/monkescripts/fuel/models/Singapore%20River%20(Cropped%20out%20for%20Robot%20X%202026)",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/monkescripts/models/Singapore%20River%20%28Cropped%20out%20for%20Robot%20X%202026%29/tip/files/thumbnails/thumbnail.png",
+      "downloadable": true,
+      "author": "monkescripts",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
     }
   ]
 }
