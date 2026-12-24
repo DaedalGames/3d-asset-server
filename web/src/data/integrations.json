@@ -1,6 +1,13 @@
 {
   "integrations": [
     {
+      "id": "opensourceavatars",
+      "name": "Open Source Avatars",
+      "homepage": "https://opensourceavatars.com",
+      "addedAt": "2026-12-24",
+      "addedBy": "agent"
+    },
+    {
       "id": "gazebofuel",
       "name": "Gazebo Fuel",
       "homepage": "https://app.gazebosim.org",
@@ -197,5 +204,5 @@
       "addedBy": "launch"
     }
   ],
-  "rejected": 150
+  "rejected": 153
 }

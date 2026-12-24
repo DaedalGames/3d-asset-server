@@ -182,6 +182,19 @@
     "supportsDownload": true
   },
   {
+    "id": "opensourceavatars",
+    "name": "Open Source Avatars",
+    "homepage": "https://opensourceavatars.com",
+    "description": "300 free CC0 VRM avatar characters (100Avatars series), rigged humanoids with FBX and voxel variants.",
+    "assetTypes": [
+      "model"
+    ],
+    "access": "api",
+    "pricing": "free",
+    "license": "CC0",
+    "supportsDownload": true
+  },
+  {
     "id": "scenario",
     "name": "Scenario 3D Collection",
     "homepage": "https://huggingface.co/datasets/scenario-labs/3d-collection",

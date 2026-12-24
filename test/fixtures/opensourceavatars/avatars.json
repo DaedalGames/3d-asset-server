@@ -1,0 +1,446 @@
+[
+  {
+    "id": "27ccb24c-1fa1-4931-afed-e182b062c950",
+    "name": "Devil",
+    "project_id": "7dd289fc-c98a-4224-a5a7-74a9aef751a8",
+    "description": "Avatar 031: Devil",
+    "model_file_url": "https://arweave.net/gfVzs1oH_aPaHVxpQK86HT_rqzyrFPOUKUrDJ30yprs",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.487Z",
+    "updated_at": "2025-03-11T16:41:51.487Z",
+    "metadata": {
+      "number": "031",
+      "series": "R1",
+      "alternateModels": {
+        "voxel_fbx": "https://arweave.net/t3xpaO7LFIWYhjZt1x7tAS-rm0uzTPh9eD0az1mx2Sc",
+        "fbx": "https://arweave.net/-a5bUj2LqCDZq4eDPu2LOXLTNP0GZbfpyHnbn4NxuRM",
+        "voxel_vrm": "https://arweave.net/KjeHShYtrG2gwa94z9f4ggRVBjHHbpWY276PPozpqgM"
+      },
+      "ardriveFiles": {
+        "models": [
+          "031_Devil_Voxel.fbx",
+          "031_Devil.fbx",
+          "031_Devil.vrm",
+          "031_Devil_Voxel.vrm"
+        ],
+        "thumbnails": [
+          "031_Devil_thumbnail.gif"
+        ],
+        "textures": [
+          "031_Devil_Voxel_Texture.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/llxwUMPCfar71x4hLTU4f1-pcsYeGDUD4Gxm1dhWaDg"
+  },
+  {
+    "id": "16aaf84a-3b1c-487f-9871-f9daabf4f504",
+    "name": "Polydancer",
+    "project_id": "7dd289fc-c98a-4224-a5a7-74a9aef751a8",
+    "description": "Avatar 021: Polydancer",
+    "model_file_url": "https://arweave.net/jPOg-G0MPH55ZQmamFhT9f8cHn-hjeAQ0mRO5gWeKMQ",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.487Z",
+    "updated_at": "2025-03-11T16:41:51.487Z",
+    "metadata": {
+      "number": "021",
+      "series": "R1",
+      "alternateModels": {
+        "voxel_fbx": "https://arweave.net/i8ujcstCYXQuYvNLmudyQkCK7z9QK-DcaN4TrGTYcMg",
+        "fbx": "https://arweave.net/ZdZ3XTk100wVxCy71QQv4KpJ4s3wvXq-O2gdNX5Trow",
+        "voxel_vrm": "https://arweave.net/cLg-hbZwPd9znp9ws4wSXqLmN4EXLgvlRwkR49IeEtI"
+      },
+      "ardriveFiles": {
+        "models": [
+          "021_Polydancer_Voxel.fbx",
+          "021_Polydancer.fbx",
+          "021_Polydancer.vrm",
+          "021_Polydancer_Voxel.vrm"
+        ],
+        "thumbnails": [
+          "021_Polydancer_thumbnail.gif"
+        ],
+        "textures": [
+          "021_Polydancer_Voxel_Texture.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/SUPfb9dzBeLUUpJaEjGPGDkEE_6PylCs3_wU_Em69LM"
+  },
+  {
+    "id": "8eedc254-88d8-4320-9d96-73acbb7d61cc",
+    "name": "Rose",
+    "project_id": "7dd289fc-c98a-4224-a5a7-74a9aef751a8",
+    "description": "Avatar 057: Rose",
+    "model_file_url": "https://arweave.net/Ea1KXujzJatQgCFSMzGOzp_UtHqB1pyia--U3AtkMAY",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.487Z",
+    "updated_at": "2025-03-11T16:41:51.487Z",
+    "metadata": {
+      "number": "057",
+      "series": "R1",
+      "alternateModels": {
+        "voxel_fbx": "https://arweave.net/U6u_hnFGXN9y0e9XWeFstCykkWft3Y0Xt9R6BNeMpK4",
+        "fbx": "https://arweave.net/DJSQCBKiuVAH5FbfBCA8sD0GKlyLjxvEGd-gX9B2pug",
+        "voxel_vrm": "https://arweave.net/ruDyKXSFmFa0X6xf0OAhzWWAwpu2rOkY_wWjCCgvGNE"
+      },
+      "ardriveFiles": {
+        "models": [
+          "057_Rose_Voxel.fbx",
+          "057_Rose.fbx",
+          "057_Rose.vrm",
+          "057_Rose_Voxel.vrm"
+        ],
+        "thumbnails": [
+          "057_Rose_thumbnail.gif"
+        ],
+        "textures": [
+          "057_Rose_Voxel_Texture.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/MsKV9G8Dvzv1rOfU8aCLlxZ2PtzQ-J9ijkdkFU-ExPo"
+  },
+  {
+    "id": "56b866fc-c6e8-4635-8abb-b587c4c5b5dd",
+    "name": "Robert",
+    "project_id": "7dd289fc-c98a-4224-a5a7-74a9aef751a8",
+    "description": "Avatar 070: Robert",
+    "model_file_url": "https://arweave.net/gwG7w4bY-A5c3R6A6GOz3xBCgbPvkFQmqPIDtvnNsYI",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.488Z",
+    "updated_at": "2025-03-11T16:41:51.488Z",
+    "metadata": {
+      "number": "070",
+      "series": "R1",
+      "alternateModels": {
+        "voxel_fbx": "https://arweave.net/zB59q55gcNSOdkYDX257XBTn8b6MqmIoLi6qRO_9WBk",
+        "fbx": "https://arweave.net/2_oOLdq9OHsrjkdCjAPH8pyIO8gO9u_2QQJEBJH9Eh4",
+        "voxel_vrm": "https://arweave.net/EfONjKqe7uuqkhAtEVgwoOmbpoOGOIQqQDo_qnqRo_g"
+      },
+      "ardriveFiles": {
+        "models": [
+          "070_Robert_Voxel.fbx",
+          "070_Robert.fbx",
+          "070_Robert.vrm",
+          "070_Robert_Voxel.vrm"
+        ],
+        "thumbnails": [
+          "070_Robert_thumbnail.gif"
+        ],
+        "textures": [
+          "070_Robert_Voxel_Texture.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/gaFPebQ9hSZDa_xNHkja8CH0Qde2y41L95VQTtroWNA"
+  },
+  {
+    "id": "0172b885-ae7f-417a-a5d8-1a6f25984503",
+    "name": "PyreSorcerer",
+    "project_id": "fed7b40b-088c-45aa-b833-2416ae32d2ee",
+    "description": "Avatar 107: PyreSorcerer",
+    "model_file_url": "https://arweave.net/Hc8Rd0EGKNHEevpm1D16BwP-LAPDS319Hvn0fualX_w",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.490Z",
+    "updated_at": "2025-03-11T16:41:51.490Z",
+    "metadata": {
+      "number": "107",
+      "series": "R2",
+      "alternateModels": {
+        "fbx": "https://arweave.net/BPHH8R2xjvqG0DAqEvK_VbTTVnkCQiQWsubrOrAIUsQ",
+        "voxel_fbx": "https://arweave.net/QxrUkvyLfIRnf0jrBN395oNC6WfIG8QR1Q6qogI4ht4",
+        "voxel_vrm": "https://arweave.net/yGciYv67NhWHTOkkgxEE7QE1VJh-uKVwz4ejbzUBZq0"
+      },
+      "ardriveFiles": {
+        "models": [
+          "107_PyreSorcerer.fbx",
+          "107_PyreSorcerer_Voxel.fbx",
+          "107_PyreSorcerer.vrm",
+          "107_PyreSorcerer_Voxel.vrm"
+        ],
+        "thumbnails": [
+          "107_PyreSorcerer_thumbnail.gif"
+        ],
+        "textures": [
+          "107_PyreSorcerer_Voxel_Texture.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/PEr2Dv1Ds_Y_c4iXhLJwdA9GZHXC8CkK-QWipd17gOo"
+  },
+  {
+    "id": "8f114aa7-319b-429c-8e34-8a4fc2d8fd53",
+    "name": "CoolPan",
+    "project_id": "fed7b40b-088c-45aa-b833-2416ae32d2ee",
+    "description": "Avatar 142: CoolPan",
+    "model_file_url": "https://arweave.net/aVB6TrTpPLAoPgZIG5lWwBh4ZdMfkeXmTcU1ybgwHuE",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.490Z",
+    "updated_at": "2025-03-11T16:41:51.490Z",
+    "metadata": {
+      "number": "142",
+      "series": "R2",
+      "alternateModels": {
+        "voxel_fbx": "https://arweave.net/LrCegcwl-QR3XVWTpEkIgU3u7TfXzqw5yh_fut6BJ7o",
+        "fbx": "https://arweave.net/ZZx08hYe9hH1k4Aqj6R0m-T2GX9i1i4Zw3FfVEwe4MA",
+        "voxel_vrm": "https://arweave.net/Uccx1Wisr-SCkX_he0U9I0BJWRUnJnsZLJa9mVIazIY"
+      },
+      "ardriveFiles": {
+        "models": [
+          "142_CoolPan_Voxel.fbx",
+          "142_CoolPan.fbx",
+          "142_CoolPan.vrm",
+          "142_CoolPan_Voxel.vrm"
+        ],
+        "thumbnails": [
+          "142_CoolPan_thumbnail.gif"
+        ],
+        "textures": [
+          "142_CoolPan_Voxel_Texture.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/BlyKjSLHUvR5I3bL9GDViTFEe7_Mv4E_48wjOj4U4Wg"
+  },
+  {
+    "id": "096a3499-815d-4633-aaf8-1018ef70f2d5",
+    "name": "face",
+    "project_id": "fed7b40b-088c-45aa-b833-2416ae32d2ee",
+    "description": "Avatar 163: face",
+    "model_file_url": "https://arweave.net/4eYMl57GgEBFpFF6VJvrsTXLHNSKdyT4jumee0LiPwk",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.490Z",
+    "updated_at": "2025-03-11T16:41:51.490Z",
+    "metadata": {
+      "number": "163",
+      "series": "R2",
+      "alternateModels": {
+        "fbx": "https://arweave.net/K9LBJq0dqFU1Xu37TajPFN55NQ0yeE1LlIigN7Tf0rY",
+        "voxel_vrm": "https://arweave.net/_TsqGrlIGcGWgS4Tom6C1IvJyiYI6894s89yuAMM0GY",
+        "voxel_fbx": "https://arweave.net/pSZKQVatL2zq1AjkKJFwT7GZlfFCHMg9ds4aO9jBh-Y"
+      },
+      "ardriveFiles": {
+        "models": [
+          "163_face.fbx",
+          "163_face.vrm",
+          "163_face_Voxel.vrm",
+          "163_face_Voxel.fbx"
+        ],
+        "thumbnails": [
+          "163_face_thumbnail.gif"
+        ],
+        "textures": [
+          "163_face_Voxel_Texture.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/IFEgyMvBULimH_2oigkYmijDHGXr-Jmz6zlfaOjXl6M"
+  },
+  {
+    "id": "292a243d-14a7-47f8-bcde-26d0d4fcb9ea",
+    "name": "CoffeeMaker",
+    "project_id": "fed7b40b-088c-45aa-b833-2416ae32d2ee",
+    "description": "Avatar 135: CoffeeMaker",
+    "model_file_url": "https://arweave.net/WJOa34mvhIq-Igh3B1XRUSVVtVcBd_r-5VkdzwTK0BU",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.490Z",
+    "updated_at": "2025-03-11T16:41:51.490Z",
+    "metadata": {
+      "number": "135",
+      "series": "R2",
+      "alternateModels": {
+        "voxel_fbx": "https://arweave.net/qkS5WyJfPnOR0-Otc2_zVsj5cN3izWrPWyzysJOdKpY",
+        "fbx": "https://arweave.net/pJvDJ4IrbQMDGdOv1AylRnuyUWzcZCWI_3Q7MRnFMvw",
+        "voxel_vrm": "https://arweave.net/UA7ERDoPqUv0PEux-jh0_8mkejo4e5mxJgtq91RaRkY"
+      },
+      "ardriveFiles": {
+        "models": [
+          "135_CoffeeMaker_Voxel.fbx",
+          "135_CoffeeMaker.fbx",
+          "135_CoffeeMaker.vrm",
+          "135_CoffeeMaker_Voxel.vrm"
+        ],
+        "thumbnails": [
+          "135_CoffeeMaker_thumbnail.gif"
+        ],
+        "textures": [
+          "135_CoffeeMaker_Voxel_Texture.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/cWHrmDFydPynhWYUuPfsrQbHx5Szqr7RVKxSUsDmKXo"
+  },
+  {
+    "id": "fcd73da7-6c89-46fe-8467-3eb4873248fa",
+    "name": "CoolTiger",
+    "project_id": "4fd74d41-0828-417d-a005-de46c3bdf5b3",
+    "description": "Avatar 283: CoolTiger",
+    "model_file_url": "https://arweave.net/2EQ5wsstsJaFOG9LXq_gVFKKgM8bnfPa3axYJ-VS1ug",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.496Z",
+    "updated_at": "2025-03-11T16:41:51.496Z",
+    "metadata": {
+      "number": "283",
+      "series": "R3",
+      "alternateModels": {},
+      "ardriveFiles": {
+        "models": [
+          "283_CoolTiger.vrm"
+        ],
+        "thumbnails": [
+          "283_CoolTiger_Icon.png",
+          "283_CoolTiger_FullBody.png"
+        ],
+        "textures": [
+          "283_CoolTiger_MidShot.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/ykIvWqlTvC66lekANOqTgr7bqujwgOqrlmSzzLHhkJw"
+  },
+  {
+    "id": "27a62fa6-d1c8-4505-998b-e07e3e135187",
+    "name": "Jenny",
+    "project_id": "4fd74d41-0828-417d-a005-de46c3bdf5b3",
+    "description": "Avatar 281: Jenny",
+    "model_file_url": "https://arweave.net/kgTirc4OvUWbJhIKC2CB3_pYsYuB62KTj90IdE8s3sk",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.496Z",
+    "updated_at": "2025-03-11T16:41:51.496Z",
+    "metadata": {
+      "number": "281",
+      "series": "R3",
+      "alternateModels": {},
+      "ardriveFiles": {
+        "models": [
+          "281_Jenny.vrm"
+        ],
+        "thumbnails": [
+          "281_Jenny_Icon.png",
+          "281_Jenny_FullBody.png"
+        ],
+        "textures": [
+          "281_Jenny_MidShot.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/4a6_AfH-PHvFMXqja7V42pF9hCn9ceIj5z5NAsK2SSs"
+  },
+  {
+    "id": "1dff88a2-f853-4c72-954f-6bc9badc7171",
+    "name": "WeirdCat",
+    "project_id": "4fd74d41-0828-417d-a005-de46c3bdf5b3",
+    "description": "Avatar 227: WeirdCat",
+    "model_file_url": "https://arweave.net/pPaWwgWt8Gu7hJyHo_wG45lxPVV8ka8zBJJKSQD8Ngs",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.496Z",
+    "updated_at": "2025-03-11T16:41:51.496Z",
+    "metadata": {
+      "number": "227",
+      "series": "R3",
+      "alternateModels": {},
+      "ardriveFiles": {
+        "models": [
+          "227_WeirdCat.vrm"
+        ],
+        "thumbnails": [
+          "227_WeirdCat_Icon.png",
+          "227_WeirdCat_FullBody.png"
+        ],
+        "textures": [
+          "227_WeirdCat_MidShot.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/pcyGmQz5zpR89iNtIdeyVd0_hOFbenA8u8Eedt6YAoY"
+  },
+  {
+    "id": "cf118095-0c9a-4c13-9bfd-b6d7045ea34d",
+    "name": "PetalDude",
+    "project_id": "4fd74d41-0828-417d-a005-de46c3bdf5b3",
+    "description": "Avatar 244: PetalDude",
+    "model_file_url": "https://arweave.net/IUrUx8QMcaZDWLSOPWz8UiM5bq-sR3dXAQwwmIeiOBE",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.496Z",
+    "updated_at": "2025-03-11T16:41:51.496Z",
+    "metadata": {
+      "number": "244",
+      "series": "R3",
+      "alternateModels": {},
+      "ardriveFiles": {
+        "models": [
+          "244_PetalDude.vrm"
+        ],
+        "thumbnails": [
+          "244_PetalDude_Icon.png",
+          "244_PetalDude_FullBody.png"
+        ],
+        "textures": [
+          "244_PetalDude_MidShot.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/rCNiCp4lKqER0apNMjGNNWgbexhlWip2mmpuXXfDZUg"
+  },
+  {
+    "id": "718c61cb-32e7-4292-b44c-0c4f6a903968",
+    "name": "Bloody",
+    "project_id": "7dd289fc-c98a-4224-a5a7-74a9aef751a8",
+    "description": "Avatar 030: Bloody",
+    "model_file_url": "https://arweave.net/VBFMTU6Y26re-WiEtl3FxV5wj0DzYUyjeYPyVrhYkic",
+    "format": "VRM",
+    "is_public": true,
+    "is_draft": false,
+    "created_at": "2025-03-11T16:41:51.488Z",
+    "updated_at": "2025-03-11T16:41:51.488Z",
+    "metadata": {
+      "number": "030",
+      "series": "R1",
+      "alternateModels": {
+        "fbx": "https://arweave.net/rGrj2395Ux0q40ZcU1KeW4u3gz7lvJkeMbP7Xr49d28",
+        "voxel_fbx": "https://arweave.net/jNDHUDbvHJxNcdD7GUuie6MKy7AIwv3GGP6MKhsAUKY",
+        "voxel_vrm": "https://arweave.net/DP5c7ICllL5PWa_KHXnpZdePEO876Ysp7xQG8qExJ5c"
+      },
+      "ardriveFiles": {
+        "models": [
+          "030_Bloody.fbx",
+          "030_Bloody.vrm",
+          "030_Bloody_Voxel.fbx",
+          "030_Bloody_Voxel.vrm"
+        ],
+        "thumbnails": [
+          "030_Bloody_thumbnail.gif"
+        ],
+        "textures": [
+          "030_Bloody_Voxel_Texture.png"
+        ]
+      }
+    },
+    "thumbnail_url": "https://arweave.net/sbTlKSCyltB4AqOU7W27QDKftwKgHgpSm-79nYKpHyc"
+  }
+]

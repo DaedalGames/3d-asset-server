@@ -13,6 +13,7 @@ import { kenney } from "./kenney.js";
 import { lazytextures } from "./lazytextures.js";
 import { fab, poliigon, turbosquid } from "./linked.js";
 import { opengameart } from "./opengameart.js";
+import { opensourceavatars } from "./opensourceavatars.js";
 import { polyfork } from "./polyfork.js";
 import { polyhaven } from "./polyhaven.js";
 import { quaternius } from "./quaternius.js";
@@ -40,6 +41,7 @@ export const allProviders: Provider[] = [
   polyfork,
   threedassets,
   grab3d,
+  opensourceavatars,
   scenario,
   sketchfab,
   gazebofuel,

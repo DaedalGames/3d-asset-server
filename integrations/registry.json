@@ -223,6 +223,14 @@
       "access": "api",
       "addedAt": "2026-11-23",
       "addedBy": "agent"
+    },
+    {
+      "id": "opensourceavatars",
+      "name": "Open Source Avatars",
+      "homepage": "https://opensourceavatars.com",
+      "access": "api",
+      "addedAt": "2026-12-24",
+      "addedBy": "agent"
     }
   ],
   "rejected": [
@@ -1210,6 +1218,24 @@
       "reason": "mixed paid/free marketplace; Cloudflare bot challenge blocks wp-json API and no stable public search API",
       "checkedAt": "2026-12-23",
       "recheckAfter": "2027-03-23"
+    },
+    {
+      "name": "Trimsheets",
+      "homepage": "https://www.trimsheets.com",
+      "reason": "CC0 but only about 7 trim sheets in its JSON catalogue (fewer than 50 assets); robots.txt returns an HTML 404 page",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Screaming Brain Studios",
+      "homepage": "https://www.screamingbrainstudios.com",
+      "reason": "CC0 but the WordPress REST API holds only 20 mostly tutorial posts and 24 pages (fewer than 50 assets); last post January 2024",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "BlenderBoom",
+      "homepage": "https://blenderboom.com",
+      "reason": "mixed paid/credit WooCommerce store with a login for downloads, about 26 listings on the front page, and no upload newer than May 2020",
+      "checkedAt": "2026-12-24"
     }
   ]
 }
