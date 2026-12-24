@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-18T10:48:42.349Z",
+  "updatedAt": "2026-12-24T11:57:00.337Z",
   "assets": [
     {
       "id": "polyhaven:ornate_medieval_dagger",
@@ -262,7 +262,7 @@
     {
       "id": "itchio:joszs/medieval-item-pack",
       "provider": "itchio",
-      "title": "Joszs' Medieval Item Pack",
+      "title": "Medieval Item Pack",
       "type": "pack",
       "url": "https://joszs.itch.io/medieval-item-pack",
       "thumbnailUrl": "https://img.itch.zone/aW1hZ2UvNjcxOTAvNDY5MTYzLnBuZw==/315x250%23c/OvPkY0.png",
