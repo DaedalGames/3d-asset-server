@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-25T11:47:23.585Z",
+  "updatedAt": "2026-12-27T11:28:27.446Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -374,53 +374,6 @@
       ]
     },
     {
-      "id": "polyfork:fountain-house-cbda2f",
-      "provider": "polyfork",
-      "title": "Fountain House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/fountain-house-cbda2f",
-      "thumbnailUrl": "https://polyfork.dev/files/fountain-house-cbda2f/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2796
-    },
-    {
-      "id": "polyfork:small-detached-house-36b4fa",
-      "provider": "polyfork",
-      "title": "Small Detached House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/small-detached-house-36b4fa",
-      "thumbnailUrl": "https://polyfork.dev/files/small-detached-house-36b4fa/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2122,
-      "rigged": true
-    },
-    {
       "id": "grab3d:realistic-gingerbread-house",
       "provider": "grab3d",
       "title": "Realistic Gingerbread House",
@@ -475,30 +428,6 @@
       "polyCount": 924
     },
     {
-      "id": "polyfork:larger-detached-house-006295",
-      "provider": "polyfork",
-      "title": "Larger Detached House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/larger-detached-house-006295",
-      "thumbnailUrl": "https://polyfork.dev/files/larger-detached-house-006295/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2331,
-      "rigged": true
-    },
-    {
       "id": "threedassets:christmas-storybook-iced-gingerbread-house-ae97e043",
       "provider": "threedassets",
       "title": "Iced gingerbread house (Christmas Storybook)",
@@ -536,53 +465,6 @@
       "free": true
     },
     {
-      "id": "polyfork:japanese-suburban-house-0d0479",
-      "provider": "polyfork",
-      "title": "Japanese Suburban House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/japanese-suburban-house-0d0479",
-      "thumbnailUrl": "https://polyfork.dev/files/japanese-suburban-house-0d0479/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2788,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:beaux-arts-granite-clock-8bd713",
-      "provider": "polyfork",
-      "title": "Custom House, The Bund, Shanghai",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/beaux-arts-granite-clock-8bd713",
-      "thumbnailUrl": "https://polyfork.dev/files/beaux-arts-granite-clock-8bd713/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3927
-    },
-    {
       "id": "gazebofuel:hisuki:House",
       "provider": "gazebofuel",
       "title": "House",
@@ -598,54 +480,6 @@
         "attributionRequired": true
       },
       "free": true
-    },
-    {
-      "id": "polyfork:adobe-barrio-house-73d549",
-      "provider": "polyfork",
-      "title": "Adobe Barrio House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/adobe-barrio-house-73d549",
-      "thumbnailUrl": "https://polyfork.dev/files/adobe-barrio-house-73d549/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3630,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:bellavista-mural-house-96dbe6",
-      "provider": "polyfork",
-      "title": "Bellavista Mural House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/bellavista-mural-house-96dbe6",
-      "thumbnailUrl": "https://polyfork.dev/files/bellavista-mural-house-96dbe6/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4148,
-      "rigged": true
     },
     {
       "id": "blenderkit:8729ed43-5a2c-4fb7-a94e-0691ec8f183e",
@@ -668,6 +502,154 @@
       ],
       "maxResolution": "4k",
       "polyCount": 4738
+    },
+    {
+      "id": "wikimediacommons:Ranch_style_house_in_Georgia.stl",
+      "provider": "wikimediacommons",
+      "title": "Ranch style house in Georgia",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:Ranch_style_house_in_Georgia.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ranch_style_house_in_Georgia.stl/960px-Ranch_style_house_in_Georgia.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "GA Kevin",
+      "license": {
+        "name": "CC0",
+        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "polyfork:bixiga-italian-cantina-house-4d28dd",
+      "provider": "polyfork",
+      "title": "Bixiga Italian Cantina House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/bixiga-italian-cantina-house-4d28dd",
+      "thumbnailUrl": "https://polyfork.dev/files/bixiga-italian-cantina-house-4d28dd/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4132
+    },
+    {
+      "id": "wikimediacommons:0_A.D._pers_ice_house_02.stl",
+      "provider": "wikimediacommons",
+      "title": "0 A.D. pers ice house 02",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_ice_house_02.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/0_A.D._pers_ice_house_02.stl/960px-0_A.D._pers_ice_house_02.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Wildfire Games ( https://wildfiregames.com/ )",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "polyfork:beijing-hutong-courtyard-house-d3e162",
+      "provider": "polyfork",
+      "title": "Beijing Hutong Courtyard House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/beijing-hutong-courtyard-house-d3e162",
+      "thumbnailUrl": "https://polyfork.dev/files/beijing-hutong-courtyard-house-d3e162/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4400,
+      "rigged": true
+    },
+    {
+      "id": "wikimediacommons:White_House.stl",
+      "provider": "wikimediacommons",
+      "title": "White House",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:White_House.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/White_House.stl/960px-White_House.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Microsoft, https://sketchfab.com/microsoft",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "polyfork:la-boca-painted-tin-5d9144",
+      "provider": "polyfork",
+      "title": "La Boca Painted Tin House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/la-boca-painted-tin-5d9144",
+      "thumbnailUrl": "https://polyfork.dev/files/la-boca-painted-tin-5d9144/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3578
+    },
+    {
+      "id": "cgtrader:simple-house-004",
+      "provider": "cgtrader",
+      "title": "Simple House 004",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/exterior/house/simple-house-004",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/3ZpcJwfvHyQUhtTB2v4tiaGL/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/002%20house%20004.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "fbx",
+        "3ds",
+        "abc",
+        "png",
+        "jpg"
+      ]
     }
   ]
 }

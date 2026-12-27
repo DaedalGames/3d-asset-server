@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:47:28.972Z",
+  "updatedAt": "2026-12-27T11:28:46.436Z",
   "assets": [
     {
       "id": "itchio:brokenvector/low-poly-tree-pack",
@@ -300,7 +300,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 736
+      "polyCount": 796
     },
     {
       "id": "threedassets:wipe-day-survival-island-dead-tree-c66812b4",
@@ -429,7 +429,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 742
+      "polyCount": 796
     },
     {
       "id": "cgtrader:lowpoly-tree-collection-01-200-trees-lowpoly-collection",

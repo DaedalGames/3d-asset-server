@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:47:51.269Z",
+  "updatedAt": "2026-12-27T11:29:21.812Z",
   "assets": [
     {
       "id": "polyhaven:potted_plant_02",
@@ -55,7 +55,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 407
+      "polyCount": 615
     },
     {
       "id": "blenderkit:65ea3e91-b091-4f2c-97a4-d118c594a537",

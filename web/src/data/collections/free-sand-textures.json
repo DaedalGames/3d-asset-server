@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:48:02.577Z",
+  "updatedAt": "2026-12-27T11:29:55.167Z",
   "assets": [
     {
       "id": "polyhaven:coast_sand_rocks_02",
@@ -496,26 +496,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "blenderkit:2bbabc62-c21d-4f99-a2e5-045f2718e5d0",
-      "provider": "blenderkit",
-      "title": "Sand and Stone",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/2bbabc62-c21d-4f99-a2e5-045f2718e5d0/",
-      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/83b1e17110874f788036c7b2067c98ac/files/thumbnail_ba21621f-bc75-421a-bb4a-96074953ca15.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "555nkt",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ]
-    },
-    {
       "id": "cgbookcase:sandy-gravel-01",
       "provider": "cgbookcase",
       "title": "Sandy Gravel 01",
@@ -639,6 +619,26 @@
       "downloadable": false,
       "author": "Simplistic Assets",
       "free": true
+    },
+    {
+      "id": "blenderkit:5b48e4ee-34cb-423b-b65f-ae2b91f3ec93",
+      "provider": "blenderkit",
+      "title": "Stylized Sand",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/5b48e4ee-34cb-423b-b65f-ae2b91f3ec93/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/74bba0b513674bd1bce13c17c3822ab2/files/thumbnail_5cd227fd-cca1-4247-89f9-0dfe2d47d50e.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Artem Tsarenko",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
     }
   ]
 }

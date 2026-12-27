@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-12-25T11:46:50.801Z",
+  "updatedAt": "2026-12-27T11:26:50.861Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -477,54 +477,6 @@
       ]
     },
     {
-      "id": "polyfork:roller-coaster-car-0ab591",
-      "provider": "polyfork",
-      "title": "Roller Coaster Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/roller-coaster-car-0ab591",
-      "thumbnailUrl": "https://polyfork.dev/files/roller-coaster-car-0ab591/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2762,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:camera-insert-car-66196e",
-      "provider": "polyfork",
-      "title": "Camera Insert Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/camera-insert-car-66196e",
-      "thumbnailUrl": "https://polyfork.dev/files/camera-insert-car-66196e/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4030,
-      "rigged": true
-    },
-    {
       "id": "polyfork:police-patrol-car-1ad7b3",
       "provider": "polyfork",
       "title": "Police Patrol Car",
@@ -675,6 +627,50 @@
         "usdz",
         "obj"
       ]
+    },
+    {
+      "id": "wikimediacommons:Car_țărănesc_-_ef6fd0565652489fb509e2b1c8c5e937.stl",
+      "provider": "wikimediacommons",
+      "title": "Car țărănesc - ef6fd0565652489fb509e2b1c8c5e937",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:Car_%C8%9B%C4%83r%C4%83nesc_-_ef6fd0565652489fb509e2b1c8c5e937.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Car_%C8%9B%C4%83r%C4%83nesc_-_ef6fd0565652489fb509e2b1c8c5e937.stl/960px-Car_%C8%9B%C4%83r%C4%83nesc_-_ef6fd0565652489fb509e2b1c8c5e937.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Institutul Național al Patrimoniului",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "polyfork:mumbai-local-train-car-9f9a3b",
+      "provider": "polyfork",
+      "title": "Mumbai Local Train Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/mumbai-local-train-car-9f9a3b",
+      "thumbnailUrl": "https://polyfork.dev/files/mumbai-local-train-car-9f9a3b/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 5358,
+      "rigged": true
     }
   ]
 }

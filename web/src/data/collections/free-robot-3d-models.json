@@ -11,7 +11,7 @@
       "Robot Vacuum"
     ]
   },
-  "updatedAt": "2026-12-25T11:47:55.216Z",
+  "updatedAt": "2026-12-27T11:29:35.056Z",
   "assets": [
     {
       "id": "blenderkit:45eeaaf4-55ae-4a19-973f-3eb45fde20aa",
@@ -309,7 +309,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 2706,
+      "polyCount": 4924,
       "rigged": true
     },
     {

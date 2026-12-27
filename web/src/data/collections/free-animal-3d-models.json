@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-25T11:46:40.784Z",
+  "updatedAt": "2026-12-27T11:26:20.831Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -574,12 +574,12 @@
       ]
     },
     {
-      "id": "polyfork:nine-headed-hydra-def8bf",
+      "id": "polyfork:script-supervisor-base",
       "provider": "polyfork",
-      "title": "Nine-Headed Hydra",
+      "title": "Script supervisor",
       "type": "model",
-      "url": "https://polyfork.dev/asset/nine-headed-hydra-def8bf",
-      "thumbnailUrl": "https://polyfork.dev/files/nine-headed-hydra-def8bf/renders/hero.png",
+      "url": "https://polyfork.dev/asset/script-supervisor-base",
+      "thumbnailUrl": "https://polyfork.dev/files/script-supervisor-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -594,16 +594,16 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 5876,
+      "polyCount": 4711,
       "rigged": true
     },
     {
-      "id": "polyfork:nine-headed-hydra-base",
+      "id": "polyfork:beijing-neighbourhood-volunteer-base",
       "provider": "polyfork",
-      "title": "Nine headed hydra",
+      "title": "Beijing neighbourhood volunteer",
       "type": "model",
-      "url": "https://polyfork.dev/asset/nine-headed-hydra-base",
-      "thumbnailUrl": "https://polyfork.dev/files/nine-headed-hydra-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/beijing-neighbourhood-volunteer-base",
+      "thumbnailUrl": "https://polyfork.dev/files/beijing-neighbourhood-volunteer-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -618,16 +618,16 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 5876,
+      "polyCount": 4366,
       "rigged": true
     },
     {
-      "id": "polyfork:corgi-base",
+      "id": "polyfork:commuter-on-an-electric-scooter-base",
       "provider": "polyfork",
-      "title": "Corgi",
+      "title": "Commuter on an electric scooter",
       "type": "model",
-      "url": "https://polyfork.dev/asset/corgi-base",
-      "thumbnailUrl": "https://polyfork.dev/files/corgi-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/commuter-on-an-electric-scooter-base",
+      "thumbnailUrl": "https://polyfork.dev/files/commuter-on-an-electric-scooter-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -642,7 +642,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 2656,
+      "polyCount": 4998,
       "rigged": true
     }
   ]
