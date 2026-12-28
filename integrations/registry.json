@@ -1262,6 +1262,18 @@
       "reason": "robots.txt disallows /api and /assets/*/get, so downloads cannot be fetched automatically; Next.js app without a public search API",
       "checkedAt": "2026-12-26",
       "recheckAfter": "2027-03-26"
+    },
+    {
+      "name": "Keenan Crane 3D Model Repository",
+      "homepage": "https://www.cs.cmu.edu/~kmcrane/Projects/ModelRepository/",
+      "checkedAt": "2026-12-28",
+      "reason": "fewer than 50 assets; small research model collection with no search or API"
+    },
+    {
+      "name": "Stanford 3D Scanning Repository",
+      "homepage": "https://graphics.stanford.edu/data/3Dscanrep/",
+      "checkedAt": "2026-12-28",
+      "reason": "fewer than 50 assets; a handful of research scans, no search or API"
     }
   ]
 }
