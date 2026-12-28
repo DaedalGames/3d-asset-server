@@ -12,7 +12,7 @@
       "Statue"
     ]
   },
-  "updatedAt": "2026-12-25T11:48:14.580Z",
+  "updatedAt": "2026-12-28T13:42:59.497Z",
   "assets": [
     {
       "id": "blenderkit:74508ba5-2aeb-4bfb-a0b6-f0aff59f4534",
@@ -226,7 +226,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 3570,
+      "polyCount": 3984,
       "rigged": true
     },
     {
@@ -341,7 +341,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 3638,
+      "polyCount": 4058,
       "rigged": true
     },
     {
@@ -413,7 +413,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4310,
+      "polyCount": 3706,
       "rigged": true
     },
     {
@@ -509,7 +509,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 3707,
+      "polyCount": 3644,
       "rigged": true
     },
     {
@@ -580,7 +580,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 3632,
+      "polyCount": 3822,
       "rigged": true
     },
     {

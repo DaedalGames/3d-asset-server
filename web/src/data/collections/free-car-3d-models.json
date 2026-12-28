@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-12-27T11:26:50.861Z",
+  "updatedAt": "2026-12-28T13:40:26.348Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -477,30 +477,6 @@
       ]
     },
     {
-      "id": "polyfork:police-patrol-car-1ad7b3",
-      "provider": "polyfork",
-      "title": "Police Patrol Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/police-patrol-car-1ad7b3",
-      "thumbnailUrl": "https://polyfork.dev/files/police-patrol-car-1ad7b3/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3630,
-      "rigged": true
-    },
-    {
       "id": "sketchfab:6d678472e1b14d96ad9a214d03a25fb8",
       "provider": "sketchfab",
       "title": "Anadol A1 1966 - 1:24 Printable Classic Car",
@@ -582,30 +558,6 @@
       "free": true
     },
     {
-      "id": "polyfork:high-speed-train-car-8eba86",
-      "provider": "polyfork",
-      "title": "High-Speed Train Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/high-speed-train-car-8eba86",
-      "thumbnailUrl": "https://polyfork.dev/files/high-speed-train-car-8eba86/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4428,
-      "rigged": true
-    },
-    {
       "id": "grab3d:car-dashboard-radio",
       "provider": "grab3d",
       "title": "Car Dashboard Radio",
@@ -626,26 +578,6 @@
         "blend",
         "usdz",
         "obj"
-      ]
-    },
-    {
-      "id": "wikimediacommons:Car_țărănesc_-_ef6fd0565652489fb509e2b1c8c5e937.stl",
-      "provider": "wikimediacommons",
-      "title": "Car țărănesc - ef6fd0565652489fb509e2b1c8c5e937",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Car_%C8%9B%C4%83r%C4%83nesc_-_ef6fd0565652489fb509e2b1c8c5e937.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Car_%C8%9B%C4%83r%C4%83nesc_-_ef6fd0565652489fb509e2b1c8c5e937.stl/960px-Car_%C8%9B%C4%83r%C4%83nesc_-_ef6fd0565652489fb509e2b1c8c5e937.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Institutul Național al Patrimoniului",
-      "license": {
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
       ]
     },
     {
@@ -670,6 +602,76 @@
         "obj"
       ],
       "polyCount": 5358,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:trabant-601-style-east-04721c",
+      "provider": "polyfork",
+      "title": "Trabant 601 Style East German Small Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/trabant-601-style-east-04721c",
+      "thumbnailUrl": "https://polyfork.dev/files/trabant-601-style-east-04721c/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 2370,
+      "rigged": true
+    },
+    {
+      "id": "blenderkit:f491d9e7-d1fa-4b7e-adab-c7c3554bc881",
+      "provider": "blenderkit",
+      "title": "Car Scene - Wet Road at Sunset",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/f491d9e7-d1fa-4b7e-adab-c7c3554bc881/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/ae49bb7aaa8d426c9a6461a49ded0262/files/thumbnail_10e50030-bd31-4ad8-b71d-bf4fc89e133f.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Ibrohim Toxirov",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 2023073
+    },
+    {
+      "id": "polyfork:s-o-paulo-metro-a43124",
+      "provider": "polyfork",
+      "title": "São Paulo Metro Train Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/s-o-paulo-metro-a43124",
+      "thumbnailUrl": "https://polyfork.dev/files/s-o-paulo-metro-a43124/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4593,
       "rigged": true
     }
   ]

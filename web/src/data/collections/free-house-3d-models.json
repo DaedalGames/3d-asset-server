@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-27T11:28:27.446Z",
+  "updatedAt": "2026-12-28T13:40:59.283Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -504,136 +504,6 @@
       "polyCount": 4738
     },
     {
-      "id": "wikimediacommons:Ranch_style_house_in_Georgia.stl",
-      "provider": "wikimediacommons",
-      "title": "Ranch style house in Georgia",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Ranch_style_house_in_Georgia.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ranch_style_house_in_Georgia.stl/960px-Ranch_style_house_in_Georgia.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "GA Kevin",
-      "license": {
-        "name": "CC0",
-        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
-      "id": "polyfork:bixiga-italian-cantina-house-4d28dd",
-      "provider": "polyfork",
-      "title": "Bixiga Italian Cantina House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/bixiga-italian-cantina-house-4d28dd",
-      "thumbnailUrl": "https://polyfork.dev/files/bixiga-italian-cantina-house-4d28dd/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4132
-    },
-    {
-      "id": "wikimediacommons:0_A.D._pers_ice_house_02.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. pers ice house 02",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_ice_house_02.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/0_A.D._pers_ice_house_02.stl/960px-0_A.D._pers_ice_house_02.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
-      "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
-      "id": "polyfork:beijing-hutong-courtyard-house-d3e162",
-      "provider": "polyfork",
-      "title": "Beijing Hutong Courtyard House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/beijing-hutong-courtyard-house-d3e162",
-      "thumbnailUrl": "https://polyfork.dev/files/beijing-hutong-courtyard-house-d3e162/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4400,
-      "rigged": true
-    },
-    {
-      "id": "wikimediacommons:White_House.stl",
-      "provider": "wikimediacommons",
-      "title": "White House",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:White_House.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/White_House.stl/960px-White_House.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Microsoft, https://sketchfab.com/microsoft",
-      "license": {
-        "name": "CC BY 4.0",
-        "url": "https://creativecommons.org/licenses/by/4.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
-      "id": "polyfork:la-boca-painted-tin-5d9144",
-      "provider": "polyfork",
-      "title": "La Boca Painted Tin House",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/la-boca-painted-tin-5d9144",
-      "thumbnailUrl": "https://polyfork.dev/files/la-boca-painted-tin-5d9144/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 3578
-    },
-    {
       "id": "cgtrader:simple-house-004",
       "provider": "cgtrader",
       "title": "Simple House 004",
@@ -650,6 +520,122 @@
         "png",
         "jpg"
       ]
+    },
+    {
+      "id": "polyfork:house-of-world-cultures-2c6f79",
+      "provider": "polyfork",
+      "title": "House of World Cultures, Berlin Tiergarten",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/house-of-world-cultures-2c6f79",
+      "thumbnailUrl": "https://polyfork.dev/files/house-of-world-cultures-2c6f79/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 5901
+    },
+    {
+      "id": "polyfork:floating-raft-house-d15cbf",
+      "provider": "polyfork",
+      "title": "Floating Raft House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/floating-raft-house-d15cbf",
+      "thumbnailUrl": "https://polyfork.dev/files/floating-raft-house-d15cbf/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3664,
+      "rigged": true
+    },
+    {
+      "id": "gazebofuel:hisuki:Indian House",
+      "provider": "gazebofuel",
+      "title": "Indian House",
+      "type": "model",
+      "url": "https://app.gazebosim.org/hisuki/fuel/models/Indian%20House",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/hisuki/models/Indian%20House/tip/files/thumbnails/1.png",
+      "downloadable": true,
+      "author": "hisuki",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
+    },
+    {
+      "id": "polyfork:kyoto-low-fronted-machiya-0061f6",
+      "provider": "polyfork",
+      "title": "Kyoto Low-Fronted Machiya House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/kyoto-low-fronted-machiya-0061f6",
+      "thumbnailUrl": "https://polyfork.dev/files/kyoto-low-fronted-machiya-0061f6/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4345,
+      "rigged": true
+    },
+    {
+      "id": "itchio:motion3dfilm/stylized-mushroom-house-free-3d-game-asset-glb-fbx-obj-blend",
+      "provider": "itchio",
+      "title": "FREE Stylized Mushroom House — 3D Game Asset (GLB, FBX, OBJ, Blend)",
+      "type": "model",
+      "url": "https://motion3dfilm.itch.io/stylized-mushroom-house-free-3d-game-asset-glb-fbx-obj-blend",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0NzYxMzg5LmpwZw==/315x250%23c/XQdg%2Fw.jpg",
+      "downloadable": false,
+      "author": "GIZMO 3D",
+      "free": true
+    },
+    {
+      "id": "gazebofuel:OpenRobotics:Lake House",
+      "provider": "gazebofuel",
+      "title": "Lake House",
+      "type": "model",
+      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Lake%20House",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Lake%20House/tip/files/thumbnails/LakeHouse.png",
+      "downloadable": true,
+      "author": "OpenRobotics",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
     }
   ]
 }

@@ -19,7 +19,7 @@
       "Corrugated Iron"
     ]
   },
-  "updatedAt": "2026-12-25T11:48:00.857Z",
+  "updatedAt": "2026-12-28T13:42:37.324Z",
   "assets": [
     {
       "id": "polyhaven:green_metal_rust",
@@ -477,27 +477,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "blenderkit:128a962f-05cb-48af-bd73-c92d38846bd5",
-      "provider": "blenderkit",
-      "title": "Iron Rust",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/128a962f-05cb-48af-bd73-c92d38846bd5/",
-      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/635b5df4480d4e23b745c56c18940cfd/files/thumbnail_98d6fb7a-4da1-4c66-a774-129014321ab3.webp.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Free poly",
-      "license": {
-        "name": "CC0",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "2k"
-    },
-    {
       "id": "ambientcg:Rust004",
       "provider": "ambientcg",
       "title": "Rust 004",
@@ -677,6 +656,27 @@
         "png",
         "zip"
       ]
+    },
+    {
+      "id": "blenderkit:e74f3ebd-e42c-4d27-9606-b6bac193ce67",
+      "provider": "blenderkit",
+      "title": "Metal Rust Purple Foil",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/e74f3ebd-e42c-4d27-9606-b6bac193ce67/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/88306b1e6f4f4a579fa0c45331c3311d/files/thumbnail_2ee7c0f4-b3ed-4438-93ca-f65ac25cd129.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "James Middleton",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
     }
   ]
 }

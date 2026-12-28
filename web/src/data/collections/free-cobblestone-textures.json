@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-25T11:46:54.187Z",
+  "updatedAt": "2026-12-28T13:40:30.065Z",
   "assets": [
     {
       "id": "polyhaven:cobblestone_floor_04",
@@ -534,27 +534,6 @@
       "maxResolution": "8k"
     },
     {
-      "id": "blenderkit:cd25fc2e-58c5-4af3-bbea-aa6b3ccd3fc0",
-      "provider": "blenderkit",
-      "title": "Cobblestones",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/cd25fc2e-58c5-4af3-bbea-aa6b3ccd3fc0/",
-      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/a8957f450e5349fbb7312e50341b90f3/files/thumbnail_1a42c538-3651-44d1-880f-f66083bb1e89.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "Ruby Solon",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ],
-      "maxResolution": "2k"
-    },
-    {
       "id": "sharetextures:pavement-35",
       "provider": "sharetextures",
       "title": "Pavement 35",
@@ -663,6 +642,26 @@
       "downloadable": false,
       "author": "An Labs",
       "free": true
+    },
+    {
+      "id": "blenderkit:7b1caa82-a80f-4b0f-9081-1c59ffb3258f",
+      "provider": "blenderkit",
+      "title": "Procedural Cobblestone graund",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/7b1caa82-a80f-4b0f-9081-1c59ffb3258f/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/32920cab370d42958e873dd00df9c3dd/files/thumbnail_9e11c270-5f3b-4527-adac-a5814328b391.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Yuriy Madar",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
     }
   ]
 }

@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-27T11:26:20.831Z",
+  "updatedAt": "2026-12-28T13:40:16.434Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -574,12 +574,12 @@
       ]
     },
     {
-      "id": "polyfork:script-supervisor-base",
+      "id": "polyfork:cast-net-fisherman-84c45c",
       "provider": "polyfork",
-      "title": "Script supervisor",
+      "title": "Cast-Net Fisherman",
       "type": "model",
-      "url": "https://polyfork.dev/asset/script-supervisor-base",
-      "thumbnailUrl": "https://polyfork.dev/files/script-supervisor-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/cast-net-fisherman-84c45c",
+      "thumbnailUrl": "https://polyfork.dev/files/cast-net-fisherman-84c45c/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -594,16 +594,16 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4711,
+      "polyCount": 4895,
       "rigged": true
     },
     {
-      "id": "polyfork:beijing-neighbourhood-volunteer-base",
+      "id": "polyfork:meganeura-giant-dragonfly-bd3c5d",
       "provider": "polyfork",
-      "title": "Beijing neighbourhood volunteer",
+      "title": "Meganeura Giant Dragonfly",
       "type": "model",
-      "url": "https://polyfork.dev/asset/beijing-neighbourhood-volunteer-base",
-      "thumbnailUrl": "https://polyfork.dev/files/beijing-neighbourhood-volunteer-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/meganeura-giant-dragonfly-bd3c5d",
+      "thumbnailUrl": "https://polyfork.dev/files/meganeura-giant-dragonfly-bd3c5d/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -618,16 +618,16 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4366,
+      "polyCount": 2962,
       "rigged": true
     },
     {
-      "id": "polyfork:commuter-on-an-electric-scooter-base",
+      "id": "polyfork:canoe-paddler-base",
       "provider": "polyfork",
-      "title": "Commuter on an electric scooter",
+      "title": "Canoe paddler",
       "type": "model",
-      "url": "https://polyfork.dev/asset/commuter-on-an-electric-scooter-base",
-      "thumbnailUrl": "https://polyfork.dev/files/commuter-on-an-electric-scooter-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/canoe-paddler-base",
+      "thumbnailUrl": "https://polyfork.dev/files/canoe-paddler-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -642,7 +642,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4998,
+      "polyCount": 4796,
       "rigged": true
     }
   ]
