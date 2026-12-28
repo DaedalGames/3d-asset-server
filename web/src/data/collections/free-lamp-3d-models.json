@@ -1,0 +1,726 @@
+{
+  "slug": "free-lamp-3d-models",
+  "search": {
+    "q": "lamp",
+    "types": [
+      "model"
+    ],
+    "free": true,
+    "exclude": [
+      "Slit Lamp",
+      "Surgical Lamp"
+    ]
+  },
+  "updatedAt": "2026-12-28T17:02:38.072Z",
+  "assets": [
+    {
+      "id": "polyhaven:street_lamp_01",
+      "provider": "polyhaven",
+      "title": "Street Lamp 01",
+      "type": "model",
+      "url": "https://polyhaven.com/a/street_lamp_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/street_lamp_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Josh Dean",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 30610
+    },
+    {
+      "id": "wikimediacommons:Iron_Age_stone_cup_or_lamp_3d_model.stl",
+      "provider": "wikimediacommons",
+      "title": "Iron Age stone cup or lamp 3d model",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:Iron_Age_stone_cup_or_lamp_3d_model.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Iron_Age_stone_cup_or_lamp_3d_model.stl/960px-Iron_Age_stone_cup_or_lamp_3d_model.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Unknown author Unknown author",
+      "license": {
+        "name": "CC0",
+        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "blenderkit:c674300a-eeac-4065-b296-c020e0ef4d33",
+      "provider": "blenderkit",
+      "title": "Floor Lamp",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/c674300a-eeac-4065-b296-c020e0ef4d33/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/d407e6ebcde844c6984dabca45983d50/files/thumbnail_a3a473e3-a543-4516-b2a3-402c94600b6a.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Arfat Ikhte Rohman",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "polyCount": 4096
+    },
+    {
+      "id": "polyfork:paris-cast-iron-street-b4b678",
+      "provider": "polyfork",
+      "title": "Paris Cast-Iron Street Lamp",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/paris-cast-iron-street-b4b678",
+      "thumbnailUrl": "https://polyfork.dev/files/paris-cast-iron-street-b4b678/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1302
+    },
+    {
+      "id": "opengameart:lamp",
+      "provider": "opengameart",
+      "title": "lamp",
+      "type": "model",
+      "url": "https://opengameart.org/content/lamp",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/lampa.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "gazebofuel:GoogleResearch:3D_Dollhouse_Lamp",
+      "provider": "gazebofuel",
+      "title": "3D Dollhouse Lamp",
+      "type": "model",
+      "url": "https://app.gazebosim.org/GoogleResearch/fuel/models/3D_Dollhouse_Lamp",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/GoogleResearch/models/3D_Dollhouse_Lamp/tip/files/thumbnails/0.jpg",
+      "downloadable": true,
+      "author": "GoogleResearch",
+      "license": {
+        "name": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true
+    },
+    {
+      "id": "sketchfab:a24bcb6b7a2e448fad661004f403ae12",
+      "provider": "sketchfab",
+      "title": "2018.281 Peacock Table Lamp",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-a24bcb6b7a2e448fad661004f403ae12",
+      "thumbnailUrl": "https://media.sketchfab.com/models/a24bcb6b7a2e448fad661004f403ae12/thumbnails/1f5c747d75e2458a81703caa759b17e1/9c02786bba164f23b2bac9bf0a779000.jpeg",
+      "downloadable": false,
+      "author": "Cleveland Museum of Art",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 59408,
+      "animated": true
+    },
+    {
+      "id": "cgtrader:artemide-nessino-orange-table-lamp",
+      "provider": "cgtrader",
+      "title": "Artemide Nessino Orange Table Lamp",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/furniture/lamp/artemide-nessino-orange-table-lamp",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/jmsz6fxij0yle6di4za4s5muanam/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/01_Studio.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "usd",
+        "obj",
+        "fbx",
+        "png"
+      ]
+    },
+    {
+      "id": "itchio:molotov-kittens/study-lamp",
+      "provider": "itchio",
+      "title": "Study Lamp ( 3D Game Object )",
+      "type": "model",
+      "url": "https://molotov-kittens.itch.io/study-lamp",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzIwNjUzNzY2LnBuZw==/315x250%23c/ey%2BHG%2F.png",
+      "downloadable": false,
+      "author": "Molotov Kittens",
+      "free": true
+    },
+    {
+      "id": "polyhaven:modern_ceiling_lamp_01",
+      "provider": "polyhaven",
+      "title": "Modern Ceiling Lamp 01",
+      "type": "model",
+      "url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/modern_ceiling_lamp_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "James Ray Cock",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 5602
+    },
+    {
+      "id": "threedassets:voxel-city-districts-street-lamp-51de74bb",
+      "provider": "threedassets",
+      "title": "Street Lamp (Voxel City Districts)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/voxel-city-districts-street-lamp-51de74bb",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/24834/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 48
+    },
+    {
+      "id": "blenderkit:19f02d7d-b343-46f5-864c-6d77cfe49bf0",
+      "provider": "blenderkit",
+      "title": "Table Lamp Mountain Wood A",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/19f02d7d-b343-46f5-864c-6d77cfe49bf0/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/e53b84a170f84b788983fa8061bd2433/files/thumbnail_0c900f6b-ffe4-4eab-b4cb-579053e0ffe9.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Patrik",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 868
+    },
+    {
+      "id": "polyfork:kyoto-lantern-street-lamp-34eb4b",
+      "provider": "polyfork",
+      "title": "Kyoto Lantern Street Lamp",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/kyoto-lantern-street-lamp-34eb4b",
+      "thumbnailUrl": "https://polyfork.dev/files/kyoto-lantern-street-lamp-34eb4b/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 662,
+      "rigged": true
+    },
+    {
+      "id": "grab3d:christmas-lamp-post",
+      "provider": "grab3d",
+      "title": "Christmas Lamp Post",
+      "type": "model",
+      "url": "https://grab3d.com/models/city/christmas-lamp-post/",
+      "thumbnailUrl": "https://grab3d.com/m/christmas-lamp-post/christmas-lamp-post-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "opengameart:street-lamp-0",
+      "provider": "opengameart",
+      "title": "Street Lamp",
+      "type": "model",
+      "url": "https://opengameart.org/content/street-lamp-0",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/street_lamp_handpainted.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "wikimediacommons:Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl",
+      "provider": "wikimediacommons",
+      "title": "Hedgehog-shaped lamp-MAHG 011793-3D model-001",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl/960px-Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Rama",
+      "license": {
+        "name": "Public domain",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "gazebofuel:OpenRobotics:Lamp Post",
+      "provider": "gazebofuel",
+      "title": "Lamp Post",
+      "type": "model",
+      "url": "https://app.gazebosim.org/OpenRobotics/fuel/models/Lamp%20Post",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Lamp%20Post/tip/files/thumbnails/1.png",
+      "downloadable": true,
+      "author": "OpenRobotics",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "sketchfab:1ac96dc72f834d6caae1eb37ff6676f6",
+      "provider": "sketchfab",
+      "title": "Policeman's Lamp",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-1ac96dc72f834d6caae1eb37ff6676f6",
+      "thumbnailUrl": "https://media.sketchfab.com/models/1ac96dc72f834d6caae1eb37ff6676f6/thumbnails/ebff78e1236b482582c77d5fea2e6eeb/640x360.jpeg",
+      "downloadable": false,
+      "author": "Timespan Museum And Arts Centre",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 6292620
+    },
+    {
+      "id": "cgtrader:table-lamp-3c6d2947-6671-44db-9504-f1967310777d",
+      "provider": "cgtrader",
+      "title": "table lamp",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/furniture/lamp/table-lamp-3c6d2947-6671-44db-9504-f1967310777d",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/xR71oFh9KLjrZCBqQsjX72YB/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/101.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "obj",
+        "fbx",
+        "max",
+        "blend",
+        "gltf"
+      ]
+    },
+    {
+      "id": "itchio:s-wizard/street-lamp-3d-model-free-asset",
+      "provider": "itchio",
+      "title": "Street Lamp 3D Model - Free Asset",
+      "type": "model",
+      "url": "https://s-wizard.itch.io/street-lamp-3d-model-free-asset",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM4MjY1ODEucG5n/315x250%23c/ZAHJlh.png",
+      "downloadable": false,
+      "author": "S_Wizard",
+      "free": true
+    },
+    {
+      "id": "polyhaven:desk_lamp_arm_01",
+      "provider": "polyhaven",
+      "title": "Desk Lamp Arm 01",
+      "type": "model",
+      "url": "https://polyhaven.com/a/desk_lamp_arm_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/desk_lamp_arm_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Yann Kervran, Kuutti Siitonen",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 25710
+    },
+    {
+      "id": "threedassets:voxel-city-districts-double-street-lamp-82a45ad3",
+      "provider": "threedassets",
+      "title": "Double Street Lamp (Voxel City Districts)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/voxel-city-districts-double-street-lamp-82a45ad3",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/24835/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 72
+    },
+    {
+      "id": "blenderkit:3d83f702-3bd2-40bb-8752-d1bf4c90a641",
+      "provider": "blenderkit",
+      "title": "Opaque glass table lamp",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/3d83f702-3bd2-40bb-8752-d1bf4c90a641/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/ae1ba6eb5c4f4eea87df343953f9d98c/files/thumbnail_240b7b7d-e2c3-4509-9ed1-b4faa6a5bf37.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Joris LM",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "2k",
+      "polyCount": 5762
+    },
+    {
+      "id": "polyfork:nakanoshima-bronze-street-lamp-1ec6ba",
+      "provider": "polyfork",
+      "title": "Nakanoshima Bronze Street Lamp",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/nakanoshima-bronze-street-lamp-1ec6ba",
+      "thumbnailUrl": "https://polyfork.dev/files/nakanoshima-bronze-street-lamp-1ec6ba/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1042
+    },
+    {
+      "id": "lazytextures:models:Lamp09",
+      "provider": "lazytextures",
+      "title": "Lamp09",
+      "type": "model",
+      "url": "https://www.lazytextures.com/Asset?path=%2FAssets%2FModels%2Farchviz%2FLamp09&name=Lamp09",
+      "thumbnailUrl": "https://lazytextures.net:3000/Assets/Models/archviz/Lamp09/Preview.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "fbx",
+        "zip"
+      ]
+    },
+    {
+      "id": "wikimediacommons:Sjöpenna_Table_Lamp.stl",
+      "provider": "wikimediacommons",
+      "title": "Sjöpenna Table Lamp",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:Sj%C3%B6penna_Table_Lamp.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sj%C3%B6penna_Table_Lamp.stl/960px-Sj%C3%B6penna_Table_Lamp.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Rs raider",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "grab3d:sci-fi-lamp",
+      "provider": "grab3d",
+      "title": "Sci-Fi Lamp",
+      "type": "model",
+      "url": "https://grab3d.com/models/sci-fi/sci-fi-lamp/",
+      "thumbnailUrl": "https://grab3d.com/m/sci-fi-lamp/sci-fi-lamp-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "opengameart:oil-lamp-0",
+      "provider": "opengameart",
+      "title": "Oil lamp",
+      "type": "model",
+      "url": "https://opengameart.org/content/oil-lamp-0",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/Lamp-final.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "sketchfab:1946d782b9d949848f75b6b69efcedf7",
+      "provider": "sketchfab",
+      "title": "2023.104 Oil Lamp",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-1946d782b9d949848f75b6b69efcedf7",
+      "thumbnailUrl": "https://media.sketchfab.com/models/1946d782b9d949848f75b6b69efcedf7/thumbnails/f37b3f1fe4754a7095ca013a5e7466ce/7fd753766c8240edb3194f4a0f0689be.jpeg",
+      "downloadable": false,
+      "author": "Cleveland Museum of Art",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 119864
+    },
+    {
+      "id": "itchio:lunzyx/cute-ceramic-table-lamp-3d-model",
+      "provider": "itchio",
+      "title": "Cute Ceramic Table Lamp (3D Model)",
+      "type": "model",
+      "url": "https://lunzyx.itch.io/cute-ceramic-table-lamp-3d-model",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI4MzQyODU0LnBuZw==/315x250%23c/ErKdKP.png",
+      "downloadable": false,
+      "author": "lunzyx",
+      "free": true
+    },
+    {
+      "id": "polyhaven:street_lamp_02",
+      "provider": "polyhaven",
+      "title": "Street Lamp 02",
+      "type": "model",
+      "url": "https://polyhaven.com/a/street_lamp_02",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/street_lamp_02.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Josh Dean",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 20338
+    },
+    {
+      "id": "threedassets:abandoned-cinema-and-projection-booth-abandoned-cinema-91aeba08",
+      "provider": "threedassets",
+      "title": "Wall Aisle Lamp (Abandoned Cinema and Projection Booth)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/abandoned-cinema-and-projection-booth-abandoned-cinema-91aeba08",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/29699/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 540
+    },
+    {
+      "id": "blenderkit:30deac90-8710-4453-a053-d41645e31ea5",
+      "provider": "blenderkit",
+      "title": "Bell Portable Moss Table Lamp",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/30deac90-8710-4453-a053-d41645e31ea5/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/65e867edeee94ed3bfe02de90f9e297c/files/thumbnail_e546e6bd-5fc9-4b3d-8405-3772c9c39be1.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Vicky Nguyen",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "polyCount": 998
+    },
+    {
+      "id": "polyfork:manila-five-globe-boulevard-57e274",
+      "provider": "polyfork",
+      "title": "Manila Five-Globe Boulevard Lamp",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/manila-five-globe-boulevard-57e274",
+      "thumbnailUrl": "https://polyfork.dev/files/manila-five-globe-boulevard-57e274/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1334,
+      "rigged": true
+    },
+    {
+      "id": "cgtrader:magic-lamp-d53cf257-deae-4173-9701-00cdd6b2dce1",
+      "provider": "cgtrader",
+      "title": "magic lamp",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/furniture/lamp/magic-lamp-d53cf257-deae-4173-9701-00cdd6b2dce1",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/2JEg4whxfypNereRR7zscpdA/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/magic-lamp-3d-model-low-poly-max-obj-mtl-3ds-fbx.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "3ds",
+        "max",
+        "obj",
+        "fbx"
+      ]
+    },
+    {
+      "id": "grab3d:oil-lamp",
+      "provider": "grab3d",
+      "title": "Oil Lamp",
+      "type": "model",
+      "url": "https://grab3d.com/models/props/oil-lamp/",
+      "thumbnailUrl": "https://grab3d.com/m/oil-lamp/oil-lamp-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    }
+  ]
+}

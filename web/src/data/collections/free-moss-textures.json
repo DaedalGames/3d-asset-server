@@ -1,0 +1,690 @@
+{
+  "slug": "free-moss-textures",
+  "search": {
+    "q": "moss",
+    "types": [
+      "material",
+      "texture"
+    ],
+    "free": true,
+    "exclude": [
+      "Free texture resource pack",
+      "8 Seamless Procedural Textures",
+      "Wooden Roof Tiles 09",
+      "Coast Sand Rocks",
+      "Stone Path 006",
+      "Roof Tiles Stone 001"
+    ]
+  },
+  "updatedAt": "2026-12-28T17:02:40.846Z",
+  "assets": [
+    {
+      "id": "polyhaven:moss_wood",
+      "provider": "polyhaven",
+      "title": "Moss Wood",
+      "type": "material",
+      "url": "https://polyhaven.com/a/moss_wood",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/moss_wood.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Rob Tuytel",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:1b097d65-46db-418c-80d1-cafb9a070463",
+      "provider": "blenderkit",
+      "title": "Pbr snow mud moss ground",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/1b097d65-46db-418c-80d1-cafb9a070463/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/4c83abeab246448b8735950c62164de0/files/thumbnail_8c08872a-4145-4c74-b195-9da4c4b49659.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Soran Mohammadi",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "opengameart:grass-with-moss",
+      "provider": "opengameart",
+      "title": "Grass with moss",
+      "type": "texture",
+      "url": "https://opengameart.org/content/grass-with-moss",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/grass_mossy.png.preview.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "cgbookcase:moss-01",
+      "provider": "cgbookcase",
+      "title": "Moss 01",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/moss-01",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Moss_01_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "2k"
+    },
+    {
+      "id": "sharetextures:brick-wall-and-moss",
+      "provider": "sharetextures",
+      "title": "Brick Wall and Moss",
+      "type": "material",
+      "url": "https://www.sharetextures.com/textures/wall/brick-wall-and-moss",
+      "thumbnailUrl": "https://images.sharetextures.com/u/wall_moss_mat-min.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtextures:rock-moss-001",
+      "provider": "threedtextures",
+      "title": "Rock Moss 001",
+      "type": "material",
+      "url": "https://3dtextures.me/2021/06/12/rock-moss-001/",
+      "thumbnailUrl": "https://i0.wp.com/3dtextures.me/wp-content/uploads/2021/06/Material_1849.jpg?fit=600%2C800&ssl=1",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "1k"
+    },
+    {
+      "id": "threedtexel:gravel-ground-pebble-moss-pbr-material-3",
+      "provider": "threedtexel",
+      "title": "Gravel Ground With Moss – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/gravel-ground-pebble-moss-pbr-material-3/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/10/Untitled_Sphere-Camera-135-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "ambientcg:Moss002",
+      "provider": "ambientcg",
+      "title": "Moss 002",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Moss002",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Moss002.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "polyhaven:brick_moss_001",
+      "provider": "polyhaven",
+      "title": "Brick Moss 001",
+      "type": "material",
+      "url": "https://polyhaven.com/a/brick_moss_001",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/brick_moss_001.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Dimitrios Savva, Rico Cilliers",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:624dc034-7ad8-4910-8e3b-c4fcfabb2983",
+      "provider": "blenderkit",
+      "title": "Concrete with Moss",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/624dc034-7ad8-4910-8e3b-c4fcfabb2983/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/df1672a892bb4aa497b8248823b3d3b2/files/thumbnail_34fe0e0c-bb01-450c-9a19-de7709182b30.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "calisto3d Costa",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "opengameart:tiling-moss-carpet-texture-w-heightmap-1024x1024",
+      "provider": "opengameart",
+      "title": "Tiling Moss Carpet Texture w/ Heightmap (1024x1024)",
+      "type": "texture",
+      "url": "https://opengameart.org/content/tiling-moss-carpet-texture-w-heightmap-1024x1024",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/moss2-test_0.png",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "texturecan:182",
+      "provider": "texturecan",
+      "title": "Moss Texture",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/182/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/ground_0014/ground_0014_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "freestylized:material:moss_ground_03",
+      "provider": "freestylized",
+      "title": "Moss Ground 03",
+      "type": "material",
+      "url": "https://freestylized.com/material/moss_ground_03/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2023/11/moss_ground_03_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "polyhaven:concrete_moss",
+      "provider": "polyhaven",
+      "title": "Concrete Moss",
+      "type": "material",
+      "url": "https://polyhaven.com/a/concrete_moss",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/concrete_moss.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Rob Tuytel",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:6e0baebf-090e-479f-8aad-07a48f259627",
+      "provider": "blenderkit",
+      "title": "Rock with Snow and Moss",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/6e0baebf-090e-479f-8aad-07a48f259627/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/0b541dc01d354a6d9c07c74d8b3517f9/files/thumbnail_c52a94d4-b0b2-4be6-b2ea-a40a0e798686.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Vaishakh Vinod",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "ambientcg:Moss001",
+      "provider": "ambientcg",
+      "title": "Moss 001",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Moss001",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Moss001.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "texturecan:41",
+      "provider": "texturecan",
+      "title": "Wood Texture with Scratches and Mosses",
+      "type": "material",
+      "url": "https://www.texturecan.com/details/41/",
+      "thumbnailUrl": "https://www.texturecan.com/img/textures/wood_0003/wood_0003_sphere_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "freestylized:material:moss_ground_02",
+      "provider": "freestylized",
+      "title": "Moss Ground 02",
+      "type": "material",
+      "url": "https://freestylized.com/material/moss_ground_02/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2023/11/moss_ground_02_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:1e26d767-1cd6-4fbe-b5bb-9b2a1c99c5a1",
+      "provider": "blenderkit",
+      "title": "Rock with Moss",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/1e26d767-1cd6-4fbe-b5bb-9b2a1c99c5a1/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/a1a7e9a83b5343b4a1c3eb1ec2a8883d/files/thumbnail_a979c9c9-53b6-4750-96b2-133ba6ec3f01.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "James Middleton",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "ambientcg:Moss003",
+      "provider": "ambientcg",
+      "title": "Moss 003",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Moss003",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Moss003.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "opengameart:ground-outdoors-moss-and-weeds-seamless-texture-with-normalmap-0",
+      "provider": "opengameart",
+      "title": "Ground Outdoors - Moss and Weeds - Seamless Texture with normalmap",
+      "type": "texture",
+      "url": "https://opengameart.org/content/ground-outdoors-moss-and-weeds-seamless-texture-with-normalmap-0",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/MossAndWeeds_T.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "freestylized:material:moss_ground_01",
+      "provider": "freestylized",
+      "title": "Moss Ground 01",
+      "type": "material",
+      "url": "https://freestylized.com/material/moss_ground_01/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2023/11/moss_ground_01_preview_hex151515.png",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "threedtexel:tile-roof-pbr-material-17",
+      "provider": "threedtexel",
+      "title": "Terracotta Roof Tiles With Moss – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/tile-roof-pbr-material-17/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/10/Untitled_Sphere-Camera-123-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "ambientcg:Moss004",
+      "provider": "ambientcg",
+      "title": "Moss 004",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Moss004",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Moss004.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "blenderkit:7d855318-59ce-43b9-908e-3840b64be21c",
+      "provider": "blenderkit",
+      "title": "Moss",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/7d855318-59ce-43b9-908e-3840b64be21c/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/6b01aef9b0f94e6eb44092f812136916/files/thumbnail_6a14011e-98b4-499d-858d-68604f68b86a.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Anna C",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "1k"
+    },
+    {
+      "id": "cgbookcase:mossy-wall-02",
+      "provider": "cgbookcase",
+      "title": "Mossy Wall 02",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/mossy-wall-02",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Mossy_wall_02_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "2k"
+    },
+    {
+      "id": "threedtexel:tile-roof-pbr-material-16",
+      "provider": "threedtexel",
+      "title": "Red Clay Tile Roof With Moss – PBR Material",
+      "type": "material",
+      "url": "https://3dtexel.com/product/tile-roof-pbr-material-16/",
+      "thumbnailUrl": "https://3dtexel.com/wp-content/uploads/2025/10/Untitled_Sphere-Camera-122-768x768.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "4k"
+    },
+    {
+      "id": "blenderkit:0a2b1d79-d8a5-4642-b088-40961ee4f3bc",
+      "provider": "blenderkit",
+      "title": "Thick Moss Scan PBR",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/0a2b1d79-d8a5-4642-b088-40961ee4f3bc/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/263fc208685b469287938c4540f80b71/files/thumbnail_cf77cde4-e1ac-4fb7-9382-92283e336201.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Per's Scan Collection",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "2k"
+    },
+    {
+      "id": "cgbookcase:mossy-driveway-01",
+      "provider": "cgbookcase",
+      "title": "Mossy Driveway 01",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/mossy-driveway-01",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Mossy_driveway_01_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "2k"
+    },
+    {
+      "id": "ambientcg:MossSubstance001",
+      "provider": "ambientcg",
+      "title": "Moss Substance 001",
+      "type": "material",
+      "url": "https://ambientcg.com/a/MossSubstance001",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/MossSubstance001.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "sbsar"
+      ]
+    },
+    {
+      "id": "blenderkit:ceb25820-e98a-4716-bd82-50a2c5bb47cb",
+      "provider": "blenderkit",
+      "title": "Realistic Forest Moss Ground",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/ceb25820-e98a-4716-bd82-50a2c5bb47cb/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/fc57d23240ae48009a3184159ea72981/files/thumbnail_1fbceda5-8bfb-4dfa-abfc-b2423d362e1a.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Sebastian Joseph",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "ambientcg:Rock064",
+      "provider": "ambientcg",
+      "title": "Rock 064",
+      "type": "material",
+      "url": "https://ambientcg.com/a/Rock064",
+      "thumbnailUrl": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-JPG-242424/Rock064.jpg",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "cgbookcase:mossy-rock-01",
+      "provider": "cgbookcase",
+      "title": "Mossy Rock 01",
+      "type": "material",
+      "url": "https://www.cgbookcase.com/textures/mossy-rock-01",
+      "thumbnailUrl": "https://cdn.cgbookcase.cloud/file/cgbookcase/textures/renders/bg_white/480w/Mossy_rock_01_default.jpg",
+      "downloadable": false,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "maxResolution": "2k"
+    },
+    {
+      "id": "polyhaven:brown_mud_leaves_01",
+      "provider": "polyhaven",
+      "title": "Brown Mud Leaves 01",
+      "type": "material",
+      "url": "https://polyhaven.com/a/brown_mud_leaves_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/brown_mud_leaves_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Rob Tuytel",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "jpg",
+        "png",
+        "exr",
+        "blend",
+        "gltf"
+      ],
+      "maxResolution": "8k"
+    },
+    {
+      "id": "freestylized:material:rusted_metal_paint_02",
+      "provider": "freestylized",
+      "title": "Rusted Metal Paint 02",
+      "type": "material",
+      "url": "https://freestylized.com/material/rusted_metal_paint_02/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2025/12/rusted_metal_paint_02_preview_hex151515_thumbnail.webp",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "blenderkit:b93cc5f2-0d75-4c58-a7e5-d54cde0a8f02",
+      "provider": "blenderkit",
+      "title": "DarkGreen moss",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/b93cc5f2-0d75-4c58-a7e5-d54cde0a8f02/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/b760c31ecb9049eaac32a2f80dd72c06/files/thumbnail_9ae11587-927b-42f7-ac9b-3044be4adf82.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Sudipto Saha",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ],
+      "maxResolution": "4k"
+    }
+  ]
+}

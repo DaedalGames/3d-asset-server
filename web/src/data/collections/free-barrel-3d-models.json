@@ -1,0 +1,713 @@
+{
+  "slug": "free-barrel-3d-models",
+  "search": {
+    "q": "barrel",
+    "types": [
+      "model"
+    ],
+    "free": true,
+    "exclude": [
+      "Double-barrel",
+      "double-barrel",
+      "pistol",
+      "handgun",
+      "cannon",
+      "Trolley",
+      "NIST",
+      "Crate & Barrel",
+      "A large wooden barrel reinforced"
+    ]
+  },
+  "updatedAt": "2026-12-28T17:02:32.576Z",
+  "assets": [
+    {
+      "id": "polyhaven:Barrel_01",
+      "provider": "polyhaven",
+      "title": "Barrel_01",
+      "type": "model",
+      "url": "https://polyhaven.com/a/Barrel_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/Barrel_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Jorge Camacho",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 2682
+    },
+    {
+      "id": "blenderkit:cade0470-8a4d-4e0e-adea-d33265eb017d",
+      "provider": "blenderkit",
+      "title": "A simple old wooden barrel",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/cade0470-8a4d-4e0e-adea-d33265eb017d/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/6a5e9e36de95449c9259d9d1cea3f84a/files/thumbnail_c179e0ef-373d-4428-9a9e-2b6015f2b7eb.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Joachim Bornemann",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 24898
+    },
+    {
+      "id": "threedassets:medieval-castle-construction-arrow-barrel-fc5883b4",
+      "provider": "threedassets",
+      "title": "Arrow Barrel (Medieval Castle Construction)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/medieval-castle-construction-arrow-barrel-fc5883b4",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/23477/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 560
+    },
+    {
+      "id": "gazebofuel:jrivero:Construction Barrel",
+      "provider": "gazebofuel",
+      "title": "Construction Barrel",
+      "type": "model",
+      "url": "https://app.gazebosim.org/jrivero/fuel/models/Construction%20Barrel",
+      "thumbnailUrl": "https://fuel.gazebosim.org/1.0/jrivero/models/Construction%20Barrel/tip/files/thumbnails/1_barrel.jpg",
+      "downloadable": true,
+      "author": "jrivero",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "polyfork:barrel-8d63c4",
+      "provider": "polyfork",
+      "title": "Barrel",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/barrel-8d63c4",
+      "thumbnailUrl": "https://polyfork.dev/files/barrel-8d63c4/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 796
+    },
+    {
+      "id": "texturecan:model-528",
+      "provider": "texturecan",
+      "title": "Red Crude Oil Barrel",
+      "type": "model",
+      "url": "https://www.texturecan.com/models/details/528/",
+      "thumbnailUrl": "https://www.texturecan.com/img/models/oil_barrel_0001/oil_barrel_0001_300.png",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "opengameart:barrel-0",
+      "provider": "opengameart",
+      "title": "Barrel",
+      "type": "model",
+      "url": "https://opengameart.org/content/barrel-0",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/barrel01.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "grab3d:barrel-stack",
+      "provider": "grab3d",
+      "title": "Barrel Stack",
+      "type": "model",
+      "url": "https://grab3d.com/models/props/barrel-stack/",
+      "thumbnailUrl": "https://grab3d.com/m/barrel-stack/barrel-stack-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "freestylized:3d_models:oil_barrel_m56",
+      "provider": "freestylized",
+      "title": "Oil Barrel M56",
+      "type": "model",
+      "url": "https://freestylized.com/3d_models/oil_barrel_m56/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2025/03/oil_barrel_M56_thumbnail.webp",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "sharetextures:barrel_1",
+      "provider": "sharetextures",
+      "title": "Barrel 1",
+      "type": "model",
+      "url": "https://www.sharetextures.com/models/decorative/barrel_1",
+      "thumbnailUrl": "https://images.sharetextures.com/u/cba28f6c-1c19-4273-9235-da321b0ca96d.webp",
+      "downloadable": false,
+      "license": {
+        "name": "CC0 (ShareTextures custom terms)",
+        "url": "https://www.sharetextures.com/p/license",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "cgtrader:wooden-barrel-f6b136ac-27a6-4647-8b22-01fd5d2ec4ec",
+      "provider": "cgtrader",
+      "title": "Wooden Barrel",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/industrial/other/wooden-barrel-f6b136ac-27a6-4647-8b22-01fd5d2ec4ec",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/pcp9JGhs28MPiWkKd5Ryo5Cq/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/1.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "obj",
+        "dae",
+        "fbx",
+        "png"
+      ]
+    },
+    {
+      "id": "itchio:mytart/barrel",
+      "provider": "itchio",
+      "title": "Barrel 3D asset",
+      "type": "model",
+      "url": "https://mytart.itch.io/barrel",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzI2MTY3Nzc1LnBuZw==/315x250%23c/pMQh3V.png",
+      "downloadable": false,
+      "author": "CatGames",
+      "free": true
+    },
+    {
+      "id": "polyhaven:Barrel_02",
+      "provider": "polyhaven",
+      "title": "Barrel 02",
+      "type": "model",
+      "url": "https://polyhaven.com/a/Barrel_02",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/Barrel_02.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Jorge Camacho",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 2688
+    },
+    {
+      "id": "blenderkit:60ac775e-6633-4690-9e14-97af22a1ba9d",
+      "provider": "blenderkit",
+      "title": "Barrel 02",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/60ac775e-6633-4690-9e14-97af22a1ba9d/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/16aa90aeae78409d82d123a5d38a8278/files/thumbnail_830715b2-e8fd-43e5-a36d-e5b667f8cbb1.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Poly Haven",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k"
+    },
+    {
+      "id": "threedassets:medieval-castle-construction-water-barrel-888d2c29",
+      "provider": "threedassets",
+      "title": "Water Barrel (Medieval Castle Construction)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/medieval-castle-construction-water-barrel-888d2c29",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/23493/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 336
+    },
+    {
+      "id": "opengameart:plastic-barrel-pack",
+      "provider": "opengameart",
+      "title": "Plastic Barrel Pack",
+      "type": "model",
+      "url": "https://opengameart.org/content/plastic-barrel-pack",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/preview_16_0.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "grab3d:metal-barrel",
+      "provider": "grab3d",
+      "title": "Metal Barrel",
+      "type": "model",
+      "url": "https://grab3d.com/models/props/metal-barrel/",
+      "thumbnailUrl": "https://grab3d.com/m/metal-barrel/metal-barrel-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "freestylized:3d_models:barrel_m3",
+      "provider": "freestylized",
+      "title": "Barrel M3",
+      "type": "model",
+      "url": "https://freestylized.com/3d_models/barrel_m3/",
+      "thumbnailUrl": "https://freestylized.com/wp-content/uploads/2024/10/BarrelsAP1_thumbnail.webp",
+      "downloadable": false,
+      "license": {
+        "name": "FreeStylized Royalty Free (custom CC0)",
+        "url": "https://freestylized.com/disclaimer/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true
+    },
+    {
+      "id": "cgtrader:wood-barrel-lowpoly",
+      "provider": "cgtrader",
+      "title": "Wood-Barrel LowPoly wooden wine barrel",
+      "type": "model",
+      "url": "https://www.cgtrader.com/free-3d-models/industrial/other/wood-barrel-lowpoly",
+      "thumbnailUrl": "https://media.cgtrader.com/variants/X3JnLpRgEQfj44PT6xizJtZC/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/untitled.jpg",
+      "downloadable": false,
+      "free": true,
+      "formats": [
+        "blend",
+        "stl",
+        "fbx",
+        "obj"
+      ]
+    },
+    {
+      "id": "itchio:dam-artful-minds/simple-barrel-3d",
+      "provider": "itchio",
+      "title": "Simple Barrel 3D",
+      "type": "model",
+      "url": "https://dam-artful-minds.itch.io/simple-barrel-3d",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE0NzQ1MDAxLnBuZw==/315x250%23c/nlhJ5A.png",
+      "downloadable": false,
+      "author": "dam",
+      "free": true
+    },
+    {
+      "id": "polyhaven:wine_barrel_01",
+      "provider": "polyhaven",
+      "title": "Wine Barrel 01",
+      "type": "model",
+      "url": "https://polyhaven.com/a/wine_barrel_01",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/wine_barrel_01.png?width=512&height=512",
+      "downloadable": true,
+      "author": "James Ray Cock",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 10820
+    },
+    {
+      "id": "blenderkit:712a2c3d-1f34-4e7c-b87b-1c51254a6799",
+      "provider": "blenderkit",
+      "title": "Medieval Beer Barrels Set",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/712a2c3d-1f34-4e7c-b87b-1c51254a6799/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/7a2b223dc433400ba830e4c7ad3fcff2/files/thumbnail_abfd3148-0dc4-4a97-9210-a2c45858c794.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "DarkGM",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 16956
+    },
+    {
+      "id": "threedassets:undercity-sewers-and-thieves-den-brick-barrel-short-9566651c",
+      "provider": "threedassets",
+      "title": "Brick Barrel Short (Undercity Sewers and Thieves Den)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/undercity-sewers-and-thieves-den-brick-barrel-short-9566651c",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/25027/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 9120
+    },
+    {
+      "id": "polyfork:wooden-barrel-6afab0",
+      "provider": "polyfork",
+      "title": "Wooden Barrel",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/wooden-barrel-6afab0",
+      "thumbnailUrl": "https://polyfork.dev/files/wooden-barrel-6afab0/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 794,
+      "rigged": true
+    },
+    {
+      "id": "grab3d:rain-barrel",
+      "provider": "grab3d",
+      "title": "Rain Barrel",
+      "type": "model",
+      "url": "https://grab3d.com/models/props/rain-barrel/",
+      "thumbnailUrl": "https://grab3d.com/m/rain-barrel/rain-barrel-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "itchio:devlight200/iron-barrel-3d-pixel-art",
+      "provider": "itchio",
+      "title": "Iron barrel / 3d pixel art",
+      "type": "model",
+      "url": "https://devlight200.itch.io/iron-barrel-3d-pixel-art",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzE0NzE0ODM4LmdpZg==/315x250%23c/2HVX52.gif",
+      "downloadable": false,
+      "author": "devlight200",
+      "free": true
+    },
+    {
+      "id": "polyhaven:barrel_03",
+      "provider": "polyhaven",
+      "title": "Barrel 03",
+      "type": "model",
+      "url": "https://polyhaven.com/a/barrel_03",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/barrel_03.png?width=512&height=512",
+      "downloadable": true,
+      "author": "Serhii Khromov",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "4k",
+      "polyCount": 1473
+    },
+    {
+      "id": "threedassets:feudal-japan-castle-town-rice-barrel-758a5041",
+      "provider": "threedassets",
+      "title": "Rice Barrel (Feudal Japan Castle Town)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/feudal-japan-castle-town-rice-barrel-758a5041",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/26447/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 264
+    },
+    {
+      "id": "polyfork:chicha-barrel-77037f",
+      "provider": "polyfork",
+      "title": "Chicha Barrel",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/chicha-barrel-77037f",
+      "thumbnailUrl": "https://polyfork.dev/files/chicha-barrel-77037f/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 880,
+      "rigged": true
+    },
+    {
+      "id": "opengameart:rusty-barrel",
+      "provider": "opengameart",
+      "title": "Rusty barrel",
+      "type": "model",
+      "url": "https://opengameart.org/content/rusty-barrel",
+      "thumbnailUrl": "https://opengameart.org/sites/default/files/styles/thumbnail/public/barrel.jpg",
+      "downloadable": true,
+      "free": true
+    },
+    {
+      "id": "grab3d:rum-barrel",
+      "provider": "grab3d",
+      "title": "Barrel with Tap",
+      "type": "model",
+      "url": "https://grab3d.com/models/props/rum-barrel/",
+      "thumbnailUrl": "https://grab3d.com/m/rum-barrel/rum-barrel-3d-model.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "blend",
+        "usdz",
+        "obj"
+      ]
+    },
+    {
+      "id": "sketchfab:b0a530272ade4a2c8127c5f323abd24f",
+      "provider": "sketchfab",
+      "title": "Apothecary barrel for red clay",
+      "type": "model",
+      "url": "https://sketchfab.com/3d-models/none-b0a530272ade4a2c8127c5f323abd24f",
+      "thumbnailUrl": "https://media.sketchfab.com/models/b0a530272ade4a2c8127c5f323abd24f/thumbnails/0fcb31468abf4ad0804f56a0a3993244/50a2051f287443d79de8dc9d98e70ee9.jpeg",
+      "downloadable": false,
+      "author": "Virtual Museums of Małopolska",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "gltf",
+        "usdz"
+      ],
+      "polyCount": 515912
+    },
+    {
+      "id": "itchio:novaty-studio/pack-barrel-3d",
+      "provider": "itchio",
+      "title": "Pack_barrel_3d",
+      "type": "model",
+      "url": "https://novaty-studio.itch.io/pack-barrel-3d",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzEzNDUxNTE1LnBuZw==/315x250%23c/X%2B0ssP.png",
+      "downloadable": false,
+      "author": "Novaty Studio",
+      "free": true
+    },
+    {
+      "id": "polyhaven:barrel_stove",
+      "provider": "polyhaven",
+      "title": "Barrel Stove",
+      "type": "model",
+      "url": "https://polyhaven.com/a/barrel_stove",
+      "thumbnailUrl": "https://cdn.polyhaven.com/asset_img/thumbs/barrel_stove.png?width=512&height=512",
+      "downloadable": true,
+      "author": "MP",
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "gltf",
+        "blend",
+        "fbx",
+        "usd"
+      ],
+      "maxResolution": "8k",
+      "polyCount": 11404
+    },
+    {
+      "id": "blenderkit:38f37e7d-aed3-41fc-93be-d495fdbf142d",
+      "provider": "blenderkit",
+      "title": "Rusty Metal Oil Barrel",
+      "type": "model",
+      "url": "https://www.blendkit.com/asset-gallery-detail/38f37e7d-aed3-41fc-93be-d495fdbf142d/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/09dbb6e0ee3d41c6a560e5e260007d74/files/thumbnail_71842189-c6eb-4008-84a2-57f686ce39ef.png.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Adeel afzal",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend",
+        "glb"
+      ],
+      "polyCount": 1604
+    },
+    {
+      "id": "threedassets:alpine-snow-village-snow-crowned-oak-barrel-4707522b",
+      "provider": "threedassets",
+      "title": "Snow Crowned Oak Barrel (Alpine Snow Village)",
+      "type": "model",
+      "url": "https://3dassets.dev/assets/alpine-snow-village-snow-crowned-oak-barrel-4707522b",
+      "thumbnailUrl": "https://cdn.3dassets.dev/assets/19834/v1/thumb.webp",
+      "downloadable": true,
+      "license": {
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb"
+      ],
+      "polyCount": 1340
+    }
+  ]
+}
