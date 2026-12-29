@@ -1274,6 +1274,12 @@
       "homepage": "https://graphics.stanford.edu/data/3Dscanrep/",
       "checkedAt": "2026-12-28",
       "reason": "fewer than 50 assets; a handful of research scans, no search or API"
+    },
+    {
+      "name": "Real 3D Models (MCP)",
+      "homepage": "https://mcpservers.org/servers/chriswu132/real-3d-models",
+      "checkedAt": "2026-12-29",
+      "reason": "MCP server mostly re-bundling Poly Haven CC0 models (already integrated); no standalone searchable catalogue site"
     }
   ]
 }
