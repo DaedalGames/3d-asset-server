@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-28T13:40:16.434Z",
+  "updatedAt": "2026-12-29T13:01:49.706Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -361,17 +361,6 @@
       "rigged": true
     },
     {
-      "id": "itchio:metroindio7/3dshapestuber-animal-pack",
-      "provider": "itchio",
-      "title": "3dShapesTuber animal pack",
-      "type": "model",
-      "url": "https://metroindio7.itch.io/3dshapestuber-animal-pack",
-      "thumbnailUrl": "https://img.itch.zone/aW1nLzIwMTUwNjIxLnBuZw==/315x250%23c/xe9iKh.png",
-      "downloadable": false,
-      "author": "MEIN7_dev",
-      "free": true
-    },
-    {
       "id": "gazebofuel:GoogleResearch:Animal_Crossing_New_Leaf_Nintendo_3DS_Game",
       "provider": "gazebofuel",
       "title": "Animal Crossing New Leaf Nintendo 3DS Game",
@@ -574,12 +563,52 @@
       ]
     },
     {
-      "id": "polyfork:cast-net-fisherman-84c45c",
-      "provider": "polyfork",
-      "title": "Cast-Net Fisherman",
+      "id": "wikimediacommons:0_A.D._animal_lion.stl",
+      "provider": "wikimediacommons",
+      "title": "0 A.D. animal lion",
       "type": "model",
-      "url": "https://polyfork.dev/asset/cast-net-fisherman-84c45c",
-      "thumbnailUrl": "https://polyfork.dev/files/cast-net-fisherman-84c45c/renders/hero.png",
+      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._animal_lion.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/0_A.D._animal_lion.stl/960px-0_A.D._animal_lion.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Wildfire Games ( https://wildfiregames.com/ )",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "wikimediacommons:0_A.D._animal_piglet.stl",
+      "provider": "wikimediacommons",
+      "title": "0 A.D. animal piglet",
+      "type": "model",
+      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._animal_piglet.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/0_A.D._animal_piglet.stl/960px-0_A.D._animal_piglet.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "downloadable": true,
+      "author": "Wildfire Games ( https://wildfiregames.com/ )",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "commercialUse": true,
+        "attributionRequired": true
+      },
+      "free": true,
+      "formats": [
+        "stl"
+      ]
+    },
+    {
+      "id": "polyfork:parisian-man-with-a-baguette-base",
+      "provider": "polyfork",
+      "title": "Parisian man with a baguette",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/parisian-man-with-a-baguette-base",
+      "thumbnailUrl": "https://polyfork.dev/files/parisian-man-with-a-baguette-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -594,56 +623,28 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4895,
+      "polyCount": 4912,
       "rigged": true
     },
     {
-      "id": "polyfork:meganeura-giant-dragonfly-bd3c5d",
-      "provider": "polyfork",
-      "title": "Meganeura Giant Dragonfly",
+      "id": "wikimediacommons:0_A.D._animal_tuna.stl",
+      "provider": "wikimediacommons",
+      "title": "0 A.D. animal tuna",
       "type": "model",
-      "url": "https://polyfork.dev/asset/meganeura-giant-dragonfly-bd3c5d",
-      "thumbnailUrl": "https://polyfork.dev/files/meganeura-giant-dragonfly-bd3c5d/renders/hero.png",
+      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._animal_tuna.stl",
+      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/0_A.D._animal_tuna.stl/960px-0_A.D._animal_tuna.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "downloadable": true,
+      "author": "Wildfire Games ( https://wildfiregames.com/ )",
       "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0",
         "commercialUse": true,
-        "attributionRequired": false
+        "attributionRequired": true
       },
       "free": true,
       "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 2962,
-      "rigged": true
-    },
-    {
-      "id": "polyfork:canoe-paddler-base",
-      "provider": "polyfork",
-      "title": "Canoe paddler",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/canoe-paddler-base",
-      "thumbnailUrl": "https://polyfork.dev/files/canoe-paddler-base/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4796,
-      "rigged": true
+        "stl"
+      ]
     }
   ]
 }

@@ -12,7 +12,7 @@
       "Statue"
     ]
   },
-  "updatedAt": "2026-12-28T13:42:59.497Z",
+  "updatedAt": "2026-12-29T13:03:27.414Z",
   "assets": [
     {
       "id": "blenderkit:74508ba5-2aeb-4bfb-a0b6-f0aff59f4534",
@@ -523,19 +523,6 @@
       "free": true
     },
     {
-      "id": "cgtrader:sci-fi-combat-spaceship-fighter-with-display-stand",
-      "provider": "cgtrader",
-      "title": "Sci-fi combat spaceship fighter with display stand",
-      "type": "model",
-      "url": "https://www.cgtrader.com/free-3d-print-models/miniatures/vehicles/sci-fi-combat-spaceship-fighter-with-display-stand",
-      "thumbnailUrl": "https://media.cgtrader.com/variants/hy6rf09zotogca4ruucd198d01uo/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/scifi-combat-spaceship-1.jpg",
-      "downloadable": false,
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
       "id": "blenderkit:6ae41daa-3da1-4dc0-9210-18a246a65524",
       "provider": "blenderkit",
       "title": "\"The Nomad\" Spaceship with Interior | RIGGED",
@@ -655,6 +642,17 @@
         "glb"
       ],
       "polyCount": 1100
+    },
+    {
+      "id": "itchio:free-game-assets/free-battle-spaceship-3d-low-poly-model-pack",
+      "provider": "itchio",
+      "title": "Free Battle Spaceship 3D Models",
+      "type": "model",
+      "url": "https://free-game-assets.itch.io/free-battle-spaceship-3d-low-poly-model-pack",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzg2NTQ5NDMuanBn/315x250%23c/DLfh%2FW.jpg",
+      "downloadable": false,
+      "author": "Free Game Assets (GUI, Sprite, Tilesets)",
+      "free": true
     }
   ]
 }
