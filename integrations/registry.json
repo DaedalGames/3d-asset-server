@@ -1280,6 +1280,20 @@
       "homepage": "https://mcpservers.org/servers/chriswu132/real-3d-models",
       "checkedAt": "2026-12-29",
       "reason": "MCP server mostly re-bundling Poly Haven CC0 models (already integrated); no standalone searchable catalogue site"
+    },
+    {
+      "name": "Wild Textures",
+      "homepage": "https://wildtextures.com",
+      "checkedAt": "2026-12-30",
+      "reason": "robots.txt disallows search (/?s=*) and /img/, and points to an unrelated sitemap domain, suggesting a compromised site",
+      "recheckAfter": "2027-03-30"
+    },
+    {
+      "name": "Mayang's Free Textures",
+      "homepage": "https://www.mayang.com/textures/",
+      "checkedAt": "2026-12-30",
+      "reason": "site unreachable: TLS handshake fails (unrecognized name), no stable access",
+      "recheckAfter": "2027-03-30"
     }
   ]
 }
