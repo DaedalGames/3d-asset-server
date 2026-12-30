@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-29T13:03:04.066Z",
+  "updatedAt": "2026-12-30T12:19:28.257Z",
   "assets": [
     {
       "id": "polyhaven:potted_plant_02",
@@ -421,29 +421,6 @@
       "polyCount": 38114
     },
     {
-      "id": "polyfork:white-clover-plant-6ed185",
-      "provider": "polyfork",
-      "title": "White Clover Plant",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/white-clover-plant-6ed185",
-      "thumbnailUrl": "https://polyfork.dev/files/white-clover-plant-6ed185/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 539
-    },
-    {
       "id": "opengameart:tropical-plant-02-0",
       "provider": "opengameart",
       "title": "Tropical plant 02",
@@ -748,6 +725,29 @@
         "obj"
       ],
       "polyCount": 1361
+    },
+    {
+      "id": "polyfork:zz-plant-38360d",
+      "provider": "polyfork",
+      "title": "ZZ Plant",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/zz-plant-38360d",
+      "thumbnailUrl": "https://polyfork.dev/files/zz-plant-38360d/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 972
     }
   ]
 }

@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-29T13:01:49.706Z",
+  "updatedAt": "2026-12-30T12:15:04.720Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -603,30 +603,6 @@
       ]
     },
     {
-      "id": "polyfork:parisian-man-with-a-baguette-base",
-      "provider": "polyfork",
-      "title": "Parisian man with a baguette",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/parisian-man-with-a-baguette-base",
-      "thumbnailUrl": "https://polyfork.dev/files/parisian-man-with-a-baguette-base/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4912,
-      "rigged": true
-    },
-    {
       "id": "wikimediacommons:0_A.D._animal_tuna.stl",
       "provider": "wikimediacommons",
       "title": "0 A.D. animal tuna",
@@ -645,6 +621,30 @@
       "formats": [
         "stl"
       ]
+    },
+    {
+      "id": "polyfork:seoul-ajumma-in-sun-visor-base",
+      "provider": "polyfork",
+      "title": "Seoul ajumma in sun visor",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/seoul-ajumma-in-sun-visor-base",
+      "thumbnailUrl": "https://polyfork.dev/files/seoul-ajumma-in-sun-visor-base/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4967,
+      "rigged": true
     }
   ]
 }

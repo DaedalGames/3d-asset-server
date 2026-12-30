@@ -18,7 +18,7 @@
       "Door debris"
     ]
   },
-  "updatedAt": "2026-12-25T11:47:04.589Z",
+  "updatedAt": "2026-12-30T12:16:34.882Z",
   "assets": [
     {
       "id": "polyhaven:large_castle_door",
@@ -252,7 +252,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 768,
+      "polyCount": 848,
       "rigged": true
     },
     {
@@ -343,7 +343,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 918,
+      "polyCount": 917,
       "rigged": true
     },
     {
@@ -448,7 +448,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 570,
+      "polyCount": 748,
       "rigged": true
     },
     {

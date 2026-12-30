@@ -11,7 +11,7 @@
       "scabbard"
     ]
   },
-  "updatedAt": "2026-12-25T11:48:20.310Z",
+  "updatedAt": "2026-12-30T12:21:16.122Z",
   "assets": [
     {
       "id": "blenderkit:0560133f-1e76-49d9-be20-1f98016baed4",
@@ -617,7 +617,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 424
+      "polyCount": 552
     }
   ]
 }
