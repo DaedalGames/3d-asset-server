@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-12-28T13:40:26.348Z",
+  "updatedAt": "2026-12-31T12:43:45.969Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -581,30 +581,6 @@
       ]
     },
     {
-      "id": "polyfork:mumbai-local-train-car-9f9a3b",
-      "provider": "polyfork",
-      "title": "Mumbai Local Train Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/mumbai-local-train-car-9f9a3b",
-      "thumbnailUrl": "https://polyfork.dev/files/mumbai-local-train-car-9f9a3b/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 5358,
-      "rigged": true
-    },
-    {
       "id": "polyfork:trabant-601-style-east-04721c",
       "provider": "polyfork",
       "title": "Trabant 601 Style East German Small Car",
@@ -672,6 +648,30 @@
         "obj"
       ],
       "polyCount": 4593,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:sydney-double-deck-suburban-bd930d",
+      "provider": "polyfork",
+      "title": "Sydney Double-Deck Suburban Train Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/sydney-double-deck-suburban-bd930d",
+      "thumbnailUrl": "https://polyfork.dev/files/sydney-double-deck-suburban-bd930d/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4491,
       "rigged": true
     }
   ]

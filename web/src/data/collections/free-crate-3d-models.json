@@ -17,7 +17,7 @@
       "Water Bottle"
     ]
   },
-  "updatedAt": "2026-12-25T11:46:58.316Z",
+  "updatedAt": "2026-12-31T12:44:08.358Z",
   "assets": [
     {
       "id": "polyhaven:wooden_crate_01",
@@ -614,7 +614,7 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 588,
+      "polyCount": 742,
       "rigged": true
     },
     {

@@ -12,7 +12,7 @@
       "Photo Studio"
     ]
   },
-  "updatedAt": "2026-12-26T11:20:25.039Z",
+  "updatedAt": "2026-12-31T12:45:56.586Z",
   "assets": [
     {
       "id": "polyhaven:cayley_interior",
@@ -493,27 +493,6 @@
       "maxResolution": "16k"
     },
     {
-      "id": "blenderkit:d071232e-7c93-42a8-8860-3da0d50824cd",
-      "provider": "blenderkit",
-      "title": "Modern Gallery Interior Hall",
-      "type": "hdri",
-      "url": "https://www.blendkit.com/asset-gallery-detail/d071232e-7c93-42a8-8860-3da0d50824cd/",
-      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/0cf9e84ec62742db9ec53792f25c51bd/files/thumbnail_a7deeffd-0918-4154-a06b-4cbbe15946eb.png.512x512_q85_crop-%2C.jpg",
-      "downloadable": true,
-      "author": "Paco Salas",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "exr"
-      ],
-      "maxResolution": "4k"
-    },
-    {
       "id": "polyhaven:interior_construction",
       "provider": "polyhaven",
       "title": "Interior Construction",
@@ -770,6 +749,27 @@
         "exr"
       ],
       "maxResolution": "16k"
+    },
+    {
+      "id": "blenderkit:cb395fa7-9bff-4545-aa43-88574ef07bc2",
+      "provider": "blenderkit",
+      "title": "Product Studio White Softbox Interior",
+      "type": "hdri",
+      "url": "https://www.blendkit.com/asset-gallery-detail/cb395fa7-9bff-4545-aa43-88574ef07bc2/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/766e8899bff64ff49bc5b0697bd450a5/files/thumbnail_69da1958-84ef-479b-b3ed-680ede27d399.jpg.512x512_q85_crop-%2C.jpg",
+      "downloadable": true,
+      "author": "Nandu M",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "exr"
+      ],
+      "maxResolution": "8k"
     }
   ]
 }

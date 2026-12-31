@@ -11,7 +11,7 @@
       "Surgical Lamp"
     ]
   },
-  "updatedAt": "2026-12-28T17:02:38.072Z",
+  "updatedAt": "2026-12-31T12:46:12.708Z",
   "assets": [
     {
       "id": "polyhaven:street_lamp_01",
@@ -37,26 +37,6 @@
       ],
       "maxResolution": "8k",
       "polyCount": 30610
-    },
-    {
-      "id": "wikimediacommons:Iron_Age_stone_cup_or_lamp_3d_model.stl",
-      "provider": "wikimediacommons",
-      "title": "Iron Age stone cup or lamp 3d model",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Iron_Age_stone_cup_or_lamp_3d_model.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Iron_Age_stone_cup_or_lamp_3d_model.stl/960px-Iron_Age_stone_cup_or_lamp_3d_model.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Unknown author Unknown author",
-      "license": {
-        "name": "CC0",
-        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
     },
     {
       "id": "blenderkit:c674300a-eeac-4065-b296-c020e0ef4d33",
@@ -308,25 +288,6 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl",
-      "provider": "wikimediacommons",
-      "title": "Hedgehog-shaped lamp-MAHG 011793-3D model-001",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl/960px-Hedgehog-shaped_lamp-MAHG_011793-3D_model-001.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Rama",
-      "license": {
-        "name": "Public domain",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
       "id": "gazebofuel:OpenRobotics:Lamp Post",
       "provider": "gazebofuel",
       "title": "Lamp Post",
@@ -503,26 +464,6 @@
       "formats": [
         "fbx",
         "zip"
-      ]
-    },
-    {
-      "id": "wikimediacommons:Sjöpenna_Table_Lamp.stl",
-      "provider": "wikimediacommons",
-      "title": "Sjöpenna Table Lamp",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Sj%C3%B6penna_Table_Lamp.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sj%C3%B6penna_Table_Lamp.stl/960px-Sj%C3%B6penna_Table_Lamp.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "Rs raider",
-      "license": {
-        "name": "CC BY-SA 4.0",
-        "url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "commercialUse": true,
-        "attributionRequired": true
-      },
-      "free": true,
-      "formats": [
-        "stl"
       ]
     },
     {
@@ -721,6 +662,75 @@
         "usdz",
         "obj"
       ]
+    },
+    {
+      "id": "polyfork:london-windsor-lantern-street-a69b10",
+      "provider": "polyfork",
+      "title": "London Windsor Lantern Street Lamp",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/london-windsor-lantern-street-a69b10",
+      "thumbnailUrl": "https://polyfork.dev/files/london-windsor-lantern-street-a69b10/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 895
+    },
+    {
+      "id": "polyfork:sydney-smartpole-street-lamp-c9baa6",
+      "provider": "polyfork",
+      "title": "Sydney Smartpole Street Lamp",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/sydney-smartpole-street-lamp-c9baa6",
+      "thumbnailUrl": "https://polyfork.dev/files/sydney-smartpole-street-lamp-c9baa6/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 467
+    },
+    {
+      "id": "polyfork:seoul-boulevard-double-arm-5014bb",
+      "provider": "polyfork",
+      "title": "Seoul Boulevard Double-Arm Lamp",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/seoul-boulevard-double-arm-5014bb",
+      "thumbnailUrl": "https://polyfork.dev/files/seoul-boulevard-double-arm-5014bb/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1117
     }
   ]
 }

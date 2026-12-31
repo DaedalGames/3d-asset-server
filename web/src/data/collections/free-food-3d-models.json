@@ -11,7 +11,7 @@
       "delivery bag"
     ]
   },
-  "updatedAt": "2026-12-27T11:27:57.311Z",
+  "updatedAt": "2026-12-31T12:45:17.252Z",
   "assets": [
     {
       "id": "polyhaven:food_apple_01",
@@ -305,29 +305,6 @@
       ],
       "maxResolution": "8k",
       "polyCount": 7743
-    },
-    {
-      "id": "blenderkit:23974eae-faf8-4676-bb94-abfa1ed772c0",
-      "provider": "blenderkit",
-      "title": "Junk Food",
-      "type": "model",
-      "url": "https://www.blendkit.com/asset-gallery-detail/23974eae-faf8-4676-bb94-abfa1ed772c0/",
-      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/95b6f3e2bda6429d8733f8cf2ea434e9/files/thumbnail_45745621-8634-4644-a084-ec2d69cb0e68.jpg.512x512_q85_crop-%2C.jpg",
-      "downloadable": true,
-      "author": "Nobody",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend",
-        "glb"
-      ],
-      "maxResolution": "2k",
-      "polyCount": 30048
     },
     {
       "id": "sharetextures:potatoes_1",
@@ -717,6 +694,17 @@
         "glb"
       ],
       "maxResolution": "4k"
+    },
+    {
+      "id": "itchio:voxmill/free-medieval-food-props",
+      "provider": "itchio",
+      "title": "Free Medieval Food Props - 25 Low Poly 3D Models",
+      "type": "model",
+      "url": "https://voxmill.itch.io/free-medieval-food-props",
+      "thumbnailUrl": "https://img.itch.zone/aW1nLzM0OTU1ODgxLmdpZg==/315x250%23c/TSaNR9.gif",
+      "downloadable": false,
+      "author": "Voxmill",
+      "free": true
     }
   ]
 }

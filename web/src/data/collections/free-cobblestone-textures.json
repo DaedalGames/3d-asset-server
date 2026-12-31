@@ -8,7 +8,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-28T13:40:30.065Z",
+  "updatedAt": "2026-12-31T12:43:50.588Z",
   "assets": [
     {
       "id": "polyhaven:cobblestone_floor_04",
@@ -278,26 +278,6 @@
         "gltf"
       ],
       "maxResolution": "8k"
-    },
-    {
-      "id": "blenderkit:35486fa2-7bfc-4133-a774-4b6d065431ed",
-      "provider": "blenderkit",
-      "title": "Procedural Cobblestone",
-      "type": "material",
-      "url": "https://www.blendkit.com/asset-gallery-detail/35486fa2-7bfc-4133-a774-4b6d065431ed/",
-      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/ad8135dfed5d499ea3934d3d2fee36a5/files/thumbnail_30cf8622-9773-4c4a-a196-996c165b1f68.png.512x512_q85_crop-%2C.png",
-      "downloadable": true,
-      "author": "calisto3d Costa",
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://www.blendkit.com/docs/licenses/",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "blend"
-      ]
     },
     {
       "id": "ambientcg:PavingStones151",
@@ -652,6 +632,26 @@
       "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/32920cab370d42958e873dd00df9c3dd/files/thumbnail_9e11c270-5f3b-4527-adac-a5814328b391.png.512x512_q85_crop-%2C.png",
       "downloadable": true,
       "author": "Yuriy Madar",
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://www.blendkit.com/docs/licenses/",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "blend"
+      ]
+    },
+    {
+      "id": "blenderkit:4b3f13cf-a895-46df-a2e6-84d48d90eb25",
+      "provider": "blenderkit",
+      "title": "Procedural Cobblestone",
+      "type": "material",
+      "url": "https://www.blendkit.com/asset-gallery-detail/4b3f13cf-a895-46df-a2e6-84d48d90eb25/",
+      "thumbnailUrl": "https://public.blendkit.com/thumbnails/assets/ca48dbfbc1104feb9ba7ba704f16939c/files/thumbnail_de32015f-fd3f-4f82-a68b-b7eaf4332200.png.512x512_q85_crop-%2C.png",
+      "downloadable": true,
+      "author": "Adhe e",
       "license": {
         "name": "Royalty Free",
         "url": "https://www.blendkit.com/docs/licenses/",

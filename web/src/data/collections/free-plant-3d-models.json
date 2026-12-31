@@ -7,7 +7,7 @@
     ],
     "free": true
   },
-  "updatedAt": "2026-12-30T12:19:28.257Z",
+  "updatedAt": "2026-12-31T12:47:15.522Z",
   "assets": [
     {
       "id": "polyhaven:potted_plant_02",
@@ -431,29 +431,6 @@
       "free": true
     },
     {
-      "id": "polyfork:taro-plant-8c0493",
-      "provider": "polyfork",
-      "title": "Taro Plant",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/taro-plant-8c0493",
-      "thumbnailUrl": "https://polyfork.dev/files/taro-plant-8c0493/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 738
-    },
-    {
       "id": "grab3d:corn-plant",
       "provider": "grab3d",
       "title": "Corn Plant",
@@ -475,29 +452,6 @@
         "usdz",
         "obj"
       ]
-    },
-    {
-      "id": "polyfork:ti-plant-a7ad06",
-      "provider": "polyfork",
-      "title": "Ti Plant",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/ti-plant-a7ad06",
-      "thumbnailUrl": "https://polyfork.dev/files/ti-plant-a7ad06/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 782
     },
     {
       "id": "scenario:scenario_asset_1f5NR1zs95ZjkjAK9yWpVzzt",
@@ -748,6 +702,52 @@
         "obj"
       ],
       "polyCount": 972
+    },
+    {
+      "id": "polyfork:tropical-pitcher-plant-e54b46",
+      "provider": "polyfork",
+      "title": "Tropical Pitcher Plant",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/tropical-pitcher-plant-e54b46",
+      "thumbnailUrl": "https://polyfork.dev/files/tropical-pitcher-plant-e54b46/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 999
+    },
+    {
+      "id": "polyfork:rubber-plant-99a43e",
+      "provider": "polyfork",
+      "title": "Rubber Plant",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/rubber-plant-99a43e",
+      "thumbnailUrl": "https://polyfork.dev/files/rubber-plant-99a43e/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 986
     }
   ]
 }
