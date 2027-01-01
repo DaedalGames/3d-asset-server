@@ -21,7 +21,7 @@
       "lego"
     ]
   },
-  "updatedAt": "2026-12-31T12:43:45.969Z",
+  "updatedAt": "2027-01-01T13:11:36.109Z",
   "assets": [
     {
       "id": "polyhaven:covered_car",
@@ -627,30 +627,6 @@
       "polyCount": 2023073
     },
     {
-      "id": "polyfork:s-o-paulo-metro-a43124",
-      "provider": "polyfork",
-      "title": "São Paulo Metro Train Car",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/s-o-paulo-metro-a43124",
-      "thumbnailUrl": "https://polyfork.dev/files/s-o-paulo-metro-a43124/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4593,
-      "rigged": true
-    },
-    {
       "id": "polyfork:sydney-double-deck-suburban-bd930d",
       "provider": "polyfork",
       "title": "Sydney Double-Deck Suburban Train Car",
@@ -672,6 +648,30 @@
         "obj"
       ],
       "polyCount": 4491,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:chicago-l-train-car-c27b31",
+      "provider": "polyfork",
+      "title": "Chicago 'L' Train Car",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/chicago-l-train-car-c27b31",
+      "thumbnailUrl": "https://polyfork.dev/files/chicago-l-train-car-c27b31/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 5066,
       "rigged": true
     }
   ]

@@ -11,7 +11,7 @@
       "Surgical Lamp"
     ]
   },
-  "updatedAt": "2026-12-31T12:46:12.708Z",
+  "updatedAt": "2027-01-01T13:14:06.813Z",
   "assets": [
     {
       "id": "polyhaven:street_lamp_01",
@@ -231,30 +231,6 @@
       "polyCount": 868
     },
     {
-      "id": "polyfork:kyoto-lantern-street-lamp-34eb4b",
-      "provider": "polyfork",
-      "title": "Kyoto Lantern Street Lamp",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/kyoto-lantern-street-lamp-34eb4b",
-      "thumbnailUrl": "https://polyfork.dev/files/kyoto-lantern-street-lamp-34eb4b/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 662,
-      "rigged": true
-    },
-    {
       "id": "grab3d:christmas-lamp-post",
       "provider": "grab3d",
       "title": "Christmas Lamp Post",
@@ -424,29 +400,6 @@
       "polyCount": 5762
     },
     {
-      "id": "polyfork:nakanoshima-bronze-street-lamp-1ec6ba",
-      "provider": "polyfork",
-      "title": "Nakanoshima Bronze Street Lamp",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/nakanoshima-bronze-street-lamp-1ec6ba",
-      "thumbnailUrl": "https://polyfork.dev/files/nakanoshima-bronze-street-lamp-1ec6ba/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 1042
-    },
-    {
       "id": "lazytextures:models:Lamp09",
       "provider": "lazytextures",
       "title": "Lamp09",
@@ -601,30 +554,6 @@
       "polyCount": 998
     },
     {
-      "id": "polyfork:manila-five-globe-boulevard-57e274",
-      "provider": "polyfork",
-      "title": "Manila Five-Globe Boulevard Lamp",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/manila-five-globe-boulevard-57e274",
-      "thumbnailUrl": "https://polyfork.dev/files/manila-five-globe-boulevard-57e274/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 1334,
-      "rigged": true
-    },
-    {
       "id": "cgtrader:magic-lamp-d53cf257-deae-4173-9701-00cdd6b2dce1",
       "provider": "cgtrader",
       "title": "magic lamp",
@@ -731,6 +660,75 @@
         "obj"
       ],
       "polyCount": 1117
+    },
+    {
+      "id": "polyfork:chicago-state-street-twin-a454a1",
+      "provider": "polyfork",
+      "title": "Chicago State Street Twin-Lantern Lamp",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/chicago-state-street-twin-a454a1",
+      "thumbnailUrl": "https://polyfork.dev/files/chicago-state-street-twin-a454a1/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1436
+    },
+    {
+      "id": "polyfork:dubai-double-arm-boulevard-2d5b10",
+      "provider": "polyfork",
+      "title": "Dubai Double-Arm Boulevard Lamp",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/dubai-double-arm-boulevard-2d5b10",
+      "thumbnailUrl": "https://polyfork.dev/files/dubai-double-arm-boulevard-2d5b10/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 949
+    },
+    {
+      "id": "polyfork:singapore-numbered-street-lamp-665044",
+      "provider": "polyfork",
+      "title": "Singapore Numbered Street Lamp",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/singapore-numbered-street-lamp-665044",
+      "thumbnailUrl": "https://polyfork.dev/files/singapore-numbered-street-lamp-665044/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 1135
     }
   ]
 }

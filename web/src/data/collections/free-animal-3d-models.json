@@ -29,7 +29,7 @@
       "Elf toymaker"
     ]
   },
-  "updatedAt": "2026-12-31T12:42:49.686Z",
+  "updatedAt": "2027-01-01T13:10:39.130Z",
   "assets": [
     {
       "id": "opengameart:lowpoly-animated-farm-animal-pack",
@@ -563,30 +563,6 @@
       ]
     },
     {
-      "id": "polyfork:seoul-ajumma-in-sun-visor-base",
-      "provider": "polyfork",
-      "title": "Seoul ajumma in sun visor",
-      "type": "model",
-      "url": "https://polyfork.dev/asset/seoul-ajumma-in-sun-visor-base",
-      "thumbnailUrl": "https://polyfork.dev/files/seoul-ajumma-in-sun-visor-base/renders/hero.png",
-      "downloadable": true,
-      "license": {
-        "name": "Royalty Free",
-        "url": "https://polyfork.dev/licensing",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "glb",
-        "fbx",
-        "usdz",
-        "obj"
-      ],
-      "polyCount": 4967,
-      "rigged": true
-    },
-    {
       "id": "polyfork:drill-sergeant-base",
       "provider": "polyfork",
       "title": "Drill sergeant",
@@ -635,12 +611,12 @@
       "rigged": true
     },
     {
-      "id": "polyfork:combat-infantry-soldier-base",
+      "id": "polyfork:ghillie-suit-sniper-base",
       "provider": "polyfork",
-      "title": "Combat infantry soldier",
+      "title": "Ghillie suit sniper",
       "type": "model",
-      "url": "https://polyfork.dev/asset/combat-infantry-soldier-base",
-      "thumbnailUrl": "https://polyfork.dev/files/combat-infantry-soldier-base/renders/hero.png",
+      "url": "https://polyfork.dev/asset/ghillie-suit-sniper-base",
+      "thumbnailUrl": "https://polyfork.dev/files/ghillie-suit-sniper-base/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -655,7 +631,31 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 4995,
+      "polyCount": 4993,
+      "rigged": true
+    },
+    {
+      "id": "polyfork:chicago-woman-in-a-winter-parka-base",
+      "provider": "polyfork",
+      "title": "Chicago woman in a winter parka",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/chicago-woman-in-a-winter-parka-base",
+      "thumbnailUrl": "https://polyfork.dev/files/chicago-woman-in-a-winter-parka-base/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4974,
       "rigged": true
     }
   ]

@@ -27,7 +27,7 @@
       "Wood Plant"
     ]
   },
-  "updatedAt": "2026-12-30T12:18:05.678Z",
+  "updatedAt": "2027-01-01T13:13:48.867Z",
   "assets": [
     {
       "id": "blenderkit:264b47f4-a1ee-4c31-9ee9-4c0e8dc1a98b",
@@ -567,32 +567,12 @@
       "free": true
     },
     {
-      "id": "wikimediacommons:Ranch_style_house_in_Georgia.stl",
-      "provider": "wikimediacommons",
-      "title": "Ranch style house in Georgia",
-      "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:Ranch_style_house_in_Georgia.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ranch_style_house_in_Georgia.stl/960px-Ranch_style_house_in_Georgia.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "downloadable": true,
-      "author": "GA Kevin",
-      "license": {
-        "name": "CC0",
-        "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "commercialUse": true,
-        "attributionRequired": false
-      },
-      "free": true,
-      "formats": [
-        "stl"
-      ]
-    },
-    {
-      "id": "polyfork:san-francisco-sunset-district-8d2199",
+      "id": "polyfork:ochre-palazzo-corner-house-20aa51",
       "provider": "polyfork",
-      "title": "San Francisco Sunset District Stucco Row House",
+      "title": "Ochre Palazzo Corner House, Rome",
       "type": "model",
-      "url": "https://polyfork.dev/asset/san-francisco-sunset-district-8d2199",
-      "thumbnailUrl": "https://polyfork.dev/files/san-francisco-sunset-district-8d2199/renders/hero.png",
+      "url": "https://polyfork.dev/asset/ochre-palazzo-corner-house-20aa51",
+      "thumbnailUrl": "https://polyfork.dev/files/ochre-palazzo-corner-house-20aa51/renders/hero.png",
       "downloadable": true,
       "license": {
         "name": "Royalty Free",
@@ -607,28 +587,53 @@
         "usdz",
         "obj"
       ],
-      "polyCount": 3426,
-      "rigged": true
+      "polyCount": 4463
     },
     {
-      "id": "wikimediacommons:0_A.D._pers_ice_house_02.stl",
-      "provider": "wikimediacommons",
-      "title": "0 A.D. pers ice house 02",
+      "id": "polyfork:ochre-palazzo-house-rome-59f45f",
+      "provider": "polyfork",
+      "title": "Ochre Palazzo House, Rome",
       "type": "model",
-      "url": "https://commons.wikimedia.org/wiki/File:0_A.D._pers_ice_house_02.stl",
-      "thumbnailUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/0_A.D._pers_ice_house_02.stl/960px-0_A.D._pers_ice_house_02.stl.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://polyfork.dev/asset/ochre-palazzo-house-rome-59f45f",
+      "thumbnailUrl": "https://polyfork.dev/files/ochre-palazzo-house-rome-59f45f/renders/hero.png",
       "downloadable": true,
-      "author": "Wildfire Games ( https://wildfiregames.com/ )",
       "license": {
-        "name": "CC BY-SA 3.0",
-        "url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
         "commercialUse": true,
-        "attributionRequired": true
+        "attributionRequired": false
       },
       "free": true,
       "formats": [
-        "stl"
-      ]
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 3371
+    },
+    {
+      "id": "polyfork:sydney-opera-house-06bb1e",
+      "provider": "polyfork",
+      "title": "Sydney Opera House",
+      "type": "model",
+      "url": "https://polyfork.dev/asset/sydney-opera-house-06bb1e",
+      "thumbnailUrl": "https://polyfork.dev/files/sydney-opera-house-06bb1e/renders/hero.png",
+      "downloadable": true,
+      "license": {
+        "name": "Royalty Free",
+        "url": "https://polyfork.dev/licensing",
+        "commercialUse": true,
+        "attributionRequired": false
+      },
+      "free": true,
+      "formats": [
+        "glb",
+        "fbx",
+        "usdz",
+        "obj"
+      ],
+      "polyCount": 4294
     }
   ]
 }
