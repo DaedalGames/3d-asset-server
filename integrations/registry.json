@@ -1301,6 +1301,12 @@
       "checkedAt": "2026-12-31",
       "reason": "domain does not resolve (DNS lookup fails), no search results confirm the site exists",
       "recheckAfter": "2027-03-31"
+    },
+    {
+      "name": "Open Material Repository",
+      "homepage": "https://blender-materials.org",
+      "reason": "only 664 .blend materials, static page last modified July 2023 (stale), no API or search endpoint",
+      "checkedAt": "2027-01-01"
     }
   ]
 }
